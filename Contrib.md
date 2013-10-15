@@ -30,11 +30,36 @@ http://drupal.org/project/mailsystem
 
 Provides an Administrative UI and Developers API for safely updating the mail_system configuration variable.
 
+## Mandrill
+http://drupal.org/project/metatag
+
+Allows editors to add meta tags for various nodes, views, and other pages.
+
+## Metatag
+http://drupal.org/project/metatag
+
+Allows editors to add meta tags for various nodes, views, and other pages.
+
+## Module Filter
+http://drupal.org/project/module_filter
+
+Simple module which organizes the admin/modules list into groups by functionality.
+
+
+## Optimizely
+http://drupal.org/project/optimizely
+
+Allows A/B testing on live site with the [Optimizely](https://www.optimizely.com/) service.  Version 2.x is maintained by our very own [@DeeZone](https://github.com/deezone)
+
 ## Pathauto
 http://drupal.org/project/pathauto
 
 Handy module for automatically generating node aliases based on content type, title, etc.
 
+## Strongarm
+http://drupal.org/project/strongarm
+
+Enables Drupal variables to be stored within Features.
 
 ## Token
 http://drupal.org/project/token
