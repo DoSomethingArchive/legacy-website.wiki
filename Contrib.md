@@ -30,4 +30,21 @@ http://drupal.org/project/mailsystem
 
 Provides an Administrative UI and Developers API for safely updating the mail_system configuration variable.
 
+## Pathauto
+http://drupal.org/project/pathauto
+
+Handy module for automatically generating node aliases based on content type, title, etc.
+
+
+## Token
+http://drupal.org/project/token
+
+Required by pathauto.
+
+
+## Views
+http://drupal.org/project/views
+
+Magical module used to display nodes, fields, users, and everything that exists in the universe.
+
  
