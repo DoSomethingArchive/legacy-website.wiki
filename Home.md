@@ -10,7 +10,7 @@ Issues (as in Github issues) should be used for actionable tasks only.  A task l
 
 ### Documentation
 
-All modules and functions should include documentations with comments of why and how the code is used.
+All modules and functions should include comments that document why and how the code is used.
 
-Part of the workflow for implementing new features should be to create an issue for each module and/or function that has been added/edited.  This documentation will be included in the codebase, so a pull request adding the documentation should reference the documentation issue to close it out.
+Part of the workflow for implementing new features is creating an issue for each module and/or function that has been added/edited.  Because this documentation is included in the codebase, a pull request which adds documentation should reference the corresponding issue to resolve it.
 
