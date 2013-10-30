@@ -1,0 +1,22 @@
+The dosomething repo includes a Dosomething installation profile.  This is the installation profile that is executed when running the build.sh script, which runs `drush make build-dosomething.make`. 
+
+The dosomething repo include any Drupal core or contrib code, but instead includes make files which are run by the build-dosomething.make file:
+
+* drupal-org-core.make -- Identifies the version of core to download.  Also should include any core patches to download as well.  This list should be kept to date in the [Contrib](https://github.com/DoSomething/dosomething/wiki/Contrib) wiki, along with any notes for why we need the module.
+
+* drupal-org.make -- Lists the contrib modules, libraries, and themes to download, and also lists any patches to download.  This file also defines what folder the modules should be placed into, in our instance it's "contrib".  This is to make it easier to locate the custom dosomething modules, our modules directory will have 2 folders: contrib and dosomething. 
+
+## Upgrades
+
+There should be an issue created for each contrib module (or core) update that needs to be made to the codebase.  A pull request that makes the update should close the open issue in its description.
+
+### Core
+To upgrade core, the version number should be changed in the drupal-org-core.make file.  Core patches will also be added to this file as well.
+
+### Contrib
+To upgrade contrib modules or themes, the version number should be updated in the drupal-org.make file.  Patches for individual modules should also be placed into the file as well.  
+
+
+## Builds 
+
+todo: How to rebuild without doing a site install.
