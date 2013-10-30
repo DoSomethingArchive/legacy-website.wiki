@@ -6,7 +6,7 @@ DoSomething uses Salty [Vagrant](http://docs-v1.vagrantup.com/v1/docs/getting-st
 
 To get started, please confirm that you have [Vagrant](http://docs-v1.vagrantup.com/v1/docs/getting-started/) and [VirtualBox](https://www.virtualbox.org/wiki/Downloads) installed.  For more information, go to https://www.virtualbox.org/wiki/Downloads.
 
-1. Fork the dosomething repos.
+1. Fork the dosomething repo.
 
 2. Clone your fork locally.
 
