@@ -17,7 +17,7 @@ To upgrade core, the version number should be changed in the drupal-org-core.mak
 To upgrade contrib modules or themes, the version number should be updated in the drupal-org.make file.  Patches for individual modules should also be placed into the file as well.
 
 ### Testing
-To test locally, instead of running the build file, you'll need to upgrade core or the contrib module locally.  This can be done using `drush dl`.  If all looks good, then make the change in the .make file and open a pull request.
+To test locally, instead of running the build file, you'll need to upgrade core or the contrib module locally first via `drush dl`, before committing any changes to the make files.  If all looks good, then make the change to the version number in the .make file, and open a pull request.
 
 
 ## Builds
