@@ -38,4 +38,4 @@ If those standards don't cover your situation, document additional standards in 
 
 All modules and functions should include comments that document why and how the code is used.
 
-Part of the workflow for implementing new features is creating an issue for each module and/or function that has been added/edited.  Because this documentation is included in the codebase, a pull request which adds documentation should reference the corresponding issue to resolve it.
+Every new feature needs an issue for corresponding documentation around the work done.  Because this documentation is included in the comments of the codebase, a pull request which adds documentation should reference the corresponding issue to resolve it.
