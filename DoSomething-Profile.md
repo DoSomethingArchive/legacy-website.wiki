@@ -6,6 +6,12 @@ The dosomething repo include any Drupal core or contrib code, but instead includ
 
 * **drupal-org.make** -- Lists the contrib modules, libraries, and themes to download, and also lists any patches to download.  This file also defines what folder the modules should be placed into, in our instance it's "contrib".  This is to make it easier to locate the custom dosomething modules, our modules directory will have 2 folders: contrib and dosomething. 
 
+## Build
+
+Running build.sh will create a html directory in the working folder.  This is the actual Drupal codebase which is downloaded from drupal.org when the make files are run, including the contrib modules defined in the drupal-org.make file.
+
+The non-core modules, themes, and libraries will be found in the html/profiles/dosomething directory.
+
 ## Upgrades
 
 There should be an issue created for each contrib module (or core) update that needs to be made to the codebase.  A pull request that makes the update should close the open issue in its description.
@@ -19,12 +25,6 @@ To upgrade contrib modules or themes, the version number should be updated in th
 ### Testing
 To test locally, instead of running the build file, you'll need to upgrade core or the contrib module locally first via `drush dl`, before committing any changes to the make files.  If all looks good, then make the change to the version number in the .make file, and open a pull request.
 
-
-## Builds
-
-Running build.sh will create a html directory in the working folder.  This is the actual Drupal codebase which is downloaded from drupal.org when the make files are run, including the contrib modules defined in the drupal-org.make file.
-
-The non-core modules, themes, and libraries will be found in the html/profiles/dosomething directory.
 
 ## Todo
 
