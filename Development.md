@@ -1,14 +1,32 @@
 The dosomething repo's main branch is dev.
 
+## Building your local environment
+
+DoSomething uses Salty [Vagrant](http://docs-v1.vagrantup.com/v1/docs/getting-started/) for our development box.
+
+To get started, please confirm that you have [Vagrant](http://docs-v1.vagrantup.com/v1/docs/getting-started/) and [VirtualBox](https://www.virtualbox.org/wiki/Downloads) installed.  For more information, go to https://www.virtualbox.org/wiki/Downloads.
+
+1. Fork the dosomething repos.
+
+2. Clone your fork locally.
+
+3. To start up your environment,  run `vagrant up` from the application directory.  It will take some time to set everything up. 
+
+4. When `vagrant up` is complete, run `vagrant ssh`.  This will take you into the mounted application.
+
+Your environment will be available at localhost:8888.
+
+If you see a "Not Found" error, run the following from `/vagrant`: `sh build.sh`.
+
+Change to the `/vagrant/html` directory (`cd /vagrant/html` after running `vagrant ssh`) to edit your files.
+
 ## Contributing
 
-1.  Fork the dosomething repo.
+You'll be making commits and pushes against your local fork.  Add the main repo as an upstream remote to help you keep your fork up to date. (git remote add upstream git@github.com:DoSomething/dosomething.git)
 
-2.  Clone your fork locally and make commits and pushes against it.  Add the main repo as an upstream remote to help you keep your fork up to date. (git remote add upstream git@github.com:DoSomething/dosomething.git)
+Make sure your instance passes tests locally and you create new tests for each function you write.  Write functions knowing each function should have a unit test associated with it.
 
-3. Make sure your instance passes tests locally and you create new tests as necessary.
-
-4. Open a pull request against the dev branch in the main repo. All pull requests should reference at least one open issue(s) that it fixes or addresses.  Pull requests which close out an issue [should do so within the description](https://github.com/blog/1506-closing-issues-via-pull-requests).
+When your changes are ready to go, open a pull request against the dev branch in the main repo. All pull requests should reference at least one open issue(s) that it fixes or addresses.  Pull requests which close out an issue [should do so within the description](https://github.com/blog/1506-closing-issues-via-pull-requests).
 
 ## Coding standards
 
