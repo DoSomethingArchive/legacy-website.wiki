@@ -2,9 +2,9 @@ The dosomething repo includes a Dosomething installation profile.  This is the i
 
 The dosomething repo include any Drupal core or contrib code, but instead includes make files which are run by the build-dosomething.make file:
 
-* drupal-org-core.make -- Identifies the version of core to download.  Also should include any core patches to download as well.  This list should be kept to date in the [Contrib](https://github.com/DoSomething/dosomething/wiki/Contrib) wiki, along with any notes for why we need the module.
+* **drupal-org-core.make** -- Identifies the version of core to download.  Also should include any core patches to download as well.  This list should be kept to date in the [Contrib](https://github.com/DoSomething/dosomething/wiki/Contrib) wiki, along with any notes for why we need the module.
 
-* drupal-org.make -- Lists the contrib modules, libraries, and themes to download, and also lists any patches to download.  This file also defines what folder the modules should be placed into, in our instance it's "contrib".  This is to make it easier to locate the custom dosomething modules, our modules directory will have 2 folders: contrib and dosomething. 
+* **drupal-org.make** -- Lists the contrib modules, libraries, and themes to download, and also lists any patches to download.  This file also defines what folder the modules should be placed into, in our instance it's "contrib".  This is to make it easier to locate the custom dosomething modules, our modules directory will have 2 folders: contrib and dosomething. 
 
 ## Upgrades
 
@@ -17,6 +17,10 @@ To upgrade core, the version number should be changed in the drupal-org-core.mak
 To upgrade contrib modules or themes, the version number should be updated in the drupal-org.make file.  Patches for individual modules should also be placed into the file as well.  
 
 
-## Builds 
+## Builds
+
+Running build.sh will create a html directory in the working folder.  This is the actual Drupal codebase which is downloaded from drupal.org when the make files are run, including the contrib modules defined in the drupal-org.make file.
+
+The non-core modules, themes, and libraries will be found in the html/profiles/dosomething directory.
 
 todo: How to rebuild without doing a site install.
