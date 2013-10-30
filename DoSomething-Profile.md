@@ -10,7 +10,7 @@ The dosomething repo include any Drupal core or contrib code, but instead includ
 
 Running build.sh will create a html directory in the working folder.  This is the actual Drupal codebase which is downloaded from drupal.org when the make files are run, including the contrib modules defined in the drupal-org.make file.
 
-The non-core modules, themes, and libraries will be found in the html/profiles/dosomething directory.
+The non-core modules, themes, and libraries will be found in the html/profiles/dosomething directory.  The "html/profiles/dosomething/modules/dosomething" directory is a symlink to the root directory "modules/dosomething", as is the corresponding themes directory (See #51)
 
 ## Upgrades
 
