@@ -1,6 +1,7 @@
 Welcome to the wiki for the dosomething repo.
 
-[Development](https://github.com/DoSomething/dosomething/wiki/Development)
+* [Getting Started / Development](https://github.com/DoSomething/dosomething/wiki/Development)
+* [Contrib modules](https://github.com/DoSomething/dosomething/wiki/Contrib)
 
 ## Releases
 
