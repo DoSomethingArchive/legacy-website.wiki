@@ -14,7 +14,10 @@ There should be an issue created for each contrib module (or core) update that n
 To upgrade core, the version number should be changed in the drupal-org-core.make file.  Core patches will also be added to this file as well.
 
 ### Contrib
-To upgrade contrib modules or themes, the version number should be updated in the drupal-org.make file.  Patches for individual modules should also be placed into the file as well.  
+To upgrade contrib modules or themes, the version number should be updated in the drupal-org.make file.  Patches for individual modules should also be placed into the file as well.
+
+### Testing
+To test locally, instead of running the build file, you'll need to upgrade core or the contrib module locally.  This can be done using `drush dl`.  If all looks good, then make the change in the .make file and open a pull request.
 
 
 ## Builds
@@ -23,4 +26,7 @@ Running build.sh will create a html directory in the working folder.  This is th
 
 The non-core modules, themes, and libraries will be found in the html/profiles/dosomething directory.
 
-todo: How to rebuild without doing a site install.
+## Todo
+
+* How to build without doing a site-install
+* How deployment works
