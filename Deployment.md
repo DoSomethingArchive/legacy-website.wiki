@@ -4,6 +4,8 @@ How to build the internet.
 
 Deployments are executed via Hubot script in Hipchat daily Monday through Thursday, around 4pm.
 
+Each production deployment is a minor release.
+
 ## QA
 
 The QA site is updated automatically every time code is pushed to the dev branch in the dosomething repo.
