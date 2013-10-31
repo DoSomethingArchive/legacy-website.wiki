@@ -8,7 +8,7 @@ Each content type should be defined in a separate feature module, with naming co
 * meta tag settings
 * pathauto pattern variable
 
-All changes made to the content type, e.g. adding, modifying, deleting fields should be tracked with in the feature.
+All changes made to the content type, e.g. adding, modifying, deleting fields, should have the corresponding changes updated in the feature module.
 
 
 ### Views
