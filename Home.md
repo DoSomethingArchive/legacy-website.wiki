@@ -3,6 +3,7 @@ Welcome to the wiki for the dosomething repo.
 * [Getting Started / Development](https://github.com/DoSomething/dosomething/wiki/Development)
 * [DoSomething Installation Profile](https://github.com/DoSomething/dosomething/wiki/DoSomething-Profile)
     * [Contrib modules](https://github.com/DoSomething/dosomething/wiki/Contrib)
+* [Deployment](https://github.com/DoSomething/dosomething/wiki/Deployment)
 
 ## Releases
 
