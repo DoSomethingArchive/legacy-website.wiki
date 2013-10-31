@@ -6,7 +6,7 @@ The dosomething repo include any Drupal core or contrib code, but instead includ
 
 * **drupal-org.make** -- Lists the contrib modules, libraries, and themes to download, and also lists any patches to download.  This file also defines what folder the modules should be placed into, in our instance it's "contrib".  This is to make it easier to locate the custom dosomething modules, our modules directory will have 2 folders: contrib and dosomething.
 
-This implementation keeps our commits focused on changes to our custom dosomething modules and themes, as we will only simply be tracking version numbers of core/contrib code, and not the actual core/contrib code file changes.
+This implementation keeps our commits focused on changes to our custom dosomething modules and themes, as we will only simply be tracking version numbers of core/contrib code, and not the actual core/contrib code file changes.  You'll notice that if you make changes to any of the contrib modules in the modules/contrib folder, the changes will not be tracked in git.
 
 ## Build
 
