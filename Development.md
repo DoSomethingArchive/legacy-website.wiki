@@ -26,6 +26,8 @@ You'll be making commits and pushes against your local fork.  Add the main repo 
 
 Make sure your instance passes tests locally and you create new tests for each function you write.  Write functions knowing each function should have a unit test associated with it.
 
+Lastly, make sure your changes pass [Coder](https://drupal.org/project/coder).
+
 When your changes are ready to go, open a pull request against the dev branch in the main repo. All pull requests should reference at least one open issue(s) that it fixes or addresses.  Pull requests which close out an issue [should do so within the description](https://github.com/blog/1506-closing-issues-via-pull-requests).
 
 ## Coding standards
