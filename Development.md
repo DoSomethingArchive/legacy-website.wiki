@@ -22,9 +22,11 @@ Change to the `/vagrant/html` directory (`cd /vagrant/html` after running `vagra
 
 ## Contributing
 
-You'll be making commits and pushes against your local fork.  Add the main repo as an upstream remote to help you keep your fork up to date. (`git remote add upstream git@github.com:DoSomething/dosomething.git`)
+You'll be making commits and pushes against your local fork.
+* Add the main repo as an upstream remote to help you keep your fork up to date. (`git remote add upstream git@github.com:DoSomething/dosomething.git`)
 
-Make sure your instance passes tests locally and you create new tests for each function you write.  Write functions knowing each function should have a unit test associated with it.
+Make sure your instance passes tests locally and you create new tests for each function you write.  
+* Write your functions knowing each function should have a unit test associated with it.  Break them out into smaller functions to easily test where things break.
 
 Lastly, make sure your changes pass [Coder](https://drupal.org/project/coder).
 
