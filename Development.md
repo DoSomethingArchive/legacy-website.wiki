@@ -34,7 +34,7 @@ The [Drupal coding standards](https://drupal.org/coding-standards) apply everywh
 
 If those standards don't cover your situation, document additional standards in this wiki.
 
-## Documentation in Comments
+### Documentation
 
 All modules and functions should include comments that document why and how the code is used, as per [Drupal's API documentation standards](https://drupal.org/coding-standards/docs).
 
