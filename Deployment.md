@@ -10,6 +10,6 @@ Each production deployment is a minor release.
 
 The QA site is updated automatically every time code is pushed to the dev branch in the dosomething repo.
 
-The QA database dis refreshed every morning with a backup from the staging server via Jenkins.
+The QA database is refreshed every morning with a backup from the staging server via Jenkins.
 
 Todo: Building feature branches
