@@ -31,3 +31,8 @@ The ds script will build your local environment using the [DoSomething installat
 
 * Running the build and using your existing database
 
+### Drush
+
+To run drush commands, you must be within the vagrant instance, and in the webroot:
+
+` cd /vagrant/html`
