@@ -16,11 +16,10 @@ To get started, please confirm that you have [Vagrant](http://docs-v1.vagrantup.
     * Your environment will be available at localhost:8888, although Drupal is not installed yet (see next step).
     * The webroot of localhost:8888 is the `/vagrant/html` directory. You can `cd /vagrant/html` after running `vagrant ssh` to edit your files.
 
-5. Run the following from `/vagrant` directory :
+5. Run the following from `/vagrant` directory to install the site :
 
 `sh ds build --install`.
 
-This installs the DoSomething profile.  
 
 ### ds script
 
