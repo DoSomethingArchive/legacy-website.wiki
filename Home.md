@@ -39,4 +39,4 @@ A task like "figure out caching strategy" is too broad to create an issue for, i
 
 Items we need documentation for:
 
-* Big picture of how deployment works.  Do we run the build script?  See #77
+* Big picture of how deployment works.  Do we run the build script?  See [#77](https://github.com/DoSomething/dosomething/issues/77)
