@@ -31,7 +31,7 @@ A task like "figure out caching strategy" is too broad to create an issue for, i
 
 * Internal infrastructure, such as info about our QA or production environment, should be documented in the DoSomething Tech Wiki.
 
-* This wiki is for documentating:
+* This wiki is for documenting:
     * Site architecture
     * Development process
 
