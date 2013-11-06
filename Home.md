@@ -3,7 +3,7 @@ Welcome to the wiki for the dosomething repo.
 * [Building your local environment](https://github.com/DoSomething/dosomething/wiki/Building-your-local-environment)
 * [Contributing](https://github.com/DoSomething/dosomething/wiki/Contributing)
 * [DoSomething Installation Profile](https://github.com/DoSomething/dosomething/wiki/DoSomething-Profile)
-    * [Contrib modules](https://github.com/DoSomething/dosomething/wiki/Contrib)
+    * [Contrib modules](https://github.com/DoSomething/dosomething/wiki/Contrib-modules)
     * [DoSomething modules](https://github.com/DoSomething/dosomething/wiki/DoSomething-modules)
 
 ## Releases
