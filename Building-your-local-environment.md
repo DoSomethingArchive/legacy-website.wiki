@@ -1,10 +1,10 @@
-## Requirements
+### Requirements
 
 DoSomething uses Salty [Vagrant](http://docs-v1.vagrantup.com/v1/docs/getting-started/) for our development box.
 
 To get started, please confirm that you have [Vagrant](http://docs-v1.vagrantup.com/v1/docs/getting-started/) and [VirtualBox](https://www.virtualbox.org/wiki/Downloads) installed.  For more information, go to https://www.virtualbox.org/wiki/Downloads.
 
-## Setup
+### Setup
 
 1. Fork the dosomething repo.  The dosomething repo's main branch is dev.
 
@@ -22,7 +22,7 @@ To get started, please confirm that you have [Vagrant](http://docs-v1.vagrantup.
 
 This installs the DoSomething profile.  
 
-## ds script
+### ds script
 
 The ds script will build your local environment using the [DoSomething installation profile](https://github.com/DoSomething/dosomething/wiki/DoSomething-Profile).  
 
