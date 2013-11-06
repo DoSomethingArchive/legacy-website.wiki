@@ -1,6 +1,10 @@
+## Requirements
+
 DoSomething uses Salty [Vagrant](http://docs-v1.vagrantup.com/v1/docs/getting-started/) for our development box.
 
 To get started, please confirm that you have [Vagrant](http://docs-v1.vagrantup.com/v1/docs/getting-started/) and [VirtualBox](https://www.virtualbox.org/wiki/Downloads) installed.  For more information, go to https://www.virtualbox.org/wiki/Downloads.
+
+## Setup
 
 1. Fork the dosomething repo.  The dosomething repo's main branch is dev.
 
@@ -8,10 +12,23 @@ To get started, please confirm that you have [Vagrant](http://docs-v1.vagrantup.
 
 3. To start up your environment,  run `vagrant up` from the application directory.  It will take some time to set everything up. 
 
-4. When `vagrant up` is complete, run `vagrant ssh`.  This will take you into the mounted application.
+4. When `vagrant up` is complete, run `vagrant ssh`.  This will take you into the mounted application.  
+* Your environment will be available at localhost:8888, although Drupal is not installed yet (see next step).
+* The webroot of localhost:8888 is the `/vagrant/html` directory. You can `cd /vagrant/html` after running `vagrant ssh` to edit your files.
 
-Your environment will be available at localhost:8888.
+5. Run the following from `/vagrant` directory :
 
-If you see a "Not Found" error, run the following from `/vagrant`: `sh ds build --install`.  The ds.sh script will build your local environment using the [DoSomething installation profile](https://github.com/DoSomething/dosomething/wiki/DoSomething-Profile).
+`sh ds build --install`.
 
-Change to the `/vagrant/html` directory (`cd /vagrant/html` after running `vagrant ssh`) to edit your files.
+This installs the DoSomething profile.  
+
+## ds script
+
+The ds script will build your local environment using the [DoSomething installation profile](https://github.com/DoSomething/dosomething/wiki/DoSomething-Profile).  
+
+`ds --help` will list out all of the various options for the script including:
+
+* Running the build with from a clean database
+
+* Running the build and using your existing database
+
