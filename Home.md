@@ -15,9 +15,9 @@ The 3rd digit is a minor release, for everytime we push code. The 2nd digit indi
 
 ## Documentation
 
-* Module and theme specific documentation should live as [block comments inside the files they document](https://github.com/DoSomething/dosomething/wiki/Development#documentation).
+* Module and theme specific documentation should be documented in [block comments inside the files they document](https://github.com/DoSomething/dosomething/wiki/Development#documentation).
 
-* Internal infrastructure, such as logging into QA or production, should live in the DoSomething Tech Wiki.
+* Internal infrastructure, such as info about our QA or production environment, should be documented in the DoSomething Tech Wiki.
 
 * This wiki is for documentating:
     * Site architecture
