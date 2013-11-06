@@ -34,7 +34,7 @@ A task like "figure out caching strategy" is too broad to create an issue for, i
     * Site architecture
     * Development process
 
-## Todo
+### Todo
 
 Items we need documentation for:
 
