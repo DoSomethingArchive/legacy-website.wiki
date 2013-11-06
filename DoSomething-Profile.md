@@ -28,9 +28,3 @@ If we need to patch a contrib module, we need to post the patch to the correspon
 
 ### Testing
 To test locally, instead of running the build file, you'll need to upgrade core or the contrib module locally first via `drush dl`, before committing any changes to the make files.  If all looks good, then make the change to the version number in the .make file, and open a pull request.
-
-
-## Todo
-
-* How to build without doing a site-install
-* How deployment works
