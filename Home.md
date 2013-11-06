@@ -13,6 +13,16 @@ The 1.0.0 release will be a fully functional Drupal instance using the "dosometh
 
 The 3rd digit is a minor release, for everytime we push code. The 2nd digit indicates a feature release, where a new feature / functionality set has been added.  The 1st digit is the big one.  Once we get to 1.0.0, we can determine what 2.0.0 will be.
 
+## Documentation
+
+* Module and theme specific documentation should live as [block comments inside the files they document](https://github.com/DoSomething/dosomething/wiki/Development#documentation).
+
+* Internal infrastructure, such as logging into QA or production, should live in the DoSomething Tech Wiki.
+
+* This wiki is for documentating:
+    * Site architecture
+    * Development process
+
 ## Issues
 
 Issues (as in Github issues) should be used for actionable tasks only.  If you're writing code, there should be [a corresponding issue](https://github.com/DoSomething/dosomething/wiki/Development#contributing) to whatever you're working on.
