@@ -41,4 +41,8 @@ To run drush commands, you must be within the vagrant instance, and in the webro
 
 To run MySQL, you must do so as root:
 
-`mysql -uroot`
+````
+mysql -uroot
+use dosomething;
+show tables;
+````
