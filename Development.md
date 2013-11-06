@@ -22,7 +22,7 @@ Change to the `/vagrant/html` directory (`cd /vagrant/html` after running `vagra
 
 ## Contributing
 
-You'll be making commits and pushes against your local fork.
+You'll be making commits and pushes against your local fork.  **All work being done should correspond to an open Github issue(s).**
 
 * Add the main repo as an upstream remote to keep your fork up to date.
     * `git remote add upstream git@github.com:DoSomething/dosomething.git`
@@ -33,11 +33,14 @@ You'll be making commits and pushes against your local fork.
     * `git push origin dev`
 
 Make sure your instance passes tests locally and you create new tests for each function you write.  
-* Write your functions knowing each function should have a unit test associated with it.  Break them out into smaller functions to easily test where things break.
+* Write your functions knowing each function should have a unit test associated with it.  
+    * Split your code out into smaller functions to easily write unit tests for each function.
 
 Lastly, make sure your changes pass [Coder](https://drupal.org/project/coder).
 
-When your changes are ready to go, open a pull request against the dev branch in the main repo. All pull requests should reference at least one open issue(s) that it fixes or addresses.  Pull requests which close out an issue [should do so within the description](https://github.com/blog/1506-closing-issues-via-pull-requests).
+When your changes are ready to go, open a pull request against the dev branch in the main repo. 
+* All pull requests should reference at least one open issue(s) that it fixes or addresses.  
+* Pull requests which close out an issue [should do so within the description](https://github.com/blog/1506-closing-issues-via-pull-requests).
 
 ## Coding standards
 
@@ -49,4 +52,4 @@ If those standards don't cover your situation, document additional standards in 
 
 All modules and functions should include comments that document why and how the code is used, as per [Drupal's API documentation standards](https://drupal.org/coding-standards/docs).
 
-Every new feature needs an issue for corresponding documentation around the work done.  Because this documentation is included in the comments of the codebase, a pull request which adds documentation should reference the corresponding issue to resolve it.
+Every new feature should have an issue for writing documentation for the work done.  Because this documentation is included in the comments of the codebase, the pull request which adds the documentation should reference the corresponding issue to resolve it.
