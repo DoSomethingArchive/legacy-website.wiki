@@ -33,3 +33,11 @@ A task like "figure out caching strategy" is too broad to create an issue for, i
 * This wiki is for documentating:
     * Site architecture
     * Development process
+
+## Todo
+
+Items we need documentation for:
+
+* How to build without doing a site-install
+
+* How deployment works
