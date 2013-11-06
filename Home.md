@@ -17,6 +17,12 @@ The 2nd digit indicates a feature release, where a new feature / functionality s
 
 The 3rd digit is a minor release, for everytime we push code.
 
+### Issues
+
+Issues (as in Github issues) should be used for actionable tasks only.  If you're writing code, there should be [a corresponding issue](https://github.com/DoSomething/dosomething/wiki/Development#contributing) to whatever you're working on.
+
+A task like "figure out caching strategy" is too broad to create an issue for, it should exist as part of a milestone description.
+
 
 ## Documentation
 
@@ -27,9 +33,3 @@ The 3rd digit is a minor release, for everytime we push code.
 * This wiki is for documentating:
     * Site architecture
     * Development process
-
-## Issues
-
-Issues (as in Github issues) should be used for actionable tasks only.  If you're writing code, there should be [a corresponding issue](https://github.com/DoSomething/dosomething/wiki/Development#contributing) to whatever you're working on.
-
-A task like "figure out caching strategy" is too broad to create an issue for, it should exist as part of a milestone description.
