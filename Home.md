@@ -39,6 +39,4 @@ A task like "figure out caching strategy" is too broad to create an issue for, i
 
 Items we need documentation for:
 
-* Local environment: How to build without doing a site-install
-
-* Related: How deployment works.  Do we run the build script?
+* Big picture of how deployment works.  Do we run the build script?  See #77
