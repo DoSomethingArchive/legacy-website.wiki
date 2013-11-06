@@ -30,7 +30,7 @@ You'll be making commits and pushes against your local fork.
 * Regularly rebase upstream to keep up to date:
     * `git fetch`
     * `git rebase upstream/dev`
-    * `git push origin/dev`
+    * `git push origin dev`
 
 Make sure your instance passes tests locally and you create new tests for each function you write.  
 * Write your functions knowing each function should have a unit test associated with it.  Break them out into smaller functions to easily test where things break.
