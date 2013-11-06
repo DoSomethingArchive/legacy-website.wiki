@@ -43,6 +43,6 @@ To run MySQL, you must do so as root:
 
 ````
 mysql -uroot
-use dosomething;
-show tables;
+USE dosomething;
+SHOW TABLES;
 ````
