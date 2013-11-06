@@ -13,8 +13,8 @@ To get started, please confirm that you have [Vagrant](http://docs-v1.vagrantup.
 3. To start up your environment,  run `vagrant up` from the application directory.  It will take some time to set everything up. 
 
 4. When `vagrant up` is complete, run `vagrant ssh`.  This will take you into the mounted application.  
-* Your environment will be available at localhost:8888, although Drupal is not installed yet (see next step).
-* The webroot of localhost:8888 is the `/vagrant/html` directory. You can `cd /vagrant/html` after running `vagrant ssh` to edit your files.
+    * Your environment will be available at localhost:8888, although Drupal is not installed yet (see next step).
+    * The webroot of localhost:8888 is the `/vagrant/html` directory. You can `cd /vagrant/html` after running `vagrant ssh` to edit your files.
 
 5. Run the following from `/vagrant` directory :
 
