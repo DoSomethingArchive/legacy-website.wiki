@@ -12,6 +12,6 @@ To get started, please confirm that you have [Vagrant](http://docs-v1.vagrantup.
 
 Your environment will be available at localhost:8888.
 
-If you see a "Not Found" error, run the following from `/vagrant`: `sh build.sh`.  The build.sh script will build your local environment using the [DoSomething installation profile](https://github.com/DoSomething/dosomething/wiki/DoSomething-Profile).
+If you see a "Not Found" error, run the following from `/vagrant`: `sh ds build`.  The ds.sh script will build your local environment using the [DoSomething installation profile](https://github.com/DoSomething/dosomething/wiki/DoSomething-Profile).
 
 Change to the `/vagrant/html` directory (`cd /vagrant/html` after running `vagrant ssh`) to edit your files.
