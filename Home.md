@@ -5,6 +5,7 @@ Welcome to the wiki for the dosomething repo.
 * [DoSomething Installation Profile](https://github.com/DoSomething/dosomething/wiki/DoSomething-Profile)
     * [Contrib modules](https://github.com/DoSomething/dosomething/wiki/Contrib-modules)
     * [DoSomething modules](https://github.com/DoSomething/dosomething/wiki/DoSomething-modules)
+* [Deployments](https://github.com/DoSomething/dosomething/wiki/Deployments)
 
 ## Releases
 
@@ -34,9 +35,3 @@ A task like "figure out caching strategy" is too broad to create an issue for, i
 * This wiki is for documenting:
     * Site architecture
     * Development process
-
-### Todo
-
-Items we need documentation for:
-
-* Big picture of how deployment works.  Do we run the build script?  See [#77](https://github.com/DoSomething/dosomething/issues/77)
