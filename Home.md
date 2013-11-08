@@ -28,7 +28,8 @@ A task like "figure out caching strategy" is too broad to create an issue for, i
 
 ## Documentation
 
-* Module and theme specific documentation should be documented via [block comments within the files they document](https://github.com/DoSomething/dosomething/wiki/Development#documentation).
+* Module and theme specific documentation should be documented via [Doxygen comments within the files they document](https://github.com/DoSomething/dosomething/wiki/Development#documentation).  
+    * These comments are compiled into documentation reference files which can be found at http://dosomething.github.io/dosomething/files.html.
 
 * Internal infrastructure, such as info about our QA or production environment, should be documented in the DoSomething Tech Wiki.
 
