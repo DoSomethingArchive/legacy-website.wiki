@@ -1,3 +1,18 @@
+## Tests
+
+All tests need to include a $profile variable, in order for SimpleTest to find the modules directory.  
+
+Per https://drupal.org/comment/4909532#comment-4909532:
+````
+<?php
+class MyTestCase extends DrupalWebTestCase
+  // Needed to be able to test the module inside an installation profile
+  protected $profile = 'my_profile';
+  ...
+?>
+````
+
+
 ## Features
 
 ### Content Types
