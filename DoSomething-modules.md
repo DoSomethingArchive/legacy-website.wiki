@@ -1,6 +1,6 @@
 ## Tests
 
-All tests need to include a $profile variable, in order for SimpleTest to find the modules directory.  
+All web tests need to include a $profile variable, in order for SimpleTest to find the modules directory.  
 
 Per https://drupal.org/comment/4909532#comment-4909532:
 ````
