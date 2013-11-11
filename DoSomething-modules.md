@@ -5,9 +5,9 @@ All tests need to include a $profile variable, in order for SimpleTest to find t
 Per https://drupal.org/comment/4909532#comment-4909532:
 ````
 <?php
-class MyTestCase extends DrupalWebTestCase
-  // Needed to be able to test the module inside an installation profile
-  protected $profile = 'my_profile';
+class DoSomethingModuleTestCase extends DrupalWebTestCase
+  // Needed to be able to test the module inside the DoSomething installation profile:
+  protected $profile = 'dosomething';
   ...
 ?>
 ````
