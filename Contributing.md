@@ -3,7 +3,7 @@ You'll be making commits and pushes against your local fork.  **All work being d
 ### Where to write code
 
 You should be making changes within the `modules/dosomething` and `themes/dosomething` directories **in the root**, not within anywhere the `html` directory, which is not tracked by git.  
-* The changes you make in these directories are applied to your localhost's expected module/theme directories in html via symlinks in the [ds build script](https://github.com/DoSomething/dosomething/wiki/Building-your-local-environment#ds-script).
+* The changes you make in these directories are applied to your localhost's expected module/theme subdirectories in `html `via symlinks in the [ds build script](https://github.com/DoSomething/dosomething/wiki/Building-your-local-environment#ds-script).
 
 ### Using git rebase to keep up to date
 
