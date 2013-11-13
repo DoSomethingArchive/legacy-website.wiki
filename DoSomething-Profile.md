@@ -1,4 +1,4 @@
-The dosomething repo includes a Dosomething installation profile.  This is the installation profile that is executed when running the build.sh script, which runs `drush make build-dosomething.make`. 
+The dosomething repo includes a Dosomething installation profile, and a makefile which can be executed to install the profile: `drush make build-dosomething.make`. 
 
 The dosomething repo include any Drupal core or contrib code, but instead includes make files which are run by the build-dosomething.make file:
 
