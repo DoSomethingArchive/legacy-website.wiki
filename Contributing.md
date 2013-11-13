@@ -24,7 +24,13 @@ Make sure your instance passes tests locally and you create new tests for each f
 
 ### Coder
 
-Lastly, make sure your changes pass [Coder](https://drupal.org/project/coder).
+Your code must pass the standards set by the [Coder module](https://drupal.org/project/coder).  Assuming that your site instance is already built, there are several ways to confirm that your code passes:
+
+1. From the command line, run `codercs YOURFILE`.  This will run PHP CodeSniffer with the Drupal standards and return a text table of results.
+
+2. Visit http://localhost:8888/admin/config/development/coder and run tests through the UI.
+
+All code will also be analyzed and judged when a new pull request is opened.  The hook system will automatically post inline comments to your pull request if there is something wrong.
 
 ### Open pull request against `dosomething/dev`
 
