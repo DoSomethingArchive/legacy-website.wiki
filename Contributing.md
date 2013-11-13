@@ -2,7 +2,8 @@ You'll be making commits and pushes against your local fork.  **All work being d
 
 ### Where to write code
 
-You should be making changes within the `modules/dosomething` and `themes/dosomething` directories **in the root**, not within anywhere the html directory, which is not tracked by git.  The changes you make in these root folders will apply to the site because the `html/profiles/dosomething/modules/dosomething` and `html/profiles/dosomething/themes/dosomething` directories symlink to the respective folders on root from which you should be working. 
+You should be making changes within the `modules/dosomething` and `themes/dosomething` directories **in the root**, not within anywhere the html directory, which is not tracked by git.  
+* The changes you make in these root folders will apply to the site because the `html/profiles/dosomething/modules/dosomething` and `html/profiles/dosomething/themes/dosomething` directories symlink to the respective folders on root from which you should be working. 
 
 ### Using git rebase to keep up to date
 
