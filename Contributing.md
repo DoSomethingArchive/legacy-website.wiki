@@ -1,5 +1,7 @@
 You'll be making commits and pushes against your local fork.  **All work being done should correspond to an open Github issue(s).**
 
+### Using git rebase to keep up to date
+
 * Add the main repo as an upstream remote to keep your fork up to date.
     * `git remote add upstream git@github.com:DoSomething/dosomething.git`
 
@@ -8,11 +10,18 @@ You'll be making commits and pushes against your local fork.  **All work being d
     * `git rebase upstream/dev`
     * `git push origin dev`
 
-Make sure your instance passes tests locally and you create new tests for each function you write.  
+### Writing SimpleTests
+
+Make sure your instance passes tests locally and you create new tests for each function you write.
+
 * Write your functions knowing each function should have a unit test associated with it.  
     * Split your code out into smaller functions to easily write unit tests for each function.
 
+### Coder
+
 Lastly, make sure your changes pass [Coder](https://drupal.org/project/coder).
+
+### Open pull request against dosomething/dev
 
 When your changes are ready to go, open a pull request against the dev branch in the main repo. 
 * All pull requests should reference at least one open issue(s) that it fixes or addresses.  
