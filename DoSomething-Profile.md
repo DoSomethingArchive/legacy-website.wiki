@@ -8,11 +8,6 @@ The dosomething repo include any Drupal core or contrib code, but instead includ
 
 This implementation keeps our commits focused on changes to our custom dosomething modules and themes, as we will only simply be tracking version numbers of core/contrib code, and not the actual core/contrib code file changes.  You'll notice that if you make changes to any of the contrib modules in the modules/contrib folder (which you should never do, bad bad bad), but if you do, the changes will not be tracked in git.
 
-## DS script
-
-The ds script will create a html directory in the working folder.  This is the root directory of your localhost:888, and it's the actual Drupal codebase which is downloaded from drupal.org when the make files are run, including the contrib modules defined in the drupal-org.make file.
-
-The non-core modules, themes, and libraries will be found in the html/profiles/dosomething directory.  The "html/profiles/dosomething/modules/dosomething" directory is a symlink to the root directory "modules/dosomething", as is the corresponding themes directory (See #51)
 
 ## Upgrades
 
