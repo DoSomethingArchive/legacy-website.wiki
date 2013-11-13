@@ -7,7 +7,7 @@
 | Features | Used to store definitions of content types, views, and other DB specific Drupal things in code instead of in the DB. | http://drupal.org/project/features |
 | Libraries | Provides API to use 3rd party code as libraries. | http://drupal.org/project/libraries |
 | MailSystem | Provides an Administrative UI and Developers API for safely updating the mail_system configuration variable. | http://drupal.org/project/mailsystem |
-| Mandrill | DoSomething's middle man with MailChimp | http://drupal.org/project/metatag |
+| Mandrill | Integrates Mandrill's transactional email service with the Drupal mail system. | http://drupal.org/project/mandrill |
 | Metatag | Allows editors to add meta tags for various nodes, views, and other pages. | http://drupal.org/project/metatag |
 | Module Filter | Simple module which organizes the admin/modules list into groups by functionality. | http://drupal.org/project/module_filter |
 | Optimizely | Allows A/B testing on live site with the [Optimizely](https://www.optimizely.com/) service.  Version 2.x is maintained by our very own [@DeeZone](https://github.com/deezone). | http://drupal.org/project/optimizely |
