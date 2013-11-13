@@ -1,6 +1,7 @@
 | Module      | Description   | Link
 |:------------|:-------------|:--------
 | Admin Menu  | Provides an admin menu which is superior to Drupal's core Toolbar module | http://drupal.org/project/admin_menu |
+| Coder | Provides automated PHP code review. | http://drupal.org/project/coder |
 | CTools | Powers views, and provides functionality for plugins, ajax stuff. | http://drupal.org/project/ctools |
 | Date | Provides a Date API and calendar pop-up widget for Date fields. | http://drupal.org/project/date |
 | Features | Used to store definitions of content types, views, and other DB specific Drupal things in code instead of in the DB. | http://drupal.org/project/features |
