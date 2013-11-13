@@ -26,7 +26,7 @@ Make sure your instance passes tests locally and you create new tests for each f
 
 Lastly, make sure your changes pass [Coder](https://drupal.org/project/coder).
 
-### Open pull request against dosomething/dev
+### Open pull request against `dosomething/dev`
 
 When your changes are ready to go, open a pull request against the dev branch in the main repo. 
 * All pull requests should reference at least one open issue(s) that it fixes or addresses.  
