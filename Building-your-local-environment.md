@@ -31,6 +31,10 @@ The ds script will build your local environment using the [DoSomething installat
 
 * Running the build and using your existing database
 
+The ds script creates a `html` directory in the working folder.  This is the root directory of your localhost:888, and it's the actual Drupal codebase which is downloaded from drupal.org when the make files are run, including the contrib modules defined in the drupal-org.make file.
+
+Contributed and custom modules, themes, and libraries will be found in the html/profiles/dosomething directory.  The "html/profiles/dosomething/modules/dosomething" directory is a symlink to the root directory "modules/dosomething", as is the corresponding themes directory (See #51)
+
 ### Drush
 
 To run drush commands, you must be within the vagrant instance, and in the webroot:
