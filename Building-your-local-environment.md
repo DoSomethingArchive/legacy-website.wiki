@@ -4,6 +4,10 @@ DoSomething uses Vagrant and [Vagrant](http://docs-v1.vagrantup.com/v1/docs/gett
 
 To get started, please confirm that you have [Vagrant](http://docs-v1.vagrantup.com/v1/docs/getting-started/) and [VirtualBox](https://www.virtualbox.org/wiki/Downloads) installed.  For more information, go to https://www.virtualbox.org/wiki/Downloads.
 
+Once Vagrant is available, you should have the `vagrant` command in your CLI. To install Salty Vagrant, run
+
+`vagrant plugin install vagrant-salt`
+
 ### Setup
 
 1. Fork the dosomething repo.  The dosomething repo's main branch is dev.
