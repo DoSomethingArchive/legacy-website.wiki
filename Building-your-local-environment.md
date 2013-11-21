@@ -8,6 +8,10 @@ Once Vagrant is available, you should have the `vagrant` command in your CLI. To
 
 `vagrant plugin install vagrant-salt`
 
+To check whether it's already installed on your machine, run
+
+`vagrant plugin list`
+
 ### Setup
 
 1. Fork the dosomething repo.  The dosomething repo's main branch is dev.
