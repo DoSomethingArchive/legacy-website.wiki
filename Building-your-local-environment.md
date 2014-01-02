@@ -14,23 +14,23 @@ To check whether it's already installed on your machine, run
 
 ### Setup
 
-1. Fork the dosomething repo.  The dosomething repo's main branch is dev.
+1) Fork the dosomething repo.  The dosomething repo's main branch is dev.
 
-2. Clone your fork locally.
+2) Clone your fork locally.
 
-3. Because Vagrant uses [SSH agent forwarding](http://stackoverflow.com/questions/11955525/how-to-use-ssh-agent-forwarding-with-vagrant-ssh), make sure your local SSH key -- the one you use with GitHub -- is ready to be used. Try `ssh-add -L`. If your key is listed, you're good. If not, add it like this: `ssh-add ~/.ssh/[my key]`.
+3) Because Vagrant uses [SSH agent forwarding](http://stackoverflow.com/questions/11955525/how-to-use-ssh-agent-forwarding-with-vagrant-ssh), make sure your local SSH key -- the one you use with GitHub -- is ready to be used. Try `ssh-add -L`. If your key is listed, you're good. If not, add it like this: `ssh-add ~/.ssh/[my key]`.
 
-4. To start up your environment,  run `vagrant up` from the application directory.  It will take some time to set everything up. 
+4) To start up your environment,  run `vagrant up` from the application directory.  It will take some time to set everything up. 
 
-5. When `vagrant up` is complete, run `vagrant ssh`.  This will take you into the mounted application. 
+5) When `vagrant up` is complete, run `vagrant ssh`.  This will take you into the mounted application. 
 
-6. Go make some coffee. Step 5 takes 15–20 minutes to complete. 
+6) Go make some coffee. Step 5 takes 20–30 mins to complete!
 
-7. Run the following from `/vagrant` directory to install the site :
+7) Run the following from `/vagrant` directory to install the site :
 
 `sh ds build --install`.
 
-8. Edit your local host file and add the development hostname.  This is required to make sure that securepages and cookies work properly.
+8) Edit your local host file and add the development hostname.  This is required to make sure that securepages and cookies work properly.
 
 ````
 sudo vi /etc/hosts
@@ -42,7 +42,7 @@ Add this line to the file and save:
 127.0.0.1 dev.dosomething.org
 ````
 
-9. You're done!
+9) You're done!
 
     * Your environment will be available at localhost:8888.
     * The webroot of localhost:8888 is the `/vagrant/html` directory. 
