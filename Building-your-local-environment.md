@@ -43,9 +43,8 @@ Add this line to the file and save:
 ````
 
 9) You're done!
-
-    * Your environment will be available at localhost:8888.
-    * The webroot of localhost:8888 is the `/vagrant/html` directory. 
+* Your environment will be available at localhost:8888.
+* The webroot of localhost:8888 is the `/vagrant/html` directory. 
 
 ### ds script
 
