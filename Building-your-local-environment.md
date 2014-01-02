@@ -22,15 +22,15 @@ To check whether it's already installed on your machine, run
 
 4. To start up your environment,  run `vagrant up` from the application directory.  It will take some time to set everything up. 
 
-5. When `vagrant up` is complete, run `vagrant ssh`.  This will take you into the mounted application.  
-    * Your environment will be available at localhost:8888, although Drupal is not installed yet (see next step).
-    * The webroot of localhost:8888 is the `/vagrant/html` directory. You can `cd /vagrant/html` after running `vagrant ssh` to edit your files.
+5. When `vagrant up` is complete, run `vagrant ssh`.  This will take you into the mounted application. 
 
-6. Run the following from `/vagrant` directory to install the site :
+6. Go make some coffee. Step 5 takes 15–20 minutes to complete. 
+
+7. Run the following from `/vagrant` directory to install the site :
 
 `sh ds build --install`.
 
-7.  Edit your local host file and add the development hostname.  This is required to make sure that securepages and cookies work properly.
+8.  Edit your local host file and add the development hostname.  This is required to make sure that securepages and cookies work properly.
 
 ````
 sudo vi /etc/hosts
@@ -41,6 +41,11 @@ Add this line to the file and save:
 ````
 127.0.0.1 dev.dosomething.org
 ````
+
+9. You're done!
+
+    * Your environment will be available at localhost:8888.
+    * The webroot of localhost:8888 is the `/vagrant/html` directory. 
 
 ### ds script
 
