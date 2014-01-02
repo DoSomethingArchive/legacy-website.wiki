@@ -33,7 +33,7 @@ To check whether it's already installed on your machine, run
 7.  Edit your local host file and add the development hostname.  This is required to make sure that securepages and cookies work properly.
 
 ````
-sudo vim /etc/hosts
+sudo vi /etc/hosts
 ````
 
 Add this line to the file and save:
