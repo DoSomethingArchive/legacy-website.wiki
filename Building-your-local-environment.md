@@ -1,6 +1,6 @@
 ### Requirements
 
-DoSomething uses Vagrant and [Vagrant](http://docs-v1.vagrantup.com/v1/docs/getting-started/) and [Salt](https://github.com/saltstack/salty-vagrant) for our development box.
+DoSomething uses [Vagrant 1.3.5](http://downloads.vagrantup.com/tags/v1.3.5) and [Salt](https://github.com/saltstack/salty-vagrant) for our development box.
 
 To get started, please confirm that you have [Vagrant](http://docs-v1.vagrantup.com/v1/docs/getting-started/) and [VirtualBox](https://www.virtualbox.org/wiki/Downloads) installed.  For more information, go to https://www.virtualbox.org/wiki/Downloads.
 
