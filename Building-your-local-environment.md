@@ -30,7 +30,15 @@ To check whether it's already installed on your machine, run
 
 `sh ds build --install`.
 
-8) You're done!
+8) Edit your local (not your vagrant box!) host file and add the development hostname. This is required to make sure that securepages and cookies work properly.
+
+`sudo vim /etc/hosts`
+
+Add this line to the file and save:
+
+`127.0.0.1 dev.dosomething.org`
+
+9) You're done!
 * Your environment will be available at localhost:8888.
 * The webroot of localhost:8888 is the `/vagrant/html` directory. 
 
