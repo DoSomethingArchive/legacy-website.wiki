@@ -30,7 +30,7 @@ To check whether it's already installed on your machine, run
 
 `sh ds build --install`.
 
-8.  Edit your local host file and add the development hostname.  This is required to make sure that securepages and cookies work properly.
+8. Edit your local host file and add the development hostname.  This is required to make sure that securepages and cookies work properly.
 
 ````
 sudo vi /etc/hosts
