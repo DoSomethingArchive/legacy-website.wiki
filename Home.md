@@ -23,7 +23,7 @@ The 3rd digit is a minor release, for everytime we push code.
 
 Issues (as in Github issues) should be used for actionable tasks only.  If you're writing code, there should be [a corresponding issue](https://github.com/DoSomething/dosomething/wiki/Development#contributing) to whatever you're working on.
 
-A task like "figure out caching strategy" is too broad to create an issue for, it should exist as part of a milestone description.
+A task like "figure out caching strategy" is too broad to create an issue for, it should exist as part of a milestone description.  Discussions around it should live outside of the repo via Trello cards.
 
 
 ## Documentation
