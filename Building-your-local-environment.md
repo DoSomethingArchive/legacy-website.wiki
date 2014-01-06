@@ -22,7 +22,7 @@ To check whether it's already installed on your machine, run
 
 3) Because Vagrant uses [SSH agent forwarding](http://stackoverflow.com/questions/11955525/how-to-use-ssh-agent-forwarding-with-vagrant-ssh), make sure your local SSH key -- the one you use with GitHub -- is ready to be used. Try `ssh-add -L`. If your key is listed, you're good. If not, add it like this: `ssh-add ~/.ssh/[my key]`.
 
-* **Note**: If you run `ssh-add` without arguments, it will add any of the 'standard' keys `$HOME/.ssh/identity, $HOME/.ssh/id_rsa, and $HOME/.ssh/id_dsa.`
+* **Note**: If you run `ssh-add` without arguments, it will add any of the 'standard' keys in: `$HOME/.ssh/identity, $HOME/.ssh/id_rsa, and $HOME/.ssh/id_dsa.`
 
 4) To start up your environment,  run `vagrant up` from the application directory.  It will take some time to set everything up. 
 
