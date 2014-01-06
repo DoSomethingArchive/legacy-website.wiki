@@ -24,7 +24,7 @@ To check whether it's already installed on your machine, run
 
 * **Note**: If you run `ssh-add` without arguments, it will add any of the 'standard' keys in: `$HOME/.ssh/identity, $HOME/.ssh/id_rsa, and $HOME/.ssh/id_dsa.`
 
-4) To start up your environment,  run `vagrant up` from the directory where your clone of the dosomething repo fork.  It will take some time to set everything up. 
+4) To start up your environment,  run `vagrant up` from the local directory of the clone of the dosomething repo fork.  It will take some time to set everything up. 
 
 5) When `vagrant up` is complete, run `vagrant ssh`.  This will take you into the mounted application. 
 
