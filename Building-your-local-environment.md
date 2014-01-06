@@ -8,7 +8,7 @@ Once Vagrant is available, you should have the `vagrant` command in your CLI. To
 
 `vagrant plugin install vagrant-salt`
 
-* note: If this is the first time you've run xcode you might encounter "ERROR: Failed to build gem native extension." Launch xcode and agree to the licensing terms or run gcc from the command line and "agree" to the terms. Running vagrant plugin install again should produce a clean install.
+* **Note**: If this is the first time you've run xcode you might encounter "ERROR: Failed to build gem native extension." Launch xcode and agree to the licensing terms or run gcc from the command line and "agree" to the terms. Running vagrant plugin install again should produce a clean install.
 
 To check whether it's already installed on your machine, run
 
