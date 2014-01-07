@@ -13,10 +13,10 @@ You should be making changes within the `modules/dosomething` and `themes/dosome
 * Regularly rebase upstream to keep up to date:
     * `git fetch upstream`
 
-From github.com:DoSomething/dosomething
+```From github.com:DoSomething/dosomething
 [new branch]      dev        -> upstream/dev
 [new branch]      gh-pages   -> upstream/gh-pages
-[new branch]      linting    -> upstream/linting
+[new branch]      linting    -> upstream/linting```
 
     * `git rebase upstream/dev`
     * `git push origin dev`
