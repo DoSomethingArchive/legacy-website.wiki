@@ -37,6 +37,14 @@ Add the vagrant plugin **vagrant-vbguest** to the local machine vagrant-vbguest,
 
 `vagrant plugin list` will now list both **vagrant-vbguest** and **vagrant-salt**
 
+* **Note**: You will encounter:
+Installing the Window System drivers ...fail!
+(Could not find the X.Org or XFree86 Window System.)
+An error occurred during installation of VirtualBox Guest Additions 4.3.6. Some functionality may not work as intended.
+In most cases it is OK that the "Window System drivers" installation failed.
+
+This is not an issue as none of the X-Windows functionality is installed on the Ubuntu server by default. We do everything on the command line, none of that silly GUI stuff.
+
 6) Go make some coffee. Step 5 takes 20–30 mins to complete!
 
 7) Run the following from `/vagrant` directory to install the site :
