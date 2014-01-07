@@ -32,8 +32,10 @@ To check whether it's already installed on your machine, run
 
 *[web] The guest additions on this VM do not match the installed version of VirtualBox! In most cases this is fine, but in rare cases it can cause things such as shared folders to not work properly. If you see shared folder errors, please update the guest additions within the virtual machine and reload your VM.*
 
-Add the vagrant plugin vagrant-vbguest, this will keep **guest additions** version in sync with the VirtualBox version. 
+Add the vagrant plugin **vagrant-vbguest** to the local machine vagrant-vbguest, this will keep the **guest additions** version in sync with the VirtualBox version. 
 `vagrant plugin install vagrant-vbguest`
+
+`vagrant plugin list` will now list both **vagrant-vbguest** and **vagrant-salt**
 
 6) Go make some coffee. Step 5 takes 20–30 mins to complete!
 
