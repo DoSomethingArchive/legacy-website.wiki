@@ -14,6 +14,7 @@ You should be making changes within the `modules/dosomething` and `themes/dosome
     * `git fetch upstream`
 
 ```From github.com:DoSomething/dosomething
+
 [new branch]      dev        -> upstream/dev
 [new branch]      gh-pages   -> upstream/gh-pages
 [new branch]      linting    -> upstream/linting```
