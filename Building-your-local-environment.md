@@ -49,7 +49,7 @@ This is not an issue as none of the X-Windows functionality is installed on the 
 
 7) Run the following from `/vagrant` directory to install the site :
 
-`sh ds build --install`.
+`sh ds build --install`
 
 8) Edit your local (not your vagrant box!) host file and add the development hostname. This is required to make sure that securepages and cookies work properly.
 
