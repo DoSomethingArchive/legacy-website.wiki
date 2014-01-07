@@ -30,7 +30,7 @@ To check whether it's already installed on your machine, run
 
 * **Note**: If you encounter the following during `vagrant up`
 
-[web] The guest additions on this VM do not match the installed version of VirtualBox! In most cases this is fine, but in rare cases it can cause things such as shared folders to not work properly. If you see shared folder errors, please update the guest additions within the virtual machine and reload your VM.
+*[web] The guest additions on this VM do not match the installed version of VirtualBox! In most cases this is fine, but in rare cases it can cause things such as shared folders to not work properly. If you see shared folder errors, please update the guest additions within the virtual machine and reload your VM.*
 
 Add the vagrant plugin vagrant-vbguest, this will keep **guest additions** version in sync with the VirtualBox version. 
 `vagrant plugin install vagrant-vbguest`
