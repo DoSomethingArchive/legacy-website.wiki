@@ -11,7 +11,13 @@ You should be making changes within the `modules/dosomething` and `themes/dosome
     * `git remote add upstream git@github.com:DoSomething/dosomething.git`
 
 * Regularly rebase upstream to keep up to date:
-    * `git fetch`
+    * `git fetch upstream`
+
+From github.com:DoSomething/dosomething
+ * [new branch]      dev        -> upstream/dev
+ * [new branch]      gh-pages   -> upstream/gh-pages
+ * [new branch]      linting    -> upstream/linting
+
     * `git rebase upstream/dev`
     * `git push origin dev`
 
