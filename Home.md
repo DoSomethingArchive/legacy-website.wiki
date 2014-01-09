@@ -1,7 +1,5 @@
 Welcome to the wiki for the dosomething repo.
 
-![newworld](http://4.bp.blogspot.com/-uEYUTxLPiUg/UTHJm-BwhJI/AAAAAAAAA3g/U8HiSaVbkG4/s1600/JoanneYoungImageThreeWeb.jpg)
-
 * [Building your local environment](https://github.com/DoSomething/dosomething/wiki/Building-your-local-environment)
 * [Contributing](https://github.com/DoSomething/dosomething/wiki/Contributing)
 * [DoSomething Installation Profile](https://github.com/DoSomething/dosomething/wiki/DoSomething-Profile)
