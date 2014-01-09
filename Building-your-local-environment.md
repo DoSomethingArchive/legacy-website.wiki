@@ -95,4 +95,15 @@ SHOW TABLES;
 
 Additionally, you can connect with sql pro or other sql tools with credentials:
 
+* MySQL Host: dev.dosomething.org
+* Username: root
+* Password: (none)
+* Database: dosomething
+* Port: 3306
+* SSH Host: dev.dosomething.org
+* SSH User: vagrant
+* SSH Password: vagrant
+* SSH Port: 2222
+
+
 ![sql-pro-details](http://f.cl.ly/items/2w3J251F2e3j0q3p2p3d/Screen%20Shot%202014-01-07%20at%201.41.27%20PM.png)
