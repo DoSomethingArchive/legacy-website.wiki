@@ -25,6 +25,24 @@ From github.com:DoSomething/dosomething
 
 Make sure your instance passes tests locally and you create new tests for each function you write.
 
+* For our installation profile, we need to include a `protected $profile` variable in order for tests to run, per https://drupal.org/comment/4909532#comment-4909532.  Example:
+````
+class DosomethingUserWebTestCase extends DrupalWebTestCase {
+  // Required to test inside the DoSomething profile:
+  protected $profile = 'dosomething';
+
+  public static function getInfo() {
+    return array(
+      'name' => 'DoSomething User Web Test',
+      'description' => 'Web tests for DoSomething User',
+      'group' => 'DoSomething',
+    );
+  }
+````
+
+* Another caviat of testing with an installation profile is that things will break if the profile's .info file does not list a module which a listed module depends on.  
+** Example: If `dependencies[] = dosomething_campaign` is listed, all the modules that dosomething_campaign is dependent on must also be listed.  See https://github.com/DoSomething/dosomething/pull/144 for details.
+
 * Write your functions knowing each function should have a unit test associated with it.  
     * Split your code out into smaller functions to easily write unit tests for each function.
 
