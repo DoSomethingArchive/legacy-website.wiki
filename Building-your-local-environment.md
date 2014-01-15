@@ -47,9 +47,9 @@ This is not an issue as none of the X-Windows functionality is installed on the 
 
 6) Go make some coffee. Step 5 takes 20–30 mins to complete!
 
-7) Run the following from `/vagrant/bin` directory to install the site :
+7) Run the following from `/vagrant` directory to install the site :
 
-`sh ds build --install`
+`ds build --install`
 
 8) Edit your local (not your vagrant box!) host file and add the development hostname. This is required to make sure that securepages and cookies work properly.
 
