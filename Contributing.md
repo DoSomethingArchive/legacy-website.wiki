@@ -52,6 +52,8 @@ Your code must pass the standards set by the [Coder module](https://drupal.org/p
 
 1. From the command line, run `codercs YOURFILE`.  This will run PHP CodeSniffer with the Drupal standards and return a text table of results.
 
+An alternative, run `drush drupalcs YOURFILE`.
+
 2. Visit [http://localhost:8888/admin/config/development/coder](http://localhost:8888/admin/config/development/coder) and run tests through the UI.
 
 All code will also be analyzed and judged when a new pull request is opened.  The hook system will automatically post inline comments to your pull request if there is something wrong.
