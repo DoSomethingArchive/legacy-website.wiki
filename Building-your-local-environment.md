@@ -50,6 +50,7 @@ This is not an issue as none of the X-Windows functionality is installed on the 
 7) Run the following from `/vagrant` directory to install the site :
 
 `ds build --install`
+ additionally you can run  `ds build --install --dev` it will enable devel & create nodes
 
 8) Edit your local (not your vagrant box!) host file and add the development hostname. This is required to make sure that securepages and cookies work properly.
 
