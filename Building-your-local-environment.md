@@ -47,6 +47,7 @@ This is not an issue as none of the X-Windows functionality is installed on the 
 
 6) Go make some coffee. Step 5 takes 20–30 mins to complete!
 
+**Important**
 7) Run the following from `/vagrant` directory to install the site :
 
 `ds build --install`
