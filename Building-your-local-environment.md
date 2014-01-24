@@ -47,7 +47,7 @@ This is not an issue as none of the X-Windows functionality is installed on the 
 
 6) Go make some coffee. Step 5 takes 20–30 mins to complete!
 
-7) Run the following from (**Important**) `/vagrant` directory to install the site :
+7) Run the following from `/vagrant` directory (**Important**) to install the site :
 
 `ds build --install`
  additionally you can run  `ds build --install --dev` it will enable devel and generate facts and campaigns
