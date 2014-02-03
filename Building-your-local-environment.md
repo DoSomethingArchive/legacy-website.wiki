@@ -1,3 +1,7 @@
+### Sanity check
+
+If your local environment is borked, check [this list of environment-breaking changes](https://github.com/DoSomething/dosomething/wiki/Environment-breaking-changes).
+
 ### Requirements
 
 DoSomething uses [Vagrant 1.3.5](http://downloads.vagrantup.com/tags/v1.3.5) and [Salt](https://github.com/saltstack/salty-vagrant) for our development box. 
