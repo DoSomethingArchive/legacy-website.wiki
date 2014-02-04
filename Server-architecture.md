@@ -1,7 +1,6 @@
 ### Servers
 
-**name**: Jenkins
-
+#### Jenkins
 **description**: Jenkins instance to manage builds and deployments
 
 **OS**: Ubuntu 12.04.1
