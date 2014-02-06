@@ -9,7 +9,7 @@ You should be aware of the patterns available to you in Neue and reuse them when
 ### Paraneue
 [Paraneue](http://www.github.com/dosomething/paraneue) is a Drupal base theme which pulls in styles from Neue. It also has the basic templates required to get a themed Drupal installation.
 
-## Paraneue_DoSomething
+### Paraneue_DoSomething
 **Paraneue_DoSomething** is our app-specific Drupal theme. It contains all the styles, scripts, and templates that are specific to our website (such as campaign pages).
 
 # Workflow
