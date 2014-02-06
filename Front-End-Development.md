@@ -7,10 +7,10 @@
 You should be aware of the patterns available to you in Neue and reuse them whenever possible instead of re-inventing the wheel. You can browse the pattern library by going to [styleguide.dosomething.org](http://styleguide.dosomething.org).
 
 ### Paraneue
-[Paraneue](http://www.github.com/dosomething/paraneue) is a Drupal base theme which pulls in styles from Neue. It also has the basic templates required to get a themed Drupal installation.
+[Paraneue](http://www.github.com/dosomething/paraneue) is a Drupal base theme which pulls in styles from Neue. It also has the basic templates required to get a themed Drupal installation. It is imported by the `ds build` utility when setting up your local environment, and is accessible within the `html/profiles/dosomething/themes/dosomething/paraneue` directory. This directory is a separate git repo, and will not be tracked with the rest of your changes.
 
 ### Paraneue_DoSomething
-**Paraneue_DoSomething** is our app-specific Drupal theme. It contains all the styles, scripts, and templates that are specific to our website (such as campaign pages).
+**Paraneue_DoSomething** is our app-specific Drupal theme, and lives in `lib/templates/dosomething/paraneue_dosomething`. It contains all the styles, scripts, and templates that are specific to our website (such as campaign pages).
 
 # Workflow
 Running `ds grunt --watch` from within your Vagrant box will install dependencies, lint and compile SCSS and JavaScript, run JavaScript test suites, and watch for changes.
@@ -37,4 +37,3 @@ All client-side code should be written in an anonymous function to protect it fr
 
 # Code Guidelines
 Be sure to follow our code guidelines for [SCSS](https://github.com/DoSomething/ds-neue/blob/dev/scss/README.md) and [JavaScript](https://github.com/DoSomething/ds-neue/blob/dev/js/README.md). The grunt task will attempt to automatically check your code for some common style issues, but it's ultimately your responsibility to write clean code.
-
