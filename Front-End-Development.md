@@ -18,7 +18,7 @@ Running `ds grunt --watch` from within your Vagrant box will install dependencie
 ### SCSS Development
 Each feature should live in its own partial in the `paraneue_dosomething/scss/feature` directory. "Feature" here defined as any set of independent styles that map directly to a template, module or node type (for example, static content or campaigns). Add your SCSS partial to `app.scss` to include it for compilation. You are able to use all the helper mixins and variables defined in the Neue [helpers](https://github.com/DoSomething/ds-neue/blob/dev/scss/helpers.scss) include.
 
-We write our styles mobile first. This means that we write the base styles required for a mobile device, and then progressively layer additional styles onto the element using media queries. You can use the Bourbon `@include media { ... }` mixin with the variables `$tablet` or `$desktop` to fit to our breakpoints. For more on layout see the [#wiki-layout-grids](grid documentation) below.
+We write our styles mobile first. This means that we write the base styles required for a mobile device, and then progressively layer additional styles onto the element using media queries. You can use the Bourbon `@include media { ... }` mixin with the variables `$tablet` or `$desktop` to fit to our breakpoints. For more on layout see the [layout section](https://github.com/DoSomething/dosomething/wiki/Front-End-Development#wiki-layout) below.
 
 We use [Bourbon](http://bourbon.io/docs/) for common SCSS mix-ins, and [Bourbon Neat](http://neat.bourbon.io/docs/) to build our layouts using a semantic fluid grid.
 
