@@ -33,6 +33,7 @@ We compile client-side modules using [Browserify](http://browserify.org). This l
   abed.say( template({value: 'cool cool cool'}) );
 ```
 
+All client-side code should be written in an anonymous function to protect it from the outside world, and can `export` a public API or object to be consumed by the main `App.js` file.
 
 # Code Guidelines
 Be sure to follow our code guidelines for [SCSS](https://github.com/DoSomething/ds-neue/blob/dev/scss/README.md) and [JavaScript](https://github.com/DoSomething/ds-neue/blob/dev/js/README.md). The grunt task will attempt to automatically check your code for some common style issues, but it's ultimately your responsibility to write clean code.
