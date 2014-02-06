@@ -37,3 +37,21 @@ All client-side code should be written in an anonymous function to protect it fr
 
 # Code Guidelines
 Be sure to follow our code guidelines for [SCSS](https://github.com/DoSomething/ds-neue/blob/dev/scss/README.md) and [JavaScript](https://github.com/DoSomething/ds-neue/blob/dev/js/README.md). The grunt task will attempt to automatically check your code for some common style issues, but it's ultimately your responsibility to write clean code.
+
+## Name Spacing
+All SCSS must be name spaced at the highest level of the template. For example, in `node--campaign.tpl.php` the first class of the first element in the template should be `c-wrapper`. Our global name spaces include but are not limited to `ds-…`, `js-…`, `modal-…`, `ie-…` and `hack-…` (to flag temporary overrides).
+
+This allows one to safely nest simple class names under the name space to prevent global style declarations as we are currently compiling all SCSS into a single file. [For example](https://github.com/DoSomething/dosomething/blob/dev/lib/themes/dosomething/paraneue_dosomething/scss/feature/_campaign.scss), one might have the following on the campaign page:
+```html
+<section class="step">
+  <h2 class="step-header">Section Header</h2>
+  <section class="step-content">…</section>
+</section>
+```
+None of these interior classes should be prefixed with the campaign prefix as they should only be selected as follows:
+```scss
+section.c-wrapper {
+  .step-header { style: foo; }
+  .step-content { style: foo; }
+}
+```
