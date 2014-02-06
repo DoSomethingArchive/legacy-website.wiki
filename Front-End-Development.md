@@ -16,9 +16,9 @@ You should be aware of the patterns available to you in Neue and reuse them when
 Running `ds grunt --watch` from within your Vagrant box will install dependencies, lint and compile SCSS and JavaScript, run JavaScript test suites, and watch for changes.
 
 ### SCSS Development
-Each feature should live in its own partial in the `paraneue_dosomething/scss/feature` directory. Add your SCSS partial to `app.scss` to include it for compilation. You are able to use all the helper mixins and variables defined in the Neue [helpers](https://github.com/DoSomething/ds-neue/blob/dev/scss/helpers.scss) include.
+Each feature should live in its own partial in the `paraneue_dosomething/scss/feature` directory. "Feature" here defined as any set of independent styles that map directly to a template, module or node type (for example, static content or campaigns). Add your SCSS partial to `app.scss` to include it for compilation. You are able to use all the helper mixins and variables defined in the Neue [helpers](https://github.com/DoSomething/ds-neue/blob/dev/scss/helpers.scss) include.
 
-We write our styles mobile first. This means that we write the base styles required for a mobile device, and then progressively layer additional styles onto the element using media queries. You can use the Bourbon `@include media { ... }` mixin with the variables `$tablet` or `$desktop` to fit to our breakpoints.
+We write our styles mobile first. This means that we write the base styles required for a mobile device, and then progressively layer additional styles onto the element using media queries. You can use the Bourbon `@include media { ... }` mixin with the variables `$tablet` or `$desktop` to fit to our breakpoints. For more on layout see the [#wiki-layout-grids](grid documentation) below.
 
 We use [Bourbon](http://bourbon.io/docs/) for common SCSS mix-ins, and [Bourbon Neat](http://neat.bourbon.io/docs/) to build our layouts using a semantic fluid grid.
 
@@ -55,3 +55,14 @@ section.c-wrapper {
   .step-content { style: foo; }
 }
 ```
+
+## Layout
+### General Use
+Our grid system is powered by [Bourbon Neat](http://neat.bourbon.io/), a lightweight set of SCSS mixins built by the talented people over at ThoughtBot. In keeping with our design methodology, all media queries are defined according to Mobile First. This means that devices with smaller screens will experience full-width columns by default as media queries should be triggered on these screens. This is achieved by specifying a `min-width` on the first break point. Our breakpoints can be found in [_grid-settings.scss](https://github.com/DoSomething/ds-neue/blob/dev/scss/globals/_grid-settings.scss).
+
+Layout styles should be applied to wrapper-level elements and elements given classes suffixed with `-column`. These layout-specific classes should not have many styles, if any, applied to them other than the mixin directive.
+
+### Campaign Styling
+With our campaigns in specific, you'll notice a lot of full-width treatments applied to various elements throughout the page. In order to achieve this, apply a padding mixin to all indented elements. This allows all other elements to stretch happily to the full-width of their parent element.
+
+For the hero image section a second wrapper is applied to prevent white gutters from being seen on 13" monitors of average resolution (1440x900). This wrapper receives a wider max-width. Internally, the same layout grid is applied to the interior wrapper.
