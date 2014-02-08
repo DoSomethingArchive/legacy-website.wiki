@@ -2,6 +2,9 @@
 
 If your stuff is borked, check this list against the last time you rebuilt your environment.
 
+* 07 Feb 2014 - 05:30 EST - Fact restructure. Reference fact node type instead of custom entity.
+https://github.com/DoSomething/dosomething/commit/7b067330e8622232428b72c27c4bfe06a4fd37ea
+
 * 05 Feb 2014 - 10:27 EST - Codebase re-org - https://github.com/desmondmorris/dosomething/commit/85017348cc9017feb00d51cd24dd25c4a7b8189c
 
 * 04 Feb 2014 - 12:30 EST - Drupal settings localized in settings.local.php - https://github.com/DoSomething/dosomething/commit/bf0c4569753035389a0366155f531c0588b5262a
