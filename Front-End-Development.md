@@ -9,6 +9,8 @@ You should be aware of the patterns available to you in Neue and reuse them when
 ### Paraneue
 [Paraneue](http://www.github.com/dosomething/paraneue) is a Drupal base theme which pulls in styles from Neue. It also has the basic templates required to get a themed Drupal installation. It is imported by the `ds build` utility when setting up your local environment, and is accessible within the `html/profiles/dosomething/themes/dosomething/paraneue` directory. This directory is a separate git repo, and will not be tracked with the rest of your changes.
 
+Paraneue can be updated manually by `cd`-ing into the paraneue directory in `/html/profiles/dosomething/themes/dosomething/paraneue` and running `git pull`.
+
 ### Paraneue_DoSomething
 **Paraneue_DoSomething** is our app-specific Drupal theme, and lives in `lib/templates/dosomething/paraneue_dosomething`. It contains all the styles, scripts, and templates that are specific to our website (such as campaign pages).
 
