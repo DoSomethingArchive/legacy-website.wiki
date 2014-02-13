@@ -15,7 +15,7 @@ Paraneue can be updated manually by `cd`-ing into the paraneue directory in `/ht
 **Paraneue_DoSomething** is our app-specific Drupal theme, and lives in `lib/themes/dosomething/paraneue_dosomething`. It contains all the styles, scripts, and templates that are specific to our website (such as campaign pages).
 
 # Workflow
-Running `ds grunt --watch` from within your Vagrant box will install dependencies, lint and compile SCSS and JavaScript, run JavaScript test suites, and watch for changes.
+Running `ds grunt --watch` from the /vagrant directory within your Vagrant box will install dependencies, lint and compile SCSS and JavaScript, run JavaScript test suites, and watch for changes.
 
 ### SCSS Development
 Each feature should live in its own partial in the `paraneue_dosomething/scss/feature` directory. "Feature" here defined as any set of independent styles that map directly to a template, module or node type (for example, static content or campaigns). Add your SCSS partial to `app.scss` to include it for compilation. You are able to use all the helper mixins and variables defined in the Neue [helpers](https://github.com/DoSomething/ds-neue/blob/dev/scss/helpers.scss) include.
