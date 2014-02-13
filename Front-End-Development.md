@@ -12,7 +12,7 @@ You should be aware of the patterns available to you in Neue and reuse them when
 Paraneue can be updated manually by `cd`-ing into the paraneue directory in `/html/profiles/dosomething/themes/dosomething/paraneue` and running `git pull`.
 
 ### Paraneue_DoSomething
-**Paraneue_DoSomething** is our app-specific Drupal theme, and lives in `lib/templates/dosomething/paraneue_dosomething`. It contains all the styles, scripts, and templates that are specific to our website (such as campaign pages).
+**Paraneue_DoSomething** is our app-specific Drupal theme, and lives in `lib/themes/dosomething/paraneue_dosomething`. It contains all the styles, scripts, and templates that are specific to our website (such as campaign pages).
 
 # Workflow
 Running `ds grunt --watch` from within your Vagrant box will install dependencies, lint and compile SCSS and JavaScript, run JavaScript test suites, and watch for changes.
