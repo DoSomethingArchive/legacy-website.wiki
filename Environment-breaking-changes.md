@@ -2,6 +2,9 @@
 
 If your stuff is borked, check this list against the last time you rebuilt your environment.
 
+* 18 Feb 2014 - PROPOSED - Change to drush installation method.
+https://github.com/DoSomething/dosomething/pull/612
+
 * 07 Feb 2014 - 05:30 EST - Fact restructure. Reference fact node type instead of custom entity.
 https://github.com/DoSomething/dosomething/pull/612
 
