@@ -2,7 +2,7 @@
 
 If your stuff is borked, check this list against the last time you rebuilt your environment.
 
-* 26 Feb 2014 - Proposed - drush aliases, ssh configs and ds binary update commands #872
+* 26 Feb 2014 - Proposed - drush aliases, ssh configs and ds binary update commands https://github.com/DoSomething/dosomething/pull/872
 
 * 18 Feb 2014 - 02:02 EST - Change to drush installation method.
 https://github.com/DoSomething/dosomething/pull/612
