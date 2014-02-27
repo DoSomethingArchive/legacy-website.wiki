@@ -29,3 +29,8 @@ All changes made to the content type, e.g. adding, modifying, deleting fields, s
 ### Views
 
 All views should be defined in a feature.  If the view is specific to a content type, it should live in the dosomething_content_type feature.
+
+
+## Libraries
+
+Some of our custom modules depend on PHP libraries which require installation via Composer.  Because Composer isn't in the cards for Drupal 7 any time soon, we download the git directories into the relevant libraries subdirectory, and then run `composer install` in each individual subdirectory to compile the library.  The hook_libraries_info can then point to the generated `vendor/autoload.php` file.
