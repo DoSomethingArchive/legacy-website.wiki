@@ -1,3 +1,9 @@
+## Naming conventions
+
+* reportback (not report_back)
+* mobilecommons (not mobile_commons)
+
+
 ## Tests
 
 All web tests need to include a $profile variable, in order for SimpleTest to find the modules directory.  
