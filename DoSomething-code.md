@@ -41,3 +41,18 @@ All views should be defined in a feature.  If the view is specific to a content 
 ## Libraries
 
 Some of our custom modules depend on PHP libraries which require installation via Composer.  Because Composer isn't in the cards for Drupal 7 any time soon, we download the git directories into the relevant libraries subdirectory, and then run `composer install` in each individual subdirectory to compile the library.  The hook_libraries_info can then point to the generated `vendor/autoload.php` file.
+
+
+## Images
+
+Responsive images are themed calling `dosomething_image_get_themed_image` sending in
+- Image node id
+- Ratio (portrait, landscape, square)
+- Max dimensions 
+- Alt text
+- Attributes (class etc)
+
+The max dimensions are an image cached version of the image, these are set up in Image Styles in Drupal.
+Most of the image styles are scale & crop, but some are processed.  An overlay can be added to the image directly in the Image Style.
+The image tag is then constructed using the styled url.
+All image tags are cached in a custom `cache_dosomething_image` table
