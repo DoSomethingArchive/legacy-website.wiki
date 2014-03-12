@@ -23,10 +23,20 @@ The 3rd digit is a minor release, for everytime we push code.
 
 ### Issues
 
-Issues (as in Github issues) should be used for actionable tasks only.  If you're writing code, there should be [a corresponding issue](https://github.com/DoSomething/dosomething/wiki/Development#contributing) to whatever you're working on.
+Issues (as in Github issues) should be used for actionable tasks only.  If you're writing code, there should be [a corresponding issue](https://github.com/DoSomething/dosomething/wiki/Development#contributing) to whatever you're working on marked with an appropriate label.
 
 A task like "figure out caching strategy" is too broad to create an issue for, it should exist as part of a milestone description.  Discussions around it should live outside of the repo via Trello cards.
 
+### Issue Labels
+Labels allow developers and project managers to filter open issues. Along with labels, filtering by [Milestone](https://github.com/DoSomething/dosomething/issues/milestones) will help to differentiate upcoming work from the [backlog](https://github.com/DoSomething/dosomething/issues?milestone=5&state=open).
+
+- **fender**/**bender** — tags work for either front-end or back-end
+- **blocker** – issue that is preventing project progress
+- **feature** - new feature, functionality or request
+- **enhancement** – added functionality to existing feature
+- **bug** - issue or problem with existing feature
+- **refactor** - existing feature in need of refactoring (technical debt flag)
+- **specialist guild** - bug flagged by the Specialist Guild (should be tracked in Trello)
 
 ## Documentation
 
