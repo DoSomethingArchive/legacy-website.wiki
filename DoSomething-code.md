@@ -48,7 +48,7 @@ Some of our custom modules depend on PHP libraries which require installation vi
 Responsive images are themed calling `dosomething_image_get_themed_image` sending in
 - Image node id
 - Ratio (portrait, landscape, square)
-- Max dimensions 
+- Max dimensions (drupal image styles, named to the SIZE of the crops eg 300x300)
 - Alt text
 - Attributes (class etc)
 
