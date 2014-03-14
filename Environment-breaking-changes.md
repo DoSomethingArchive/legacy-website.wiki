@@ -2,6 +2,7 @@
 
 If your stuff is borked, check this list against the last time you rebuilt your environment.
 
+* 14 Mar 2014 - 5:40 EST - Adds font mimetypes to vhost config in VM https://github.com/DoSomething/dosomething/pull/1284
 * 26 Feb 2014 - 06:06 EST - drush aliases, ssh configs and ds binary update commands https://github.com/DoSomething/dosomething/pull/872
 
 * 18 Feb 2014 - 02:02 EST - Change to drush installation method.
