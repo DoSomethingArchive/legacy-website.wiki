@@ -1,5 +1,10 @@
 **Get ready to write some CSS.** Here's a crash course on front-end development at DoSomething.org:
 
+ - [Components](#components): an overview of our front-end architecture
+ - [Workflow](#workflow): how to start contributing changes on the front-end
+ - [Code Guidelines](#code-guidelines): guidelines for writing clean, consistent code
+
+
 ## Components
 ### Neue (Pattern Library)
 [Neue](http://www.github.com/dosomething/ds-neue) is our pattern library. We use it as a foundation for building consistent interfaces amongst all of our products. The latest version of Neue is included in the DoSomething app using Bower whenever your local environment is built (or whenever you run the `ds grunt` command).
@@ -42,7 +47,7 @@ All client-side code should be written in an anonymous function to protect it fr
 # Code Guidelines
 Be sure to follow our code guidelines for [SCSS](https://github.com/DoSomething/ds-neue/blob/dev/scss/README.md) and [JavaScript](https://github.com/DoSomething/ds-neue/blob/dev/js/README.md). The Grunt task will attempt to automatically check your code for some common style issues, but it's ultimately your responsibility to write clean code.
 
-## Name Spacing
+### Namespacing
 All SCSS must be namespaced at the highest level of the template with two hyphens. For example, in `node--campaign.tpl.php` the first class of the first element in the template should be `campaign--wrapper`.
 
 This allows us to safely nest classes under the namespace without worrying about naming collisions. [For example](https://github.com/DoSomething/dosomething/blob/dev/lib/themes/dosomething/paraneue_dosomething/scss/feature/_campaign.scss), one might have the following on the campaign page:
@@ -62,13 +67,13 @@ None of these interior classes should be prefixed with the campaign prefix as th
 }
 ```
 
-## Layout
-### General Use
+### Layout
+#### General Use
 Our grid system is powered by [Bourbon Neat](http://neat.bourbon.io/), a lightweight set of SCSS mix-ins built by the talented people over at Thoughtbot. In keeping with our design methodology, all media queries are defined according to Mobile First. This means that devices with smaller screens will experience full-width columns by default as media queries should be triggered on these screens. This is achieved by specifying a `min-width` on the first break point. Our breakpoints can be found in [_grid-settings.scss](https://github.com/DoSomething/ds-neue/blob/dev/scss/globals/_grid-settings.scss).
 
 Layout styles should be applied to wrapper-level elements and elements given classes suffixed with `-column`. These layout-specific classes should not have many styles, if any, applied to them other than the mixin directive.
 
-### Campaign Styling
+#### Campaign Styling
 With our campaigns in specific, you'll notice a lot of full-width treatments applied to various elements throughout the page. In order to achieve this, apply a padding mixin to all indented elements. This allows all other elements to stretch happily to the full-width of their parent element.
 
 For the hero image section a second wrapper is applied to prevent white gutters from being seen on 13" monitors of average resolution (1440x900). This wrapper receives a wider max-width. Internally, the same layout grid is applied to the interior wrapper.
