@@ -46,6 +46,8 @@ Labels allow developers and project managers to filter open issues. Along with l
 
 * Internal infrastructure, such as info about our QA or production environment, should be documented in the DoSomething Tech Wiki.
 
+* [Some pull requests are worth remembering](https://github.com/DoSomething/dosomething/wiki/Memorable-Pull-Requests).
+
 * This wiki is for documenting:
     * Site architecture
     * Development process
