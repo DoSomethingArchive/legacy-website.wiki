@@ -61,7 +61,7 @@ This is not an issue as none of the X-Windows functionality is installed on the 
 
 `sudo vim /etc/hosts`
 
-Add this line to the file and save:
+Add this line to the file, immediately after the `127.0.0.1 localhost` line and save:
 
 `127.0.0.1 dev.dosomething.org`
 
