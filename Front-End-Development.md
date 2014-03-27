@@ -4,13 +4,6 @@
  - [Workflow](#workflow): how to start contributing changes on the front-end
  - [Code Guidelines](#code-guidelines): guidelines for writing clean, consistent code
 
-### Bookmarklets!
-We currently have two bookmarklets for **Fender Funtime**™:
-- [grid layout visualizer](http://styleguide.dosomething.org/#layout)
-
-<a class="minibutton" href="javascript:(function() { jQuery('#admin-menu, .admin--tabs').hide(); jQuery('body').attr('style', 'margin-top: 0 !important;'); })();">Hide Admin</a>
-
-
 ## Components
 ### Neue (Pattern Library)
 [Neue](http://www.github.com/dosomething/ds-neue) is our pattern library. We use it as a foundation for building consistent interfaces amongst all of our products. The latest version of Neue is included in the DoSomething app using Bower whenever your local environment is built (or whenever you run the `ds grunt` command).
