@@ -6,8 +6,9 @@
 
 ### Bookmarklets!
 We currently have two bookmarklets for **Fender Funtime**™:
-- grid layout visualizer
-- <a class="minibutton" href="javascript:(function() { jQuery("#admin-menu, .admin--tabs").hide(); jQuery('body').attr("style", "margin-top: 0 !important;"); })();">hide admin nonsense</a>
+- [grid layout visualizer](http://styleguide.dosomething.org/#layout)
+
+<a class="minibutton" href="javascript:(function() { jQuery('#admin-menu, .admin--tabs').hide(); jQuery('body').attr('style', 'margin-top: 0 !important;'); })();">Hide Admin</a>
 
 
 ## Components
