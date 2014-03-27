@@ -4,6 +4,11 @@
  - [Workflow](#workflow): how to start contributing changes on the front-end
  - [Code Guidelines](#code-guidelines): guidelines for writing clean, consistent code
 
+### Bookmarklets!
+We currently have two bookmarklets for **Fender Funtime**™:
+- grid layout visualizer
+- <a href="javascript://(function() { jQuery("#admin-menu, .admin--tabs").hide(); jQuery('body').attr("style", "margin-top: 0 !important;"); })();">hide admin nonsense</a>
+
 
 ## Components
 ### Neue (Pattern Library)
