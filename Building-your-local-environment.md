@@ -2,6 +2,8 @@
 
 If your local environment is borked, check [this list of environment-breaking changes](https://github.com/DoSomething/dosomething/wiki/Environment-breaking-changes).
 
+### Vagrant tuning
+
 If your life seems really slow right now, you can [make Drupal run faster on Vagrant](https://github.com/DoSomething/dosomething/wiki/Make-Drupal-run-faster-on-Vagrant).
 
 ### Requirements
