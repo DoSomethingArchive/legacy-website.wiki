@@ -8,6 +8,7 @@ Welcome to the wiki for the dosomething repo.
     * [Contrib](https://github.com/DoSomething/dosomething/wiki/Contrib-modules)
     * [DoSomething code](https://github.com/DoSomething/dosomething/wiki/DoSomething-code)
 * [Deployments](https://github.com/DoSomething/dosomething/wiki/Deployments)
+* [Testing](https://github.com/DoSomething/dosomething/wiki/Testing)
 
 ## Releases
 
