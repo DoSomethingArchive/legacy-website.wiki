@@ -48,7 +48,7 @@ class DosomethingUserWebTestCase extends DrupalWebTestCase {
 
 ### Coder
 
-Your code must pass the standards set by the [Coder module](https://drupal.org/project/coder).  Assuming that your site instance is already built, there are several ways to confirm that your code passes:
+Your code must pass the standards set by the [Coder module](https://drupal.org/project/coder).  Assuming that your site instance is already built and the coder module is enabled, there are several ways to confirm that your code passes:
 
 1. From the command line, run `codercs YOURFILE`.  This will run PHP CodeSniffer with the Drupal standards and return a text table of results.
 
