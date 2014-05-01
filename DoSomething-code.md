@@ -1,7 +1,7 @@
 ## Naming conventions
-
-* reportback (not report_back)
 * mobilecommons (not mobile_commons)
+* reportback (not report_back)
+* signup (not sign_up)
 
 
 ## Tests
