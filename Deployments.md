@@ -2,7 +2,7 @@ Deployments are handled by [Capistrano](http://capistranorb.com/).  Capistrano a
 
 ![](https://s3.amazonaws.com/uploads.hipchat.com/34218/233906/2RG7UlnX945lyfo/Deployment%20Workflow%20-%20Capistrano%20Basic.png)
 
-# Jenkins & Hubot
+### Jenkins & Hubot
 To make things easier, deployments have been abstracted into a [Jenkins Job](http://admin.dosomething.org/jenkins/job/Beta-Deploy/) and a custom [Hubot script](https://github.com/DoSomething/hubot-george), which allows developers to run deployments directly from our chat channel.  The workflow:
 
 ![](https://s3.amazonaws.com/uploads.hipchat.com/34218/233906/o6RSrEEs1q09Imp/Deployment%20Workflow%20-%20New%20Page.png)
