@@ -12,13 +12,10 @@ Welcome to the wiki for the dosomething repo.
 
 ## Releases
 
-The 1.0.0 release will be a fully functional Drupal instance using the "dosomething" repo, and no longer using any code from the legacy "DoSomething-7.x" repo.
-
+See [Releases](https://github.com/DoSomething/dosomething/wiki/Releases)
 ### Versioning
 
-The 1st digit is the big one.  Once we get to 1.0.0, we can determine what 2.0.0 will be.
-
-The 2nd digit indicates a feature release, where a new feature / functionality set has been added.  Each feature release corresponds to a Github milestone.
+See [Releases](https://github.com/DoSomething/dosomething/wiki/Releases)
 
 The 3rd digit is a minor release, for everytime we push code.
 
