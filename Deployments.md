@@ -1,4 +1,3 @@
-# Background
 Deployments are handled by [Capistrano](http://capistranorb.com/).  Capistrano allows us to run tasks on remote servers trigged by a cli command.  This means we can deploy to any of our application servers directly from the command line.  The basic workflow is as follows:
 
 ![](https://s3.amazonaws.com/uploads.hipchat.com/34218/233906/2RG7UlnX945lyfo/Deployment%20Workflow%20-%20Capistrano%20Basic.png)
