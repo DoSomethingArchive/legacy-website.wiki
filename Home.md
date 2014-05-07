@@ -13,11 +13,10 @@ Welcome to the wiki for the dosomething repo.
 ## Releases
 
 See [Releases](https://github.com/DoSomething/dosomething/wiki/Releases)
+
 ### Versioning
 
 See [Releases](https://github.com/DoSomething/dosomething/wiki/Releases)
-
-The 3rd digit is a minor release, for everytime we push code.
 
 ### Issues
 
