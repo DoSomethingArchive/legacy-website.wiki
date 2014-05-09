@@ -1,4 +1,6 @@
-*  Immediately add a campaign to the search index so that it shows up in search, finder, and at /campaigns:   navigate to https://www.dosomething.org/admin/config/search/apachesolr and select "Index queued content (50)".
+*  Immediately add a campaign to the search index so that it shows up in search, finder, and at /campaigns:  
+
+navigate to https://www.dosomething.org/admin/config/search/apachesolr and select "Index queued content (50)".
 
 *  Fix broken image urls, node paths, etc:
    1.  Visit admin/config/search/apachesolr and "Queue all content for reindexing"
