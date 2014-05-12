@@ -8,7 +8,7 @@ The 1st digit is the big one.  Once we get to 1.0.0, we can determine what 2.0.0
 
 The 2nd digit indicates a feature release, where a new feature / functionality set has been added.  Each feature release corresponds to a Github milestone, and card in our Trello product roadmap.
 
-The 3rd digit is a minor release, for everytime we push code.
+The 3rd digit is a minor release, for every time we push code.
 
 See semver for more info: [Semver](http://semver.org/)
 
