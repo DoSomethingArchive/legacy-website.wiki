@@ -19,7 +19,7 @@ There's a Vagrant plugin that can then mount that Vagrant-native directory to yo
 
 `% sudo chown -R vagrant:vagrant vagrant`
 
-* `/var/www/vagrant/html` is now your docroot, so you need to edit httpd's vhosts file (`/etc/apache2/sites-available/default`) so that the two lines that refer to the docroot are updated:
+* `/var/www/vagrant/html` is now your docroot, so you need to edit httpd's vhosts files (`/etc/apache2/sites-available/default` and `/etc/apache2/sites-available/default-ssl`) so that the two lines that refer to the docroot are updated:
 
 `DocumentRoot /var/www/vagrant/html`
 
