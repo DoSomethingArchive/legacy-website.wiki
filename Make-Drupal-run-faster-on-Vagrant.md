@@ -43,6 +43,7 @@ $ sshfs
 ````
 Vagrant.configure("2") do |config|
   config.sshfs.paths = { "/var/www/vagrant" => "/path/to/my/local/mount" }
+end
 ````
 
 * Note that `/path/to/my/local/mount` should not exist yet.
