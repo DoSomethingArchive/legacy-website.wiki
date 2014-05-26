@@ -8,6 +8,17 @@ There's a Vagrant plugin that can then mount that Vagrant-native directory to yo
 
 * `vagrant plugin install vagrant-sshfs`
 * `vagrant up`
+  * If you see `sshfs` errors:
+```
+No such file or directory - sshfs (Errno::ENOENT) from /Users/darrenlee/.vagrant.d/gems/gems/vagrant-sshfs-0.0.4/lib/vagrant-sshfs/actions.rb:14:in `block in mount!' from /Users/darrenlee/.vagrant.d/gems/gems/vagrant-sshfs-0.0.4/lib/vagrant-sshfs/actions.rb:12:in `each' from /Users/darrenlee/.vagrant.d/gems/gems/vagrant-sshfs-0.0.4/lib/vagrant-sshfs/actions.rb:12:in `mount!'
+...
+```
+  Make sure `sshfs` is installed. 
+```
+$ sshfs
+-bash: sshfs: command not found
+```
+   On OSX installation: `$ brew install sshfs`
 * `vagrant ssh`
 * Copy the whole file system mounted at `vagrant` somewhere else, for instance:
 
