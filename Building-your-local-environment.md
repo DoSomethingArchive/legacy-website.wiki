@@ -8,12 +8,18 @@ If your life seems really slow right now, you can [make Drupal run faster on Vag
 
 ### Requirements
 
-You'll need [Vagrant](http://www.vagrantup.com/) and [Salt](https://github.com/saltstack/salty-vagrant) for our development box. 
+You'll need [Vagrant](http://www.vagrantup.com/) and [Salt](https://github.com/saltstack/salty-vagrant), plus some other helpful Vagrant plugins, for our development box.
+
+#### Vagrant
 __Use max [version 1.5.4 of Vagrant](http://www.vagrantup.com/download-archive/v1.5.4.html) or your day might suck.__
 
 To get started, please confirm that you have [Vagrant](http://docs-v1.vagrantup.com/v1/docs/getting-started/) and [VirtualBox](https://www.virtualbox.org/wiki/Downloads) installed.  For more information, go to https://www.virtualbox.org/wiki/Downloads.
 
-Once Vagrant is available, you should have the `vagrant` command in your CLI. To install Salty Vagrant, run
+Once Vagrant is available, you should have the `vagrant` command in your CLI.
+
+#### Vagrant plugin: Salt
+
+To install Salty Vagrant, run
 
 `vagrant plugin install vagrant-salt`
 
@@ -22,6 +28,18 @@ Once Vagrant is available, you should have the `vagrant` command in your CLI. To
 To check whether it's already installed on your machine, run
 
 `vagrant plugin list`
+
+#### Vagrant plugin: SSH-FS
+
+This will be necessary if you try to [speed up Vagrant](https://github.com/DoSomething/dosomething/wiki/Make-Drupal-run-faster-on-Vagrant), so might as well install it now.
+
+`vagrant plugin install vagrant-sshfs`
+
+#### Vagrant plugin: VB Guest Additions
+
+This keeps the injected VirtualBox OS additions up to date in your Vagrant boxes.
+
+`vagrant plugin install vagrant-vbguest`
 
 ### Setup
 
