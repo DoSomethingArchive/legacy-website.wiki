@@ -8,8 +8,8 @@ If your life seems really slow right now, you can [make Drupal run faster on Vag
 
 ### Requirements
 
-DoSomething uses [Vagrant 1.3.5](http://downloads.vagrantup.com/tags/v1.3.5) and [Salt](https://github.com/saltstack/salty-vagrant) for our development box. 
-FYI, using newer versions of Vagrant 1.4.2 has worked well.
+You'll need [Vagrant](http://www.vagrantup.com/downloads.html) and [Salt](https://github.com/saltstack/salty-vagrant) for our development box. 
+__Use version 1.5.4 of Vagrant or your day might suck.__
 
 To get started, please confirm that you have [Vagrant](http://docs-v1.vagrantup.com/v1/docs/getting-started/) and [VirtualBox](https://www.virtualbox.org/wiki/Downloads) installed.  For more information, go to https://www.virtualbox.org/wiki/Downloads.
 
