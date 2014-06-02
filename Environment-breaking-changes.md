@@ -2,6 +2,7 @@
 
 If your stuff is borked, check this list against the last time you rebuilt your environment.
 
+* 01 Jun 2014 - Salt provisioning of SSHFS mount - https://github.com/DoSomething/dosomething/pull/2390
 * 17 Mar 2014 - 3:00 EST - Redis ground work #1045 - https://github.com/DoSomething/dosomething/pull/1045
 * 14 Mar 2014 - 5:40 EST - Adds font mimetypes to vhost config in VM https://github.com/DoSomething/dosomething/pull/1284
 * 26 Feb 2014 - 06:06 EST - drush aliases, ssh configs and ds binary update commands https://github.com/DoSomething/dosomething/pull/872
