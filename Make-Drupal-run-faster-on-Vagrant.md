@@ -1,51 +1,57 @@
-### Vagrant ssh-fs: Good times
+## Vagrant ssh-fs: Good times
 
-Vagrant's native file mount is slow. So is NFS (although it's a wee bit better). The best way to make Drupal run much faster is to run the code base inside Vagrant's native file system.
+Vagrant's native file mount is slow. So is NFS (although it's a lot better). The best way to make Drupal run much faster is to run the code base inside Vagrant's native file system.
 
 There's a Vagrant plugin that can then mount that Vagrant-native directory to your host machine, so you can still work with the files directly.
 
-**We will eventually get this configured in Salt. Until then, follow these steps:**
+__N.b.__ [This pull request](https://github.com/DoSomething/dosomething/pull/2390) updates the Salt provisioning logic to handle most of the work for you, but you need to get the prerequisites out of the way. Onward.
 
-* `vagrant plugin install vagrant-sshfs`
-* `vagrant up`
-  * If you see `sshfs` errors:
-```
-No such file or directory - sshfs (Errno::ENOENT) from /Users/darrenlee/.vagrant.d/gems/gems/vagrant-sshfs-0.0.4/lib/vagrant-sshfs/actions.rb:14:in `block in mount!' from /Users/darrenlee/.vagrant.d/gems/gems/vagrant-sshfs-0.0.4/lib/vagrant-sshfs/actions.rb:12:in `each' from /Users/darrenlee/.vagrant.d/gems/gems/vagrant-sshfs-0.0.4/lib/vagrant-sshfs/actions.rb:12:in `mount!'
-...
-```
-  Make sure `sshfs` is installed. 
-```
-$ sshfs
--bash: sshfs: command not found
-```
-   On OSX installation: `$ brew install sshfs`
-* `vagrant ssh`
-* Copy the whole file system mounted at `vagrant` somewhere else, for instance:
+### Prerequisites
 
-`% sudo tar czf /var/www/vagrant.tgz /vagrant`
+#### Install OSXFUSE / SSHFS
 
-`% cd /var/www`
+Don't use [Homebrew](http://brew.sh/) to install these packages. Instead, get them here:
 
-`% sudo tar xzf vagrant.tgz`
+* [OS X FUSE](http://osxfuse.github.io/): Install latest version, then restart
+* [SSHFS](https://github.com/osxfuse/sshfs/downloads): Install latest version
 
-`% sudo chown -R vagrant:vagrant vagrant`
+At this point, you should see `sshfs` as an executable on the command line, probably at `/usr/local/bin/sshfs`. This is necessary to proceed.
 
-* `/var/www/vagrant/html` is now your docroot, so you need to edit httpd's vhosts files (`/etc/apache2/sites-available/default` and `/etc/apache2/sites-available/default-ssl`) so that the two lines that refer to the docroot are updated:
+#### Install Vagrant SSHFS plugin
 
-`DocumentRoot /var/www/vagrant/html`
+`vagrant plugin install vagrant-sshfs`
 
-`<Directory /var/www/vagrant/html/>`
+#### Create mount point
 
-* Test that this is loading: `sudo service apache2 restart` and load in a browser.
+The Vagrantfile introduced in [this pull request](https://github.com/DoSomething/dosomething/pull/2390) sets the SSHFS-mounted directory as `../dosomething-mount`, i.e., one directory level up from where you've checked out the repo. So, within your main repo directory, simply
 
-* Now, edit `/vagrant/Vagrantfile` so that this new directory is available on your local machine:
+`mkdir ../dosomething-mount`
 
+### Run the jamz
+
+`vagrant up`
+
+The first time you run this, Salt will provision the fresh Ubuntu box. This includes copying the repo directory from its default internal mount point, `/vagrant`, to an internal directory, `/var/www/vagrant`. The http and https Apache httpd vhosts will look at `/var/www/vagrant/html` as the docroot.
+
+Once Salt is finished, Vagrant will attempt to reverse-mount `/var/www/vagrant` to your host machine's `../dosomething-mount` using SSHFS. Since this is an SSH connection to a new IP (the Vagrant box), you'll see the usual dialog to accept a new SSH connection. Answer yes to this (duh).
+
+If you see no errors, then the directory at `../dosomething-mount` should contain the docroot.
+
+### Build the app
+
+From the original directory where you started Vagrant, now `vagrant ssh`.
+
+__Do not built the app in /vagrant. This is the wrong place.__
+
+Instead,
+
+````% cd /var/www/vagrant
+% bin/ds build --install
 ````
-Vagrant.configure("2") do |config|
-  config.sshfs.paths = { "/var/www/vagrant" => "/path/to/my/local/mount" }
-end
-````
 
-* Note that `/path/to/my/local/mount` should not exist yet.
-* `vagrant halt ; vagrant up`
-* Verify that you can access the file mount now at `/path/to/my/local/mount`.
+### Workflow
+
+Now you have two directories, with two different uses: 
+
+* `dosomething` (Or whatever you called your GitHub repo when you cloned it): Use this to manage Vagrant.
+* `dosomething-mount`: Use this to write your code, manage git, etc.
