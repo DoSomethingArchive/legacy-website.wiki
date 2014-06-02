@@ -45,9 +45,12 @@ __Do not built the app in /vagrant. This is the wrong place.__
 
 Instead,
 
-````% cd /var/www/vagrant
+````
+% cd /var/www/vagrant
 % bin/ds build --install
 ````
+
+...or however you want to run `bin/ds`.
 
 ### Workflow
 
