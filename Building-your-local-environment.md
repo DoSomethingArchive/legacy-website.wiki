@@ -78,6 +78,8 @@ This is not an issue as none of the X-Windows functionality is installed on the 
 `bin/ds build --install`
  additionally you can run  `bin/ds build --install --dev` to enable devel and generate facts and campaigns
 
+* **Note**: If you're editing files in `dosomething-mount\lib` but browser doesn't reflect your changes, probably you ran old `ds` script from `/vagrant/bin` directory. To fix this, simply login to your vagrant box and repeat step 6 again. Make sure you're running new `ds` script from `/var/www/vagrant/bin`.
+
 7) :coffee: time. Step 6 takes 20–30 mins to complete!
 
 8) Edit your local (not your vagrant box!) host file and add the development hostname. This is required to make sure that securepages and cookies work properly.
