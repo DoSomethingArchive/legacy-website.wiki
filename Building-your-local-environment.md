@@ -72,10 +72,11 @@ In most cases it is OK that the "Window System drivers" installation failed.
 
 This is not an issue as none of the X-Windows functionality is installed on the Ubuntu server by default. We do everything on the command line, none of that silly GUI stuff.
 
-6) Run the following from `/vagrant` directory (**Important**) to install the site :
+6) Run the following from `/var/www/vagrant` directory (**Important**) to install the site :
 
-`ds build --install`
- additionally you can run  `ds build --install --dev` to enable devel and generate facts and campaigns
+`cd /var/www/vagrant`
+`bin/ds build --install`
+ additionally you can run  `bin/ds build --install --dev` to enable devel and generate facts and campaigns
 
 7) :coffee: time. Step 6 takes 20–30 mins to complete!
 
