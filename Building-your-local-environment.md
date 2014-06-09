@@ -90,7 +90,7 @@ Add this line to the file, immediately after the `127.0.0.1 localhost` line and 
 
 9) You're done!
 * Your environment will be available at localhost:8888.
-* The webroot of localhost:8888 is the `/vagrant/html` directory. 
+* The webroot of localhost:8888 is the `/var/www/vagrant/html` directory. 
 
 ### ds script
 
@@ -110,7 +110,7 @@ Contributed and custom modules, themes, and libraries will be found in the html/
 
 To run drush commands, you must be within the vagrant instance, and in the webroot:
 
-` cd /vagrant/html`
+` cd /var/www/vagrant/html`
 
 ### MySQL
 
