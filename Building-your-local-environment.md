@@ -1,21 +1,46 @@
 ### Sanity check
 
-If your local environment is borked, check [this list of environment-breaking changes](https://github.com/DoSomething/dosomething/wiki/Environment-breaking-changes).
+If your local environment recently got borked, check [this list of environment-breaking changes](https://github.com/DoSomething/dosomething/wiki/Environment-breaking-changes).
 
-### Vagrant tuning
+### The basic parts
 
-If your life seems really slow right now, you can [make Drupal run faster on Vagrant](https://github.com/DoSomething/dosomething/wiki/Make-Drupal-run-faster-on-Vagrant).
+We use [Vagrant](http://www.vagrantup.com/) to manage the virtual app server, and [Salt Stack](http://www.saltstack.com/) via a [Vagrant plugin](https://github.com/saltstack/salty-vagrant) to provision and configure the software on the server image.
 
-### Requirements
+At the end of this installation routine, you'll have __two identical directories__ on your host machine:
 
-You'll need [Vagrant](http://www.vagrantup.com/) and [Salt](https://github.com/saltstack/salty-vagrant), plus some other helpful Vagrant plugins, for our development box.
+* __dosomething__: This is where you originally cloned the repo. Use this directory for Vagrant operations: `vagrant up`, `vagrant halt`, etc.
+* __dosomething-mount__: This is the actual app code that will power your Vagrant web site. Do all of your app development in here.
+
+### Prerequisites
+
+#### Install VirtualBox
+
+[Available here.](https://www.virtualbox.org/) We haven't seen any problems from running different versions, so just grab the latest.
+
+#### Install OSXFUSE / SSHFS
+
+Don't use [Homebrew](http://brew.sh/) to install these packages. Instead, get them here:
+
+* [OS X FUSE](http://osxfuse.github.io/): Install latest version, then restart your machine
+* [SSHFS](https://github.com/osxfuse/sshfs/downloads): Install latest version
+
+At this point, you should see `sshfs` as an executable on the command line, probably at `/usr/local/bin/sshfs`. This is necessary to proceed.
 
 #### Vagrant
 __Use max [version 1.5.4 of Vagrant](http://www.vagrantup.com/download-archive/v1.5.4.html) or your day might suck.__
 
-To get started, please confirm that you have [Vagrant](http://docs-v1.vagrantup.com/v1/docs/getting-started/) and [VirtualBox](https://www.virtualbox.org/wiki/Downloads) installed.  For more information, go to https://www.virtualbox.org/wiki/Downloads.
+Once Vagrant is available, you should have the `vagrant` command in your CLI. Confirm your version:
 
-Once Vagrant is available, you should have the `vagrant` command in your CLI.
+````% vagrant -v
+Vagrant 1.5.4````
+
+Very nice.
+
+#### Create mount point
+
+The Vagrantfile introduced in [this pull request](https://github.com/DoSomething/dosomething/pull/2390) sets the SSHFS-mounted directory as `../dosomething-mount`, i.e., one directory level up from where you've checked out the repo. So, within your main repo directory, simply
+
+`mkdir ../dosomething-mount`
 
 #### Vagrant plugin: Salt
 
@@ -29,9 +54,7 @@ To check whether it's already installed on your machine, run
 
 `vagrant plugin list`
 
-#### Vagrant plugin: SSH-FS
-
-This will be necessary if you try to [speed up Vagrant](https://github.com/DoSomething/dosomething/wiki/Make-Drupal-run-faster-on-Vagrant), so might as well install it now.
+#### Vagrant plugin: SSHFS
 
 `vagrant plugin install vagrant-sshfs`
 
@@ -41,49 +64,40 @@ This keeps the injected VirtualBox OS additions up to date in your Vagrant boxes
 
 `vagrant plugin install vagrant-vbguest`
 
-### Setup
+### Vagrant setup
 
-1) Fork the dosomething repo.  The dosomething repo's main branch is dev.
+1. Fork the dosomething repo.  The dosomething repo's main branch is dev.
 
-2) Clone your fork locally.
+2. Clone your fork locally.
 
-3) Because Vagrant uses [SSH agent forwarding](http://stackoverflow.com/questions/11955525/how-to-use-ssh-agent-forwarding-with-vagrant-ssh), make sure your local SSH key -- the one you use with GitHub -- is ready to be used. Try `ssh-add -L`. If your key is listed, you're good. If not, add it like this: `ssh-add ~/.ssh/[my key]`.
+3. Because Vagrant uses [SSH agent forwarding](http://stackoverflow.com/questions/11955525/how-to-use-ssh-agent-forwarding-with-vagrant-ssh), make sure your local SSH key -- the one you use with GitHub -- is ready to be used. From your host, try `ssh-add -L`. If your key is listed, you're good. If not, run `ssh-add` without arguments. It will add any of the 'standard' keys in: `$HOME/.ssh/identity, $HOME/.ssh/id_rsa, and $HOME/.ssh/id_dsa.` (To add a key with a nonstandard name, specify it like `ssh-add /path/to/key`.)
 
-* **Note**: If you run `ssh-add` without arguments, it will add any of the 'standard' keys in: `$HOME/.ssh/identity, $HOME/.ssh/id_rsa, and $HOME/.ssh/id_dsa.`
+4. To start up your environment, run `vagrant up` from the local directory of the clone of the dosomething repo fork. You should see messages about installing and running Salt. The first Salt run will take some time, as Salt is building your server image from a bare Ubuntu install.
 
-4) To start up your environment,  run `vagrant up` from the local directory of the clone of the dosomething repo fork.  It will take some time to set everything up. 
+5. When `vagrant up` is complete, you should see an identical file listing in `../dosomething-mount`. 
 
-5) When `vagrant up` is complete, run `vagrant ssh`.  This will take you into the mounted application. 
+* **Note**: On your first run, you may encounter this, which you can ignore.
 
-* **Note**: If you encounter the following during `vagrant up`, which typically happens when Vagrant is upgraded to 1.4.x+ :
-
-*[web] The guest additions on this VM do not match the installed version of VirtualBox! In most cases this is fine, but in rare cases it can cause things such as shared folders to not work properly. If you see shared folder errors, please update the guest additions within the virtual machine and reload your VM.*
-
-Add the vagrant plugin **vagrant-vbguest** to the local machine vagrant-vbguest, this will keep the **guest additions** version in sync with the VirtualBox version. 
-`vagrant plugin install vagrant-vbguest`
-
-`vagrant plugin list` will now list both **vagrant-vbguest** and **vagrant-salt**
-
-* **Note**: You will encounter:
-Installing the Window System drivers ...fail!
-(Could not find the X.Org or XFree86 Window System.)
-An error occurred during installation of VirtualBox Guest Additions 4.3.6. Some functionality may not work as intended.
-In most cases it is OK that the "Window System drivers" installation failed.
+> Installing the Window System drivers ...fail!
+> (Could not find the X.Org or XFree86 Window System.)
+> An error occurred during installation of VirtualBox Guest Additions 4.3.6. Some functionality may not work as intended.
+> In most cases it is OK that the "Window System drivers" installation failed.
 
 This is not an issue as none of the X-Windows functionality is installed on the Ubuntu server by default. We do everything on the command line, none of that silly GUI stuff.
 
-6) Run the following from `/var/www/vagrant` directory (**Important**) to install the site :
-```
-cd /var/www/vagrant
-bin/ds build --install
-```
-additionally you can run  `bin/ds build --install --dev` to enable devel and generate facts and campaigns
+### Application setup
 
-* **Note**: If you're editing files in `dosomething-mount\lib` but browser doesn't reflect your changes, probably you ran old `ds` script from `/vagrant/bin` directory. To fix this, simply login into your vagrant box and repeat step 6 again. Make sure you're running new `ds` script from `/var/www/vagrant/bin`.
+1. From the original repo directory, run `vagrant ssh`.  This will take you into the mounted application.
 
-7) :coffee: time. Step 6 takes 20–30 mins to complete!
+2. Run the following from `/var/www/vagrant` directory (**Important**) to install the site :
 
-8) Edit your local (not your vagrant box!) host file and add the development hostname. This is required to make sure that securepages and cookies work properly.
+`cd /var/www/vagrant`
+`bin/ds build --install`
+ additionally you can run  `bin/ds build --install --dev` to enable devel and generate facts and campaigns
+
+3. :coffee: time. Step 6 takes 10–30 mins to complete, depending on your machine's happiness.
+
+4. Edit your local (not your vagrant box!) host file and add the development hostname. This is required to make sure that securepages and cookies work properly.
 
 `sudo vim /etc/hosts`
 
@@ -91,9 +105,10 @@ Add this line to the file, immediately after the `127.0.0.1 localhost` line and 
 
 `127.0.0.1 dev.dosomething.org`
 
-9) You're done!
-* Your environment will be available at localhost:8888.
-* The webroot of localhost:8888 is the `/var/www/vagrant/html` directory. 
+5. You're done!
+
+* Your environment will be available at http://localhost:8888/ and http://dev.dosomething.org:8888/.
+* The webroot in Vagrant is the `/var/www/vagrant/html` directory. In your host machine, it's `../dosomething-mount`.
 
 ### ds script
 
@@ -111,9 +126,9 @@ Contributed and custom modules, themes, and libraries will be found in the html/
 
 ### Drush
 
-To run drush commands, you must be within the vagrant instance, and in the webroot:
+To run drush commands, you must be within the Vagrant instance, and in the webroot:
 
-` cd /var/www/vagrant/html`
+`cd /var/www/vagrant/html`
 
 ### MySQL
 
@@ -123,6 +138,13 @@ To run MySQL, you must do so as root:
 mysql -uroot
 USE dosomething;
 SHOW TABLES;
+````
+
+If you're feeling drush-y:
+
+````
+cd /var/www/vagrant/html
+drush sql-cli
 ````
 
 Additionally, you can connect with sql pro or other sql tools with credentials:
