@@ -21,6 +21,27 @@ From github.com:DoSomething/dosomething
     * `git rebase upstream/dev`
     * `git push origin dev`
 
+### Git workflow (draft)
+Our workflow is pretty much classic GitHub flow with the exception that instead of 'master', our deployable branch is 'dev'.
+**Note** The master branch will be the canonical reference for releases in the future
+
+* Fork the main repo
+* Make the fork your origin, and clone locally
+* Work from the __dev branch__. __dev__ is your home base
+* Before you start work, update your local dev from `upstream/dev`
+  * `git checkout dev`
+  * `git fetch upstream`
+  * `git merge upstream/dev`
+  * `git push origin`
+  * For more details refer to [Using git rebase to keep up to date](#Using git rebase to keep up to date)
+* Branch from dev locally
+* Add and commit there
+* Push that branch to origin (your fork)
+* Create the pull request between that branch and the main repo's dev branch
+* After the PR is reviewed and approved, merge into main dev branch
+* Delete your feature branch
+* _Repeat_
+
 ### Writing SimpleTests
 
 Make sure your instance passes tests locally and you create new tests for each function you write.
