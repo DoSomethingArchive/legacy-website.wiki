@@ -91,19 +91,19 @@ This is not an issue as none of the X-Windows functionality is installed on the 
 
 1. From the original repo directory, run `vagrant ssh`.  This will take you into the mounted application.
 
-2. Run the following from `/var/www/vagrant` directory (**Important**) to install the site :
+2. Run the following from `/var/www/vagrant` directory (**important:** make sure you're in the right directory) to install the site:
 
-`cd /var/www/vagrant`
-`bin/ds build --install`
- additionally you can run  `bin/ds build --install --dev` to enable devel and generate facts and campaigns
+  * `cd /var/www/vagrant`
+  * `bin/ds build --install`
+  * Additionally, you can run  `bin/ds build --install --dev` to enable [Devel](https://drupal.org/project/devel) and generate facts and campaigns.
 
 3. :coffee: time. Step 6 takes 10–30 mins to complete, depending on your machine's happiness.
 
-4. Edit your local (not your vagrant box!) host file and add the development hostname. This is required to make sure that securepages and cookies work properly.
+4. Edit your local (not your vagrant box!) host file and add the development hostname. This is required to make sure that cookies work properly.
 
 `sudo vim /etc/hosts`
 
-Add this line to the file, immediately after the `127.0.0.1 localhost` line and save:
+Add this line to the bottom, and save:
 
 `127.0.0.1 dev.dosomething.org`
 
@@ -125,6 +125,9 @@ The ds script will build your local environment using the [DoSomething installat
 The ds script creates a `html` directory in the working folder, which serves as the root directory of your localhost:8888.  It contains the Drupal codebase which is downloaded from drupal.org when the make files are run, including the contrib modules defined in the drupal-org.make file.
 
 Contributed and custom modules, themes, and libraries will be found in the html/profiles/dosomething directory.  The "html/profiles/dosomething/modules/dosomething" directory is a symlink to the root directory "modules/dosomething", as is the corresponding themes directory (See #51)
+
+**Note**: If you're editing files in `dosomething-mount/lib` but the browser doesn't reflect your changes, you may have run `ds` from the `/vagrant/bin` directory (_muy incorrecto_). To fix this, simply log in into your vagrant box and repeat "Application Setup" step 2 again. Make sure you're running new `ds` script from `/var/www/vagrant/bin`.
+
 
 ### Drush
 
