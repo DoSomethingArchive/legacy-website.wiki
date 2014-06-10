@@ -26,6 +26,13 @@ Instead,
 % bin/ds build --install
 ````
 
+And when you need to `drush`:
+
+````
+% cd /var/www/vagrant/html
+% drush status
+````
+
 ### Can we do better?
 
 Oh, always. One great contender to replace this business is [Docker](http://www.docker.com/).
