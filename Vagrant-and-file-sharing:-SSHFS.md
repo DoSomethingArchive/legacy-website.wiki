@@ -6,7 +6,7 @@ We've built in a three-step workaround to this so Drupal can run much faster:
 
 1. During the provisioning ([Salt Stack's](http://www.saltstack.com/) work), Salt copies the contents of `/vagrant` to `/var/www/vagrant` -- a directory that's native to the Vagrant machine, and thus much faster for it to read.
 2. Salt sets the Apache httpd docroot to `/var/www/vagrant/html`. This is the directory that `ds build` will create when run from `/var/www/vagrant`.
-3. After provisioning, Vagrant reverse-mounts `/var/www/vagrant` to the host via [SSH-FS](http://fuse.sourceforge.net/sshfs.html). This is relatively slow for your host machine to read, but that won't affect your life.
+3. After provisioning, Vagrant reverse-mounts `/var/www/vagrant` to the host via [SSHFS](http://fuse.sourceforge.net/sshfs.html). This is relatively slow for your host machine to read, but that won't affect your life.
 
 [The original pull request for this workaround.](https://github.com/DoSomething/dosomething/pull/2390)
 
