@@ -16,8 +16,11 @@ See semver for more info: [Semver](http://semver.org/)
 
 Just like deployments, release creation has been abstracted to jenkins via a Hubot command.  All you need to do is provided the version number and Hubot/Jenkins will do all of the work.
 
+**Usage**
+`hubot release app v0.1.1`
+
 **Example**
-`hubot release v0.1.1`
+`@george release beta v.0.28`
 
 Thats it. Seriously.  Hubot then makes the request to the Jenkins job which pulls the dev branch down and creates a new tag.  The tag is then pushed to Github, which in turn creates a "Release".  You can now run a deployment with that tag number.  See [Deployments](https://github.com/DoSomething/dosomething/wiki/Deployments) for more info
 
