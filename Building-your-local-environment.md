@@ -166,3 +166,8 @@ Additionally, you can connect with sql pro or other sql tools with credentials:
 
 
 ![sql-pro-details](http://f.cl.ly/items/2w3J251F2e3j0q3p2p3d/Screen%20Shot%202014-01-07%20at%201.41.27%20PM.png)
+
+
+### Troubleshooting
+
+_Add your questions here._
