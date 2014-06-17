@@ -177,3 +177,14 @@ _Add your questions here._
 It's probably your Vagrant version. Use [version 1.5.4](http://www.vagrantup.com/download-archive/v1.5.4.html). We've seen no problems from downgrading over an existing version.
 
 After you install version 1.5.4, do a `vagrant plugin update` to ensure that Vagrant and the plugins are happy with each other.
+
+#### I ran the build, but I get "Operation not permitted" errors when syncing files from stage.
+
+You may have borked permissions. Did you run something as root?
+
+If you get "Operation not permitted" on a particular file, e.g., `/var/www/path/to/file.php`, look at the permissions:
+
+`ls -l /var/www/path/to`
+`ls -l /var/www/path`
+
+Does root own any of those? 
