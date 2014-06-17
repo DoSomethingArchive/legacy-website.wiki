@@ -171,3 +171,9 @@ Additionally, you can connect with sql pro or other sql tools with credentials:
 ### Troubleshooting
 
 _Add your questions here._
+
+#### Something is just sucking. Something with Vagrant.
+
+It's probably your Vagrant version. Use [version 1.5.4](http://www.vagrantup.com/download-archive/v1.5.4.html). We've seen no problems from downgrading over an existing version.
+
+After you install version 1.5.4, do a `vagrant plugin update` to ensure that Vagrant and the plugins are happy with each other.
