@@ -1,3 +1,5 @@
+_For troubleshooting tips, scroll to the bottom._
+
 ### Sanity check
 
 If your local environment recently got borked, check [this list of environment-breaking changes](https://github.com/DoSomething/dosomething/wiki/Environment-breaking-changes).
