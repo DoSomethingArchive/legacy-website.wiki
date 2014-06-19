@@ -192,4 +192,5 @@ If you get "Operation not permitted" on a particular file, e.g., `/var/www/path/
 Does root own any of those? 
 
 #### I'm missing the alias for `ds pull stage`.
-Run `cp /srv/salt/dosomething/* ~/.drush/` to set up the proper aliases for Drush.
+
+Run `cp /srv/salt/dosomething/* ~/.drush/` to set up the proper aliases for Drush. (Also [watch this issue](https://github.com/DoSomething/dosomething/issues/2616).)
