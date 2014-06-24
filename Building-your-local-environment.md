@@ -194,3 +194,16 @@ Does root own any of those?
 #### I'm missing the alias for `ds pull stage`.
 
 Run `cp /srv/salt/dosomething/* ~/.drush/` to set up the proper aliases for Drush. (Also [watch this issue](https://github.com/DoSomething/dosomething/issues/2616).)
+
+
+#### My `dosomething-mount` no longer has any files, and `vagrant up` is showing errors like these:
+````
+umount(/Users/aschachter/Development/dosomething-mount): Resource busy -- try 'diskutil unmount'
+==> default: Mounting SSHFS for `/var/www/vagrant` to `../dosomething-mount`
+/Users/aschachter/.vagrant.d/gems/gems/vagrant-sshfs-0.0.5/lib/vagrant-sshfs/builders/host.rb:34:in `port': undefined method `[]' for nil:NilClass (NoMethodError)
+	from /Users/aschachter/.vagrant.d/gems/gems/vagrant-sshfs-0.0.5/lib/vagrant-sshfs/builders/host.rb:18:in `mount'
+````
+
+Try this:
+`diskutil unmount force ../dosomething-mount`
+`vagrant up`
