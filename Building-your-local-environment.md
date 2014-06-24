@@ -205,5 +205,7 @@ umount(/Users/aschachter/Development/dosomething-mount): Resource busy -- try 'd
 ````
 
 Try this:
-`diskutil unmount force ../dosomething-mount`
-`vagrant up`
+````
+diskutil unmount force ../dosomething-mount
+vagrant up
+````
