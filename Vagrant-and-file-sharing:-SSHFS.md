@@ -17,7 +17,7 @@ This leaves one unfortunate complexity: You have two identical directories on yo
 * __dosomething__: Use this for Vagrant operations, including `vagrant ssh` when you want to access the machine. You only need to update via Git if there are codebase updates that require you to reprovision (i.e., `vagrant provision`) your machine.
 * __dosomething-mount__: Use this for your actual work on the app.
 
-Remember, __Do not built the app in /vagrant. This is the wrong place.__
+Remember, __Do not build the app in /vagrant. This is the wrong place.__
 
 Instead,
 
