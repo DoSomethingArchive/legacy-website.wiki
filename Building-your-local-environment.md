@@ -130,6 +130,8 @@ Contributed and custom modules, themes, and libraries will be found in the html/
 
 **Note**: If you're editing files in `dosomething-mount/lib` but the browser doesn't reflect your changes, you may have run `ds` from the `/vagrant/bin` directory (_muy incorrecto_). To fix this, simply log in into your vagrant box and repeat "Application Setup" step 2 again. Make sure you're running new `ds` script from `/var/www/vagrant/bin`.
 
+**Note**: Do not use `sudo` when running the `ds` script as ownership and access settings are important to the script which should be setup as part of the script process. Doing a fresh `ds build --install` will reset all of the ownership / access settings.
+
 
 ### Drush
 
