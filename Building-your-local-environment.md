@@ -195,7 +195,7 @@ Does root own any of those?
 
 #### I'm missing the alias for `ds pull stage`.
 
-Run `cp /srv/salt/dosomething/* ~/.drush/` to set up the proper aliases for Drush. (Also [watch this issue](https://github.com/DoSomething/dosomething/issues/2616).)
+Pull the latest upstream and run `vagrant provision`.
 
 
 #### My `dosomething-mount` no longer has any files, and `vagrant up` is showing errors like these:
