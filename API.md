@@ -1,7 +1,5 @@
 # Users
 
-User authentication is handled via Services User resources.
-
 ## User login
 
 **POST** `https://www.dosomething.org/api/v1/user/login`
