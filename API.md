@@ -155,3 +155,45 @@ Currently, only campaigns can be retrieved from the Content API.  Content is ava
 **GET** `https://www.dosomething.org/api/v1/content/:nid`
 
 **nid** (int) Required. The Node nid to retrieve content for. 
+
+
+# Reportback
+
+## Access
+
+Currently, only an administrator can access or save a reportback.  This will be revisited if we build out an app to allow an authenticated user to reportback, however the immediate use case is to provide an endpoint that a Node.js mData responder could use to save reportbacks over SMS.
+
+## Retrieve a reportback
+
+**GET** `https://www.dosomething.org/api/v1/reportback/:rbid`
+
+**nid** (int) Required. The Reportback rbid to retrieve content for.
+
+The X-CSRF-Token and Session information must be passed through the header, as only administrators can access.
+
+Example request:
+````
+curl http://dev.dosomething.org:8888/api/v1/reportback/127 -X GET --header "Content-type: application/json" --header "Accept: application/json" --header "X-CSRF-Token: G136HF5yB5ZZawvrsOfU4gw0poUOaQygPrsJlaFakMU" --header "Cookie:SESSd57f2aef87e6d4352ce5db4659184fa7=mKI5_yfoXYBz3r4o95utui4fwBV_lUO1JNN1nEVsPRg"
+````
+
+Example response:
+````
+{  
+   "rbid":"127",
+   "uid":"5",
+   "nid":"1271",
+   "created":"1405614012",
+   "updated":"1405615191",
+   "quantity":"234",
+   "why_participated":"Testing this out",
+   "fids":[  
+      "677",
+      "678"
+   ],
+   "node_title":"Phone Fund",
+   "noun":"phones",
+   "verb":"collected",
+   "field":false
+}
+````
+
