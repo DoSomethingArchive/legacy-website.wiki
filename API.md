@@ -163,8 +163,6 @@ Currently, only campaigns can be retrieved from the Content API.  Content is ava
 
 # Reportback
 
-## Access
-
 Currently, only an administrator can access or save a reportback.  This will be revisited if we build out an app to allow an authenticated user to reportback, however the immediate use case is to provide an endpoint that a Node.js mData responder could use to save reportbacks over SMS.
 
 ## Retrieve a reportback
