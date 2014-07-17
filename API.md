@@ -169,6 +169,8 @@ Currently, only an administrator can access or save a reportback.  This will be 
 
 **nid** (int) Required. The Reportback rbid to retrieve content for.
 
+Response: A reportback object.
+
 The X-CSRF-Token and Session information must be passed through the header, as only administrators can access.
 
 Example request:
@@ -197,3 +199,32 @@ Example response:
 }
 ````
 
+## Reportback save
+
+Either creates or updates a reportback.
+
+**POST** `https://www.dosomething.org/api/v1/reportback/save`
+
+
+  - **uid**: (int) required.
+    The user uid reporting back.
+  - **nid**: (int) required.
+    The node nid the user is reporting back to.
+  - **quantity**: (int) required.
+    The number of reportback nouns verbed.
+  - **why_participated**: (string) required.
+    The reason why the user participated.
+  - **file_url**: (string) required.
+    An image URL for the reportback.
+
+Response: The reportback rbid if success, `FALSE` if not.
+
+Example request:
+````
+curl http://dev.dosomething.org:8888/api/v1/reportback/save -X POST --header "Content-type: application/json" --header "Accept: application/json" --header "X-CSRF-Token: G136HF5yB5ZZawvrsOfU4gw0poUOaQygPrsJlaFakMU" --header "Cookie:SESSd57f2aef87e6d4352ce5db4659184fa7=mKI5_yfoXYBz3r4o95utui4fwBV_lUO1JNN1nEVsPRg" -d '{"nid": 1271, "uid": 5, "quantity": 32, "why_participated": "This cause means a lot to me!", "file_url": "http://1.bp.blogspot.com/-WAGbn8aRoaQ/UUnHd6AvLkI/AAAAAAAAAy0/okWpgrxlpJI/s400/Commando+thumb+Jonathon+J.jpg"}'
+````
+
+Example response:
+````
+["127"]
+````
