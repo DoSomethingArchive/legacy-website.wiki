@@ -1,6 +1,6 @@
-[Users](#users)
-[Content](#content)
-[Reportback](#reportback)
+* [Users](#users)
+* [Content](#content)
+* [Reportback](#reportback)
 
 # Users
 
