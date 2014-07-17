@@ -1,3 +1,7 @@
+[Users](#users)
+[Content](#content)
+[Reportback](#reportback)
+
 # Users
 
 ## User login
@@ -150,7 +154,7 @@ Example response:
 
 Currently, only campaigns can be retrieved from the Content API.  Content is available to all users (anonymous and authenticated)
 
-#### Retrieve a campaign
+## Retrieve a campaign
 
 **GET** `https://www.dosomething.org/api/v1/content/:nid`
 
@@ -199,7 +203,7 @@ Example response:
 }
 ````
 
-## Reportback save
+## Save a reportback
 
 Either creates or updates a reportback.
 
