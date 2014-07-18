@@ -96,8 +96,8 @@ This is not an issue as none of the X-Windows functionality is installed on the 
 2. Run the following from `/var/www/vagrant` directory (**important:** make sure you're in the right directory) to install the site:
 
   * `cd /var/www/vagrant`
-  * `bin/ds build --install`
-  * Additionally, you can run  `bin/ds build --install --dev` to enable [Devel](https://drupal.org/project/devel) and generate facts and campaigns.
+  * `ds build`
+  * `ds pull stage`
 
 3. :coffee: time. Step 6 takes 10–30 mins to complete, depending on your machine's happiness.
 
