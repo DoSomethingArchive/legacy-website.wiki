@@ -189,14 +189,18 @@ You may have borked permissions. Did you run something as root?
 If you get "Operation not permitted" on a particular file, e.g., `/var/www/path/to/file.php`, look at the permissions:
 
 `ls -l /var/www/path/to`
+
 `ls -l /var/www/path`
 
-Does root own any of those? 
+Does root own any of those?
 
 #### I'm missing the alias for `ds pull stage`.
 
 Pull the latest upstream and run `vagrant provision`.
 
+#### When I run `ds pull stage`, drush says is can't find "target @self".
+
+You have to build the app first. Drush won't be able to define `@self` unless it can identify a functioning Drupal installation, which needs to be at `/var/www/vagrant/html`. Just remember to run `ds build --install` before you try any `ds pull` commands.
 
 #### My `dosomething-mount` no longer has any files, and `vagrant up` is showing errors like these:
 ````
