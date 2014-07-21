@@ -1,4 +1,4 @@
-_For troubleshooting tips, scroll to the bottom._
+_For troubleshooting tips, [see the FAQ](https://github.com/DoSomething/dosomething/wiki/Building-your-local-environment#troubleshooting) at the bottom of this page._
 
 ### Sanity check
 
