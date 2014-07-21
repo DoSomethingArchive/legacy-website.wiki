@@ -200,7 +200,7 @@ Pull the latest upstream and run `vagrant provision`.
 
 #### When I run `ds pull stage`, drush says is can't find "target @self".
 
-You have to build the app first. Drush won't be able to define `@self` unless it can identify a functioning Drupal installation, which needs to be at `/var/www/vagrant/html`. Just remember to run `ds build --install` before you try any `ds pull` commands.
+You have to build the app first. Drush won't be able to define `@self` unless it can identify a functioning Drupal installation, which needs to be at `/var/www/vagrant/html`. Just remember to run `ds build` before you try any `ds pull` commands.
 
 #### My `dosomething-mount` no longer has any files, and `vagrant up` is showing errors like these:
 ````
