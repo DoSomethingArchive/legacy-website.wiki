@@ -29,8 +29,6 @@ Labels allow developers and project managers to filter open issues. Along with l
 
 - **fender**/**bender** — tags work for either front-end or back-end
 - **blocker** – issue that is preventing project progress
-- **feature** - new feature, functionality or request
-- **enhancement** – added functionality to existing feature
 - **bug** - issue or problem with existing feature
 - **refactor** - existing feature in need of refactoring (technical debt flag)
 - **specialist guild** - bug flagged by the Specialist Guild (should be tracked in Trello)
