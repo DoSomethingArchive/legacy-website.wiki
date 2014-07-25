@@ -79,9 +79,12 @@ Any content that needs to be served by Solr needs to be indexed.
 
 ##Solr/Apachesolr Search Development Tips
 
-*  Use the solr admin interface located at the solr URL specified at admin/config/search/apachesolr/settings/solr/edit to run queries directly against the solr server.  Building queries this way will help isolate any potential integration issues.
-*  When adding Views, make sure query debugging is turned on.  Apachesolr Views has handy output of exactly what's being sent to Solr
+* Every environment defaults to solr:8080/collection1 or solr:8080/COUNTRY as the solr URL.  This is specified at admin/config/search/apachesolr/settings/solr/edit, and set in settings.php, settings.local.php, and dosomething_search.apachesolr_environments.inc.  
 
-*  To add items to elevate.xml, first get their ids from the appropriate environment with the solr admin interface at [hostname]:8080/solr/#/collection1/query (The port for QA is 8008)
+*  To run queries directly against the solr server, check the [tech wiki](http://goo.gl/8Qz9Rp) for the underlying IP addresses.  Building queries this way will help isolate any potential integration issues.
+
+*  When adding Views, make sure query debugging is turned on. Apachesolr Views has handy output of exactly what's being sent to Solr
+
+*  To add items to elevate.xml, first get their ids from the appropriate environment with the solr admin interface.  Check the [tech wiki](http://goo.gl/8Qz9Rp) for the IP address and URL for the admin interface.
 
 *  If elevate.xml isn't being respected, make sure the 'elevator' component has been added to 'last-components' in the pinkPony request handler located in solrconfig.xml
