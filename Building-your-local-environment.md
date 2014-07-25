@@ -98,6 +98,7 @@ This is not an issue as none of the X-Windows functionality is installed on the 
   * `cd /var/www/vagrant`
   * `ds build`
   * `ds pull stage`
+  * `ln -s ../../hooks/pre-commit .git/hooks/pre-commit` _this is only needed on the first setup_
 
 3. :coffee: time. Step 6 takes 10–30 mins to complete, depending on your machine's happiness.
 
