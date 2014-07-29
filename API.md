@@ -1,10 +1,11 @@
 https://www.dosomething.org/api/v1/
 
+* [Authentication](#authentication)
 * [Users](#users)
 * [Content](#content)
 * [Reportback](#reportback)
 
-# Users
+# Authentication
 
 ## User login
 
@@ -150,7 +151,23 @@ Example response:
     }
 }
 ```` 
+# Users
 
+## Create a user
+
+**POST** `https://www.dosomething.org/api/v1/users`
+
+  - **email**: (string) required.
+  - **password**: (string)
+    This is the raw password that the user will use to login.
+  - **birthdate**: (int) string.
+    Expected format YYYY-MM-DD
+  - **first_name**: (string)
+  - **last_name**: (string)
+  - **user_registration_source** (string)
+    Used to indicate if an import or external app has created the User.
+
+Response: The created User object.
 
 # Content
 
