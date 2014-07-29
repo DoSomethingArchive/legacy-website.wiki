@@ -155,6 +155,8 @@ Example response:
 
 ## Create a user
 
+Currently available to anonymous users.
+
 **POST** `https://www.dosomething.org/api/v1/users`
 
   - **email**: (string) required.
@@ -168,6 +170,72 @@ Example response:
     Used to indicate if an import or external app has created the User.
 
 Response: The created User object.
+
+Example request:
+````
+curl http://dev.dosomething.org:8888/api/v1/users -X POST --header "Content-type: application/json" --header "Accept: application/json" --header -d '{"email":"aschachter+nyc@dosomething.org", "password":"password", "birthdate":"1995-12-31", "first_name": "Aaroni", "last_name": "Schachterelli", "user_registration_source":"services"}
+````
+Example response:
+````
+{
+    "mail": "aschachter+nyc@dosomething.org",
+    "name": "aschachter+nyc@dosomething.org",
+    "status": 1,
+    "created": 1406642100,
+    "pass": "$S$DjfasdfaQrls3ynt2asdfasdfve6dxyPURoosasdfasdfZGiFTxC6dxyPURoq7iY1yX3j",
+    "field_birthdate": {
+        "und": [{
+            "value": "1995-12-31",
+            "timezone": "UTC",
+            "timezone_db": "UTC",
+            "date_type": "datetime"
+        }]
+    },
+    "field_first_name": {
+        "und": [{
+            "value": "Aaroni"
+        }]
+    },
+    "field_last_name": {
+        "und": [{
+            "value": "Schachterelli"
+        }]
+    },
+    "field_user_registration_source": {
+        "und": [{
+            "value": "services"
+        }]
+    },
+    "uuid": "6b105ed7-e9c5-4946-a1e3-439e49af4ceb",
+    "uid": "1700329",
+    "theme": "",
+    "signature": "",
+    "access": 0,
+    "login": 0,
+    "language": "",
+    "picture": 0,
+    "init": "",
+    "roles": {
+        "2": "authenticated user"
+    },
+    "field_under_thirteen": {
+        "und": [{
+            "value": 0
+        }]
+    },
+    "field_address": {
+        "und": [{
+            "element_key": "user|user|field_address|und|0",
+            "thoroughfare": "",
+            "premise": "",
+            "locality": "",
+            "administrative_area": "",
+            "postal_code": "",
+            "country": "US"
+        }]
+    }
+}
+````
 
 # Content
 
