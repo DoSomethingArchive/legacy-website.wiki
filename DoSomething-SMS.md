@@ -6,9 +6,9 @@ DoSomething SMS uses the [Conductor module](https://github.com/DoSomething/condu
 
 ## SMS Workflows
 
-A SMS Workflow Entity, stored in the `dosomething_sms_workflow` table, creates an endpoint at `http://[hostname]/dosomething_sms/[endpoint]`, where [endpoint] is the SMS Workflow Entity's `endpoint` property.
+Users with `administrator` or `communication team` roles may add or edit SMS Workflow records via **/admin/config/dosomething/dosomething_sms**.
 
-Users with `administrator` or `communication team` roles may add or edit SMS Workflow records via `admin/config/dosomething/dosomething_sms`.
+A SMS Workflow Entity, stored in the `dosomething_sms_workflow` table, creates an endpoint at `http://[hostname]/dosomething_sms/[endpoint]`, where [endpoint] is the SMS Workflow Entity's `endpoint` property.
 
 ### Schema
 
