@@ -13,3 +13,9 @@ How to clear/pull from stage
 https://github.com/DoSomething/dosomething/pull/2732
 
 Accessing the Content API
+
+***
+
+https://github.com/DoSomething/dosomething/pull/2852
+
+Enabling translation in the app as well as Drush
