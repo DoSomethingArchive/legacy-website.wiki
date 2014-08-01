@@ -59,7 +59,7 @@ The ConductorWorkflow object is constructed with various `newActivity` methods, 
 
 ### Debugging
 
-On the SMS Workflows configuration page, an Administrator can choose to bypass IP checks.  This will remove the Mobile COmmons IP restrictions which exist for normal requests to the `dosomething_sms/%` menu callback. 
+On the SMS Workflows configuration page, an Administrator can choose to bypass IP checks.  This will remove the Mobile Commons IP restrictions which exist for normal requests to the `dosomething_sms/%` menu callback. 
 
 ## SMS Game
 
