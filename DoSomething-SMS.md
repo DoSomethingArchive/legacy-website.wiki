@@ -18,7 +18,7 @@ The SMS Workflow Entity consists of the following properties:
   Primary key
   
 * `endpoint`
-  Defines the URL for the workflow.
+  Defines the path for the workflow, `http://[hostname]/dosomething_sms/[endpoint]`
   
 * `title`
   Human readable name, required by the Conductor module.
