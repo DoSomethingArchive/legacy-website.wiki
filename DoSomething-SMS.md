@@ -14,17 +14,17 @@ A SMS Workflow Entity, stored in the `dosomething_sms_workflow` table, creates a
 
 The SMS Workflow Entity consists of the following properties:
 
-* `id`
+* `id` (int)
   Primary key
   
-* `endpoint`
+* `endpoint` (string)
   Defines the `/dosomething-sms/` URL path, e.g. `http://[hostname]/dosomething_sms/[endpoint]`
   
-* `title`
+* `title` (string)
   Human readable name, required by the Conductor module.
   
-* `nid`
-  The node a reportback should be associated with.
+* `nid` (int)
+  The node nid which the Reportback is for.
 
 * `status` (bool)
   Only workflows with status 1 are considered Active and are accessible via the `dosomething_sms/%` menu callback.
