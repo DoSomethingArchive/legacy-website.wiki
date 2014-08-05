@@ -42,7 +42,7 @@ There are [three styles](https://api.drupal.org/api/drupal/includes%21bootstrap.
 
    ```php
    $message = t("You can change your settings at !url.", array(
-     '!url' => l(t('My account'), "user/" . $account->uid)),
+      '!url' => l(t('My account'), "user/" . $account->uid)),
    );
 ```
 3. `%variable`, escaped to HTML and formatted using [`drupal_placeholder()`](https://api.drupal.org/api/drupal/includes%21bootstrap.inc/function/drupal_placeholder/7), which makes it display as `<em>emphasized</em>` text.
