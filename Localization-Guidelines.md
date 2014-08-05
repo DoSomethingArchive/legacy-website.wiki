@@ -1,4 +1,3 @@
-## Development Guidelines
 Our awesome international partners speak many languages. So should DoSomething templates and JavaScripts.
 
 ## PHP Templates
