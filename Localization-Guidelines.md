@@ -8,7 +8,7 @@ All strings in PHP-based templates **must** be wrapped into [`t()`](https://api.
 
 ### Usage Examples
 
-PR #2878 replaces all hardcoded strings of Pareneue theme with [`t()`](https://api.drupal.org/api/drupal/includes%21bootstrap.inc/function/t/7) wrapper.
+PR [#2878](/DoSomething/dosomething/pull/2878) replaces all hardcoded strings of Pareneue theme with [`t()`](https://api.drupal.org/api/drupal/includes%21bootstrap.inc/function/t/7) wrapper.
 
 1. [Hardcoded string](https://github.com/DoSomething/dosomething/pull/2878/files#diff-6bbef89d5d872f3c0a7f18a3bd7e3fe8L17)
 
@@ -62,7 +62,7 @@ var comments = Drupal.t('Comments');
 
 ### Usage Examples
 
-PR #2928 replaces all hardcoded strings in Pareneue theme JavaScripts with `Drupal.t()` wrapper.
+PR [#2928](/DoSomething/dosomething/pull/2928) replaces all hardcoded strings in Pareneue theme JavaScripts with `Drupal.t()` wrapper.
 
 1. [Hardcoded string](/DoSomething/dosomething/pull/2928/files#diff-174f96f7bae8997ce390b7db7a7d1c64L33)
 
