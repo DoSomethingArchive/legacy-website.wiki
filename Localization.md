@@ -10,7 +10,6 @@ All strings in PHP-based templates **must** be wrapped into [`t()`](https://api.
 ### Usage Examples
 
 PR #2878 replaces all hardcoded strings of Pareneue theme with [`t()`](https://api.drupal.org/api/drupal/includes%21bootstrap.inc/function/t/7) wrapper.
-Here's few examples from it:
 
 1. [Hardcoded string](https://github.com/DoSomething/dosomething/pull/2878/files#diff-6bbef89d5d872f3c0a7f18a3bd7e3fe8L17)
 
@@ -49,7 +48,10 @@ There are [three styles](https://api.drupal.org/api/drupal/includes%21bootstrap.
 3. `%variable`, escaped to HTML and formatted using [`drupal_placeholder()`](https://api.drupal.org/api/drupal/includes%21bootstrap.inc/function/drupal_placeholder/7), which makes it display as `<em>emphasized</em>` text.
 
    ```php
-   $message = t('%name-from sent %name-to an e-mail.', array('%name-from' => $user->name, '%name-to' => $account->name));
+   t('%name-from sent %name-to an e-mail.', array(
+     '%name-from' => $user->name,
+     '%name-to'   => $account->name,
+   ));
    ```
 
 ## JavaScript
@@ -62,7 +64,6 @@ var comments = Drupal.t('Comments');
 ### Usage Examples
 
 PR #2928 replaces all hardcoded strings in Pareneue theme JavaScripts with `Drupal.t()` wrapper.
-Here's few examples from it:
 
 1. [Hardcoded string](/DoSomething/dosomething/pull/2928/files#diff-174f96f7bae8997ce390b7db7a7d1c64L33)
 
