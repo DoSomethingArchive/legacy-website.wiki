@@ -27,14 +27,14 @@ PR [#2878](/DoSomething/dosomething/pull/2878) replaces all hardcoded strings of
 ### Placeholders
 There are [three styles](https://api.drupal.org/api/drupal/includes%21bootstrap.inc/function/format_string/7) of placeholders:
 
-1. `@variable`, escaped to HTML using [`check_plain()`](https://api.drupal.org/api/drupal/includes%21bootstrap.inc/function/check_plain/7).
+1. `@variable`: escaped to HTML using [`check_plain()`](https://api.drupal.org/api/drupal/includes%21bootstrap.inc/function/check_plain/7).
 
    Use this as the default choice for anything displayed on a page on the site.
 
    ```php
    $title = t("@name's blog", array('@name' => $account->name));
    ```
-2. `!variable`, inserted as is, with no sanitization or formatting.
+2. `!variable`: inserted as is, with no sanitization or formatting.
 
    Only use this for text that has already been prepared for HTML display.
    This is useful for inserting variables into things like e-mail.
@@ -44,7 +44,7 @@ There are [three styles](https://api.drupal.org/api/drupal/includes%21bootstrap.
       '!url' => l(t('My account'), "user/" . $account->uid)),
    );
 ```
-3. `%variable`, escaped to HTML and formatted using [`drupal_placeholder()`](https://api.drupal.org/api/drupal/includes%21bootstrap.inc/function/drupal_placeholder/7), which makes it display as `<em>emphasized</em>` text.
+3. `%variable`: escaped to HTML and formatted using [`drupal_placeholder()`](https://api.drupal.org/api/drupal/includes%21bootstrap.inc/function/drupal_placeholder/7), which makes it display as `<em>emphasized</em>` text.
 
    ```php
    t('%name-from sent %name-to an e-mail.', array(
