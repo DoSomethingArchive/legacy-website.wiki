@@ -55,14 +55,15 @@ There are [three styles](https://api.drupal.org/api/drupal/includes%21bootstrap.
 
 ## JavaScript
 
-All strings in JavaSctipt that will be displayed to user **must** be wrapped into [`Drupal.t()`](https://www.drupal.org/node/323109) function:
+Drupal Documentation: [Translating strings in JavaScript](https://www.drupal.org/node/323109).
+All strings in JavaSctipt that will be displayed to user **must** be wrapped into [`Drupal.t()`](/drupal/drupal/blob/7.x/misc/drupal.js#L190) function:
 ```js
 var comments = Drupal.t('Comments');
 ```
 
 ### Usage Examples
 
-PR [#2928](/DoSomething/dosomething/pull/2928) replaces all hardcoded strings in Pareneue theme JavaScripts with `Drupal.t()` wrapper.
+PR [#2928](/DoSomething/dosomething/pull/2928) replaces all hardcoded strings in Pareneue theme JavaScripts with [`Drupal.t()`](/drupal/drupal/blob/7.x/misc/drupal.js#L190) wrapper.
 
 1. [Hardcoded string](/DoSomething/dosomething/pull/2928/files#diff-174f96f7bae8997ce390b7db7a7d1c64L33)
 
