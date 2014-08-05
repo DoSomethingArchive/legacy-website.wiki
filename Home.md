@@ -7,6 +7,7 @@ Welcome to the wiki for the dosomething repo.
 * [DoSomething Installation Profile](https://github.com/DoSomething/dosomething/wiki/DoSomething-Profile)
     * [Contrib](https://github.com/DoSomething/dosomething/wiki/Contrib-modules)
     * [DoSomething code](https://github.com/DoSomething/dosomething/wiki/DoSomething-code)
+    * [Localization Guidelines](/DoSomething/dosomething/wiki/Localization-Guidelines)
 * [Deployments](https://github.com/DoSomething/dosomething/wiki/Deployments)
 * [Testing](https://github.com/DoSomething/dosomething/wiki/Testing)
 
