@@ -49,8 +49,8 @@ There are [three styles](https://api.drupal.org/api/drupal/includes%21bootstrap.
 
    ```php
    t('%name-from sent %name-to an e-mail.', array(
-     '%name-from' => $user->name,
-     '%name-to'   => $account->name,
+      '%name-from' => $user->name,
+      '%name-to'   => $account->name,
    ));
    ```
 
