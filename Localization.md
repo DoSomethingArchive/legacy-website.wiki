@@ -15,14 +15,14 @@ Here's few examples from it:
 1. [Hardcoded string](https://github.com/DoSomething/dosomething/pull/2878/files#diff-6bbef89d5d872f3c0a7f18a3bd7e3fe8L17)
 
    ```diff
-   - <h1 class="__title">Edit Profile</h1>
-   + <h1 class="__title"><?php print t('Edit Profile'); ?></h1>
+   - Edit Profile
+   + <?php print t('Edit Profile'); ?>
    ```
 2. [Hardcoded string with variables](/DoSomething/dosomething/pull/2878/files#diff-5378ee17ee4c530d515012fe4a9ee321L44)
 
    ```diff
-   - <h1 class="__title">Hey, <?php print $user_account['first_name']; ?>!</h1>
-   + <h1 class="__title"><?php print t("Hey, @name!", array("@name" => $user_account['first_name'])); ?></h1>
+   - Hey, <?php print $user_account['first_name']; ?>!
+   + <?php print t("Hey, @name!", array("@name" => $user_account['first_name'])); ?>
    ```
    In this case `@name` is just a placeholder for variable `$user_account['first_name']`, so actual `$user_account['first_name']` value doesn't get translated.
 
@@ -81,6 +81,6 @@ In JavaScripts [placeholders](/drupal/drupal/blob/7.x/misc/drupal.js#L160-L163) 
 3. [Underscore Templates](https://github.com/DoSomething/dosomething/pull/2928/files#diff-63c38b6e606583eb027859452cb9b47aL4)
 
    ```diff
-   - <% if(staffPick) {  %><div class="__flag -staff-pick">Staff Pick</div><% } %>
-   + <% if(staffPick) {  %><div class="__flag -staff-pick"><%= Drupal.t("Staff Pick") %></div><% } %>
+   - <div class="__flag -staff-pick">Staff Pick</div>
+   + <div class="__flag -staff-pick"><%= Drupal.t("Staff Pick") %></div>
    ```
