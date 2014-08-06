@@ -60,7 +60,7 @@ All strings in JavaSctipt that will be displayed to user **must** be wrapped int
 ```js
 var comments = Drupal.t("Comments");
 ```
-> Please use double quotes in JavaScript strings. Not just with `Drupal.t()`, everywhere.  
+> Please use double quotes in JavaScript strings. Always.
 > JSHint [recommends](http://www.jshint.com/docs/options/#quotmark) using double quotes for code consistency. Otherwise it will nag during `ds grunt` task.
 
 ### Usage Examples
