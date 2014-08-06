@@ -173,7 +173,7 @@ Response: The created User object.
 
 Example request:
 ````
-curl http://dev.dosomething.org:8888/api/v1/users -X POST --header "Content-type: application/json" --header "Accept: application/json" --header -d '{"email":"aschachter+nyc@dosomething.org", "password":"password", "birthdate":"1995-12-31", "first_name": "Aaroni", "last_name": "Schachterelli", "user_registration_source":"services"}
+curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" -d '{"email":"aschachter+nyc@dosomething.org","password":"password","birthdate":"1995-12-31","first_name":"Aaroni","last_name":"Schachterelli","user_registration_source":"services"}' http://dev.dosomething.org:8888/api/v1/users
 ````
 Example response:
 ````
