@@ -58,8 +58,10 @@ There are [three styles](https://api.drupal.org/api/drupal/includes%21bootstrap.
 Drupal Documentation: [Translating strings in JavaScript](https://www.drupal.org/node/323109).
 All strings in JavaSctipt that will be displayed to user **must** be wrapped into [`Drupal.t()`](/drupal/drupal/blob/7.x/misc/drupal.js#L190) function:
 ```js
-var comments = Drupal.t('Comments');
+var comments = Drupal.t("Comments");
 ```
+> Please use double quotes in JavaScript strings. Not just with `Drupal.t()`, everywhere.  
+> JSHint [recommends](http://www.jshint.com/docs/options/#quotmark) using double quotes for code consistency. Otherwise it will nag during `ds grunt` task.
 
 ### Usage Examples
 
