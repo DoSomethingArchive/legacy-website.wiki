@@ -39,7 +39,7 @@ The SMS Workflow Entity consists of the following properties:
   The Mobile Commons opt-in-path to prompt a User for the Reportback.`why_participated` value.
 
 * `id_submit_reportback` (int)
-  The Mobile Commons opt-in-path to submit the User's Reportback.
+  The Mobile Commons opt-in-path that's delivered after the User submits the Reportback.
 
 * `id_campaign_opt_out` (int)
 The Mobile Commons Opt-Out Campaign ID (Not to be confused with a Campaign node nid).  
