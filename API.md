@@ -3,13 +3,14 @@ https://www.dosomething.org/api/v1/
 * [Authentication](#authentication)
 * [Users](#users)
 * [Content](#content)
+* [Campaigns](#campaigns)
 * [Reportback](#reportback)
 
 # Authentication
 
 ## User login
 
-**POST** `https://www.dosomething.org/api/v1/user/login`
+**POST** `https://www.dosomething.org/api/v1/auth/login`
 
 
   - **username**: (string) required.
@@ -75,7 +76,7 @@ Example response:
 ## User logout
 
 
-**POST** `https://www.dosomething.org/api/v1/user/logout`
+**POST** `https://www.dosomething.org/api/v1/auth/logout`
 
 
 Example request:
@@ -246,6 +247,16 @@ Currently, only campaigns can be retrieved from the Content API.  Content is ava
 **GET** `https://www.dosomething.org/api/v1/content/:nid`
 
 **nid** (int) Required. The Node nid to retrieve content for. 
+
+# Campaigns
+
+## Retrieve all active campaigns
+
+**GET** `https://www.dosomething.org/api/v1/campaigns`
+
+Optional parameters:
+* parameters.  An array of parameters to pass.  Possible values:
+    * is_staff_pick.  If set to 1, only staff pick campaigns will be returned.  Example: `http://www.dosomething.org/api/v1/campaigns.json?parameters[is_staff_pick]=1`
 
 
 # Reportback
