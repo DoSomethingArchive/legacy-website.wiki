@@ -16,7 +16,7 @@ Search for the phrase:
 String is found. Click "edit" to proceed.
 
 ## Translate it
-Enter translation and click "save".
+Enter translation and click "save"
 
 ![image](https://cloud.githubusercontent.com/assets/672669/3954671/d87a8a90-26f8-11e4-9c01-9fd26142c5b7.png)
 
