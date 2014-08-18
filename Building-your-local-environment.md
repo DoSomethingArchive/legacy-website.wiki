@@ -13,7 +13,7 @@ At the end of this installation routine, you'll have __two identical directories
 * __dosomething__: This is where you originally cloned the repo. Use this directory for Vagrant operations: `vagrant up`, `vagrant halt`, etc. **Note**: To get DevOps updates to the dosomething repo do a `git pull` in __dosomething__.
 * __dosomething-mount__: This is the actual app code that will power your Vagrant web site. Do all of your app development in here.
 
-[Read more about these directories and SSH-FS.](https://github.com/DoSomething/dosomething/wiki/Vagrant-and-file-sharing:-SSH-FS)
+[Read more about these directories and SSH-FS.](/DoSomething/dosomething/wiki/Vagrant-and-file-sharing:-SSHFS)
 
 ### Prerequisites
 
