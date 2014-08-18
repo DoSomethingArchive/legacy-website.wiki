@@ -96,8 +96,8 @@ This is not an issue as none of the X-Windows functionality is installed on the 
 2. Run the following from `/var/www/vagrant` directory (**important:** make sure you're in the right directory) to install the site:
 
   * `cd /var/www/vagrant`
-  * `ds build`
-  * `ds pull stage`
+  * `bin/ds build`
+  * `bin/ds pull stage`
   * `ln -s ../../hooks/pre-commit .git/hooks/pre-commit` _this is only needed on the first setup_
 
 3. :coffee: time. Step 6 takes 10–30 mins to complete, depending on your machine's happiness.
