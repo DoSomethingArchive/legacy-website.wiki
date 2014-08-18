@@ -25,8 +25,7 @@ Enter translation and click "save"
 ## Check it
 Go back to site and check whether the string is translated now.
 
-![image](https://cloud.githubusercontent.com/assets/672669/3954693/2b43746c-26f9-11e4-9058-181cbe0bdcb7.png)
-
+![image](https://cloud.githubusercontent.com/assets/672669/3954918/4b721f10-26fc-11e4-8c37-1ca29de265d2.png)
  
 
 
