@@ -15,6 +15,8 @@ Search for the phrase:
 
 String is found. Click "edit" to proceed.
 
+> You can also search for one word, `Problem` or even part of word, `Probl`.
+
 ## Translate it
 Enter translation and click "save"
 
