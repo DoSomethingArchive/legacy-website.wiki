@@ -10,6 +10,8 @@ Welcome to the wiki for the dosomething repo.
     * [Localization Guidelines](/DoSomething/dosomething/wiki/Localization-Guidelines)
 * [Deployments](https://github.com/DoSomething/dosomething/wiki/Deployments)
 * [Testing](https://github.com/DoSomething/dosomething/wiki/Testing)
+* Content Management
+  * [Theme Translation Guide](/DoSomething/dosomething/wiki/Theme-Translation-Guide)
 
 ## Releases
 
