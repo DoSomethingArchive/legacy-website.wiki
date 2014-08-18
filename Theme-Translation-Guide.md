@@ -8,7 +8,7 @@ Let's translate string `The Problem` found on campaign ["Zéro tolérance a l’
 ## Find it in Drupal
 Open [translation interface](https://qa.congo.dosomething.org/admin/config/regional/translate/translate) and search for `The Problem`.
 
-> You can also search for one word, `Problem` or even part of word, `Probl`.
+> You can also search for one word, `Problem`, or even for a word part, `Probl`.
 
 ![image](https://cloud.githubusercontent.com/assets/672669/3954645/83a04a5a-26f8-11e4-966d-a3171656bfd6.png)
 
