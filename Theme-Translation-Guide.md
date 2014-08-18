@@ -1,11 +1,9 @@
 How to translate DoSomethng Congo to French (QA version):
 
 ## Find hardcoded string
-For, example, open campaign ["Zéro tolérance a l’insalubrité."](https://qa.congo.dosomething.org/node/1182).
+As example let's translate string `The Problem` found on campaign ["Zéro tolérance a l’insalubrité."](https://qa.congo.dosomething.org/node/1182).
 
 ![image](https://cloud.githubusercontent.com/assets/672669/3954632/4eede998-26f8-11e4-8fd4-d4cfa4430bc2.png)
-
-Let's translate string `The Problem`.
 
 ## Find it in Drupal
 Open [translation interface](https://qa.congo.dosomething.org/admin/config/regional/translate/translate) and search for `The Problem`.
