@@ -30,3 +30,4 @@ Sometimes string may contain placeholders, e.g. `Hey, @name!`. In translation, p
 ![image](https://cloud.githubusercontent.com/assets/672669/3969467/a55bb580-27c0-11e4-8e12-3bc73bb7447f.png)
 > When François Hollande visits DoSomething Congo, he'll see  
 > `Hé, François!`
+Placeholders also can look like `!anything` and `%anything`. Just keep it as in the original string.
