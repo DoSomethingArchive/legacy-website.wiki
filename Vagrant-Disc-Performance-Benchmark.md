@@ -19,13 +19,13 @@ SSHfs is in average 10 times slower than normal HDD and 100 times slower than SS
 However, reverse NFS mount turned out to be even more slower. It is a bit better on reads, but random read is 20 times worse.
 
 ### Write
-![Write](https://lh4.googleusercontent.com/cGdws2WHHjN72w3apA817UIZ0L7RELvbkzaPtNe3Asi4wB7MeIiLrVg3pdQnJIyGXRqTF9RZaEo=w1416-h619)
+![Write](https://lh5.googleusercontent.com/xKhi-Urm2ZZwN_EQ1dFeNvMY8y3CcAi1CT-MU43f28-YJGXdFbzKx0IatcyckcjLmWZyRGw2z8s=w1416-h619)
 
 ### Read
-![Read](https://lh6.googleusercontent.com/ZfvAb5Uv9i85Mar0dsyhS_q8NNP4768g-tNYmLoPBYAdmm7sWxvWEMVq8Ts3fCEOTSID3_YUeNM=w1416-h619)
+![Read](https://lh3.googleusercontent.com/_XEj_7BFOiz0aFl8QWOP7kivuo6mRgzDTLJqaPDH7FwrlGnjGW8h0bWVEPrh5r74s21FjzlOlow=w1416-h619)
 
 ### Random Seek
-![Random Seek](https://lh4.googleusercontent.com/ZnUY2tfi8-yYatOaSr3RgC1l_hQCpQcpwLuCQfaX30r0MxticLNDgJ2qREB-P90mUD47qu_yIQc=w1416-h619)
+![Random Seek](https://lh5.googleusercontent.com/YICoypKy3Z8XyCa32WYEjklXDkbFizH6IeGDGG1db5Tth__D4Sjr5-B7mdkt_R72LR_IPxhKuc4=w1416-h619)
 
 ## Data
 ### Host HDD
