@@ -31,4 +31,4 @@ Sometimes string may contain placeholders, e.g. `Hey, @name!`. In translation, p
 > When François Hollande visits DoSomething Congo, he'll see  
 > `Hé, François!`
 
-Placeholders also can look like `!anything` and `%anything`. Just keep it as in the original string.
+In addition to `@placeholder`, placeholders can also look like `!placeholder` and `%placeholder`. Just keep it as in the original string, both prefix sign `!` `%` `@` and the word.
