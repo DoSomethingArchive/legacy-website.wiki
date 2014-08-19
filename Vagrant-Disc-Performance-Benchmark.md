@@ -16,7 +16,7 @@ Try to improve reverse mount performance by using NFS instead of SSHfs.
 
 ## Results
 SSHfs is in average 10 times slower than normal HDD and 100 times slower than SSD.
-However, reverse NFS mount turned out to be even more slower.
+However, reverse NFS mount turned out to be even more slower. It is a bit better on reads, but random read is 20 times worse.
 
 ### Write
 ![Write](https://lh4.googleusercontent.com/cGdws2WHHjN72w3apA817UIZ0L7RELvbkzaPtNe3Asi4wB7MeIiLrVg3pdQnJIyGXRqTF9RZaEo=w1416-h619)
