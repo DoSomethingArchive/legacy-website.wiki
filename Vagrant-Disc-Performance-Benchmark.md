@@ -1,5 +1,5 @@
 ## Objective
-To measure performance of Host disc drive and compare disc performance of Vagrant VM, SSHfs reverse mount.
+To measure disc performance of Host disc drive and compare with Vagrant VM, SSHfs reverse mount.
 Try to improve reverse mount performance by using NFS instead of SSHfs.
 
 ## Requisite
