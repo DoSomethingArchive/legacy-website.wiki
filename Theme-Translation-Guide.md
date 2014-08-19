@@ -32,4 +32,4 @@ Sometimes string may contain placeholders, e.g. `Hey, @name!`. In translation, p
 > `Hé, François!`
 
 In addition to `@placeholder`, placeholders can also look like `!placeholder` and `%placeholder`.  
-Just keep it as in the original string, both prefix sign `!` `%` `@` and the word.
+Just keep it as in the original string, both prefix sign `!` `%` `@` and the following word part.
