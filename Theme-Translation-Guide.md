@@ -28,4 +28,5 @@ Go back to the site and check whether the string is translated now.
 ## Special cases
 Sometimes strings contain placeholders, e.g. `Hey, @name!`. `@name` in this case is where real username will be inserted:
 ![image](https://cloud.githubusercontent.com/assets/672669/3969467/a55bb580-27c0-11e4-8e12-3bc73bb7447f.png)
-> When François Hollande visits DoSomething Congo, he'll see `Hé, François!`
+> When François Hollande visits DoSomething Congo, he'll see  
+> `Hé, François!`
