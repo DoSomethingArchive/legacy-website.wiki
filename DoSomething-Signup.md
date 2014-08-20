@@ -1,5 +1,3 @@
-# DoSomething Signup
-
 This module provides functionality for users to signup for a node type which implements it (current types: `campaign`, `campaign_group`).
 
 Technically, a signup is simply a record in the `dosomething_signup` table, which stores the user uid, the node nid, and the timestamp of the signup.
