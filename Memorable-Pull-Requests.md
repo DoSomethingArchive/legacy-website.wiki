@@ -19,3 +19,9 @@ Accessing the Content API
 https://github.com/DoSomething/dosomething/pull/2852
 
 Enabling translation in the app as well as Drush
+
+***
+
+https://github.com/DoSomething/dosomething/pull/1380/files
+
+Upon launch, we had attempted to login against the legacy Services endpoint in order to lazy-import legacy users.  We ended up taking this out because we got the User import to run.  This PR is here as a reference if we ever need to bypass the default Drupal User registration system.
