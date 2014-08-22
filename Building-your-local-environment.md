@@ -216,3 +216,16 @@ Try this:
 diskutil unmount force ../dosomething-mount
 vagrant up
 ````
+
+#### I try to rebuild with `bin/ds build`, but it returns `rm: … Permission denied`
+The errors look like this:
+```
+rm: cannot remove `/var/www/vagrant/html/sites/default/settings.php': Permission denied
+rm: cannot remove `/var/www/vagrant/html/sites/default/files': Permission denied
+rm: cannot remove `/var/www/vagrant/html/sites/default/settings.local.php': Permission denied
+rm: cannot remove `/var/www/vagrant/html/sites/default/settings.stage.php': Permission denied
+rm: cannot remove `/var/www/vagrant/html/sites/default/default.settings.php': Permission denied
+```
+
+This happens because Drupal automatically secures setting files by forcing read-only mode, even for its rightful owner.  
+You can fix it by running: `sudo chmod -R u+rw /var/www/vagrant/html/sites/default`.
