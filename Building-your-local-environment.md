@@ -96,7 +96,7 @@ This is not an issue as none of the X-Windows functionality is installed on the 
 2. Run the following from `/var/www/vagrant` directory (**important:** make sure you're in the right directory) to install the site:
 
   * `cd /var/www/vagrant`
-  * `bin/ds build`
+  * `bin/ds build --install`: `--install` is required again since #2809
   * `bin/ds pull stage`
   * `ln -s ../../hooks/pre-commit .git/hooks/pre-commit` _this is only needed on the first setup_
 
