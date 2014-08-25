@@ -92,28 +92,22 @@ This is not an issue as none of the X-Windows functionality is installed on the 
 ### Application setup
 
 1. From the original repo directory, run `vagrant ssh`.  This will take you into the mounted application.
-
 2. Run the following from `/var/www/vagrant` directory (**important:** make sure you're in the right directory) to install the site:
-
   * `cd /var/www/vagrant`
-  * `bin/ds build --install`: `--install` is required again since #2809
+  * `bin/ds build --install`\*
   * `bin/ds pull stage`
   * `ln -s ../../hooks/pre-commit .git/hooks/pre-commit` _this is only needed on the first setup_
-
 3. :coffee: time. Step 6 takes 10–30 mins to complete, depending on your machine's happiness.
-
-4. Edit your local (not your vagrant box!) host file and add the development hostname. This is required to make sure that cookies work properly.
-
-`sudo vim /etc/hosts`
-
-Add this line to the bottom, and save:
-
-`127.0.0.1 dev.dosomething.org`
-
+4. Edit your local (not your vagrant box!) host file and add the development hostname. This is required to make sure that cookies work properly.  
+  `sudo vim /etc/hosts`  
+   
+   Add this line to the bottom, and save:  
+  `127.0.0.1 dev.dosomething.org`
 5. You're done!
+   * Your environment will be available at http://localhost:8888/ and http://dev.dosomething.org:8888/.
+   * The webroot in Vagrant is the `/var/www/vagrant/html` directory. In your host machine, it's `../dosomething-mount`.
 
-* Your environment will be available at http://localhost:8888/ and http://dev.dosomething.org:8888/.
-* The webroot in Vagrant is the `/var/www/vagrant/html` directory. In your host machine, it's `../dosomething-mount`.
+> \* `--install` is required again since [#2809](/DoSomething/dosomething/pull/2809)
 
 ### ds script
 
