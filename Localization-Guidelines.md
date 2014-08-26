@@ -90,7 +90,7 @@ In JavaScripts [placeholders](/drupal/drupal/blob/7.x/misc/drupal.js#L160-L163) 
 
 ## FAQ
 ### I added a string with `t()`, but can't see it
-Strings are added to the [Drupal translation interface](http://dev.dosomething.org:8888/admin/config/regional/translate/translate) automatically on first `t('Your string')` called.  
+Strings are added to the [Drupal translation interface](http://dev.dosomething.org:8888/admin/config/regional/translate/translate) automatically on first `t('Your string')` call.  
 Wherein Drupal must be set to the language **other than English**!
 
 > [Adding/switching Drupal language using drush](/DoSomething/dosomething/pull/2852)
