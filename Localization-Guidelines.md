@@ -87,3 +87,13 @@ In JavaScripts [placeholders](/drupal/drupal/blob/7.x/misc/drupal.js#L160-L163) 
    - <div class="__flag -staff-pick">Staff Pick</div>
    + <div class="__flag -staff-pick"><%= Drupal.t("Staff Pick") %></div>
    ```
+
+## FAQ
+### I added string with `t()`, but can't see it in Drupal translation interface
+Strings are added to the interface automatically on first `t('Your string')` called.
+Wherein Drupal must be set to the language **other than English**!
+
+> [Adding/switching language using drush](/DoSomething/dosomething/pull/2852)
+
+For JavaScript's `Drupal.t()` you may also need to clean JavaScript cache and reload the page once more:
+- `drush cc css-js`
