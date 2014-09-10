@@ -7,6 +7,7 @@ Campaign Collections can collect Signups like a standard Campaign, and may also 
 A Campaign Collection is considered to be in a Pre-Launch state if there are no published Campaign nodes defined in the `field_campaigns` field.  In this state:
 
 * The Signup Form will write Pre-Signups records into the `dosomething_signup_presignup` table.
+    * Writing a presignup does not opt-in the user to any third-party communications, this is done manually by the communications team if needed.
 * The Prelaunch Title and Copy fields will be displayed in the Campaign Group template.
 
 ## Launch
