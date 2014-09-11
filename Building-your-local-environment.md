@@ -225,13 +225,13 @@ This happens because Drupal automatically secures setting files by forcing read-
 You can fix it by running: `sudo chmod -R u+rw /var/www/vagrant/html/sites/default`.
 
 #### I got `mount@/dev/osxfuse0: Socket is not connected` error during `vagrant up` or `vagrant ssh`
-This error is just a terrible way of saying that Vagrant can't reach the SSH server on its virtual machine.
-You can connect to it manually and have actual SSH connection error reported: `ssh -p2222 vagrant@127.0.0.1`.
+This error is just a terrible way of saying that Vagrant can't reach SSH server on its virtual machine.
+You can connect to it manually and check actual SSH connection error: `ssh -p2222 vagrant@127.0.0.1`.
 
-Most often the error looks like this:
+Most often the error will look like this:
 ```
 The authenticity of host '[127.0.0.1]:2222 ([127.0.0.1]:2222)' can't be established.
 ECDSA key fingerprint is 11:5d:55:29:8a:77:d8:08:b4:00:9b:a3:61:93:fe:e5.
 ```
-It means that your SSH client has a wrong record of server's signature. Sometimes it's caused by other Vagrant box that had this signature overridden with its own.
-To fix it, just open `~/.ssh/known_hosts` file and remove the line that starts with '[127.0.0.1]:2222'. After that you will be able to connect Vagrant SSH server as usual.
+It means that your SSH client has wrong record of the server signature. Sometimes it's caused by other Vagrant box that had this signature overridden with its own.
+To fix it, just open `~/.ssh/known_hosts` file and remove a line which starts with '[127.0.0.1]:2222'. After that you will be able to connect Vagrant SSH server as usual.
