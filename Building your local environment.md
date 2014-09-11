@@ -233,5 +233,5 @@ Most often the error will look like this:
 The authenticity of host '[127.0.0.1]:2222 ([127.0.0.1]:2222)' can't be established.
 ECDSA key fingerprint is 11:5d:55:29:8a:77:d8:08:b4:00:9b:a3:61:93:fe:e5.
 ```
-It means that your SSH client has wrong record of the server signature. Sometimes it's caused by other Vagrant box that had this signature overridden with its own.
+It means that your SSH client has wrong record of the server signature. Sometimes it's caused by other Vagrant box that got this signature overridden with its own.
 To fix it, just open `~/.ssh/known_hosts` file and remove a line which starts with '[127.0.0.1]:2222'. After that you will be able to connect Vagrant SSH server as usual.
