@@ -2,6 +2,8 @@
 
 If your stuff is borked, check this list against the last time you rebuilt your environment.
 
+* 13 Sep 2014 - Vagrant now uses prebuilt [dosomething/drupal](https://vagrantcloud.com/dosomething/boxes/drupal) box  - https://github.com/DoSomething/dosomething/pull/3067
+
 * 01 Jun 2014 - Salt provisioning of SSHFS mount - https://github.com/DoSomething/dosomething/pull/2390
 
 * 17 Mar 2014 - 3:00 EST - Redis ground work #1045 - https://github.com/DoSomething/dosomething/pull/1045
