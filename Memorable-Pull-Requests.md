@@ -1,3 +1,9 @@
+https://github.com/DoSomething/dosomething/pull/3067
+
+This PR removed the Salt provisioning code from this repo, and includes the basic steps for building the box from scratch.
+
+***
+
 https://github.com/DoSomething/DoSomething-7.x/pull/1159
 
 Not in this repo, but documents the app-switchery required to sustain legacy-app campaigns after the soft launch (release 0.2.0) of this project.
