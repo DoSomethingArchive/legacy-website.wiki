@@ -6,7 +6,7 @@ Campaign Collections can collect Signups like a standard Campaign, and may also 
 
 Signups are collected based on whether or not the `field_display_signup_form` field is checked.
 
-*NOTE* Future versions of this module will remove this toggle, as we'll use Taxonomy Terms and other custom Entities to handle collections which do not require signups.
+**NOTE** Future versions of this module will remove this toggle, as we'll use Taxonomy Terms and other custom Entities to handle collections which do not require signups.
 
 ### Automatic Parent Signup
 Whether to create an additional Signup for the Campaign Group upon signing up for a child Campaign.
