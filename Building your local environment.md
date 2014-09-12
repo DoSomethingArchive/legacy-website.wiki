@@ -46,18 +46,6 @@ The Vagrantfile introduced in [this pull request](https://github.com/DoSomething
 
 `mkdir ../dosomething-mount`
 
-#### Vagrant plugin: Salt
-
-To install Salty Vagrant, run
-
-`vagrant plugin install vagrant-salt`
-
-* **Note**: If this is the first time you've run xcode you might encounter "ERROR: Failed to build gem native extension." Launch xcode and agree to the licensing terms or run gcc from the command line and "agree" to the terms. Running `vagrant plugin install` again should produce a clean install.
-
-To check whether it's already installed on your machine, run
-
-`vagrant plugin list`
-
 #### Vagrant plugin: SSHFS
 
 `vagrant plugin install vagrant-sshfs`
