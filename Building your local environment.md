@@ -189,6 +189,10 @@ Pull the latest upstream and run `vagrant provision`.
 
 You have to build the app first. Drush won't be able to define `@self` unless it can identify a functioning Drupal installation, which needs to be at `/var/www/vagrant/html`. Just remember to run `ds build` before you try any `ds pull` commands.
 
+#### When I run `ds pull stage`, during `pulling down db from staging`, I get errors that include `The command could not be executed successfully (returned: Permission denied (publickey)`.
+
+You may need to have your public ssh key added to the staging server. Check with Morgan / devops about this.
+
 #### My `dosomething-mount` no longer has any files, and `vagrant up` is showing errors like these:
 ````
 umount(/Users/aschachter/Development/dosomething-mount): Resource busy -- try 'diskutil unmount'
