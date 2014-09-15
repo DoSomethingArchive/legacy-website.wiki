@@ -6,7 +6,11 @@ If your local environment recently got borked, check [this list of environment-b
 
 ### The basic parts
 
-We use [Vagrant](http://www.vagrantup.com/) to manage the virtual app server, and [Salt Stack](http://www.saltstack.com/) via a [Vagrant plugin](https://github.com/saltstack/salty-vagrant) to provision and configure the software on the server image.
+We use [Vagrant](http://www.vagrantup.com/) to manage the virtual app server.
+
+In a [separate project](https://github.com/DoSomething/salt-platform), you can see how we use [Salt Stack](http://www.saltstack.com/) via a [Vagrant plugin](https://github.com/saltstack/salty-vagrant) to provision and configure the software on the server image.
+
+For this project, however, you only need to `vagrant up`.
 
 At the end of this installation routine, you'll have __two identical directories__ on your host machine:
 
@@ -31,12 +35,10 @@ Don't use [Homebrew](http://brew.sh/) to install these packages. Instead, get th
 At this point, you should see `sshfs` as an executable on the command line, probably at `/usr/local/bin/sshfs`. This is necessary to proceed.
 
 #### Vagrant
-__Use max [version 1.5.4 of Vagrant](http://www.vagrantup.com/download-archive/v1.5.4.html) or your day might suck.__
-
-Once Vagrant is available, you should have the `vagrant` command in your CLI. Confirm your version:
+Once you've [installed Vagrant](http://www.vagrantup.com/), you should have the `vagrant` command in your CLI. Confirm your version:
 
 ````% vagrant -v
-Vagrant 1.5.4````
+Vagrant 1.6.5````
 
 Very nice.
 
