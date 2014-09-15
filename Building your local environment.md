@@ -66,9 +66,9 @@ This keeps the injected VirtualBox OS additions up to date in your Vagrant boxes
 
 3. Because Vagrant uses [SSH agent forwarding](http://stackoverflow.com/questions/11955525/how-to-use-ssh-agent-forwarding-with-vagrant-ssh), make sure your local SSH key -- the one you use with GitHub -- is ready to be used. From your host, try `ssh-add -L`. If your key is listed, you're good. If not, run `ssh-add` without arguments. It will add any of the 'standard' keys in: `$HOME/.ssh/identity, $HOME/.ssh/id_rsa, and $HOME/.ssh/id_dsa.` (To add a key with a nonstandard name, specify it like `ssh-add /path/to/key`.)
 
-4. To start up your environment, run `vagrant up` from the local directory of the clone of the dosomething repo fork. You should see messages about installing and running Salt. The first Salt run will take some time, as Salt is building your server image from a bare Ubuntu install.
+4. To start up your environment, run `vagrant up` from the local directory of the clone of the dosomething repo fork.
 
-5. When `vagrant up` is complete, you should see an identical file listing in `../dosomething-mount`. 
+5. When `vagrant up` is complete, you should see an identical file listing in `../dosomething-mount`. The first time you do this, it may take some time for the mount to complete and for the files to show up in `../dosomething-mount`.
 
 * **Note**: On your first run, you may encounter this, which you can ignore.
 
@@ -82,19 +82,24 @@ This is not an issue as none of the X-Windows functionality is installed on the 
 ### Application setup
 
 1. From the original repo directory, run `vagrant ssh`.  This will take you into the mounted application.
+
 2. If this is the first time you ran `vagrant up`, make sure to run the setup
 script: `setup-www`. This will deploy your local DoSomething distribution to the base directory `/var/www/vagrant`,
+
 3. Run the following from `/var/www/vagrant` directory (**important:** make sure you're in the right directory) to install the site:
   * `cd /var/www/vagrant`
   * `bin/ds build --install`\*
   * `bin/ds pull stage`
   * `ln -s ../../hooks/pre-commit .git/hooks/pre-commit` _this is only needed on the first setup_
+
 4. :coffee: time. Step 3 takes 10–30 mins to complete, depending on your machine's happiness.
+
 5. Edit your local (not your vagrant box!) host file and add the development hostname. This is required to make sure that cookies work properly.  
   `sudo vim /etc/hosts`  
    
    Add this line to the bottom, and save:  
   `127.0.0.1 dev.dosomething.org`
+
 6. You're done!
    * Your environment will be available at http://localhost:8888/ and http://dev.dosomething.org:8888/.
    * The webroot in Vagrant is the `/var/www/vagrant/html` directory. In your host machine, it's `../dosomething-mount`.
