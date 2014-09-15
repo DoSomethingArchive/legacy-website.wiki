@@ -89,7 +89,7 @@ script: `setup-www`. This will deploy your local DoSomething distribution to the
   * `bin/ds build --install`\*
   * `bin/ds pull stage`
   * `ln -s ../../hooks/pre-commit .git/hooks/pre-commit` _this is only needed on the first setup_
-4. :coffee: time. Step 6 takes 10–30 mins to complete, depending on your machine's happiness.
+4. :coffee: time. Step 3 takes 10–30 mins to complete, depending on your machine's happiness.
 5. Edit your local (not your vagrant box!) host file and add the development hostname. This is required to make sure that cookies work properly.  
   `sudo vim /etc/hosts`  
    
