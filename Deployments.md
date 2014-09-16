@@ -13,10 +13,10 @@ To make things easier, deployments have been abstracted into a [Jenkins Job](htt
 After [creating a release](https://github.com/DoSomething/dosomething/wiki/Releases) use the following commands to deploy:
 
 **Usage**
-`@george deploy (prod|beta) (staging|prod|international) (version) (stage, only if International)`
+`@george deploy (staging|production|intl-prod|intl-qa) (version)`
 
 **Example**
-`@george deploy beta staging v0.2.124`
+`@george deploy staging v0.3.10`
 
 **International Example**
-`@george deploy beta international v0.2.222 qa`
+`@george deploy [intl-prod|intl-qa] v0.3.10`
