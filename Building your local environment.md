@@ -68,7 +68,7 @@ This keeps the injected VirtualBox OS additions up to date in your Vagrant boxes
 
 4. To start up your environment, run `vagrant up` from the local directory of the clone of the dosomething repo fork.
 
-5. When `vagrant up` is complete, you should see an identical file listing in `../dosomething-mount`. The first time you do this, it may take some time for the mount to complete and for the files to show up in `../dosomething-mount`.
+5. When `vagrant up` is complete, you should see an identical file listing in `../dosomething-mount`. The first time you do this, it may take some time for the mount to complete and for the files to show.
 
 * **Note**: On your first run, you may encounter this, which you can ignore.
 
