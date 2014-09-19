@@ -112,7 +112,7 @@ The ds script will build your local environment using the [DoSomething installat
 
 `ds --help` will list out all of the various options for the script including:
 
-* Running the build with from a clean database
+* Running the build with a clean database
 
 * Running the build and using your existing database
 
