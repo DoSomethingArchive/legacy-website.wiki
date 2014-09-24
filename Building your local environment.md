@@ -64,7 +64,11 @@ This keeps the injected VirtualBox OS additions up to date in your Vagrant boxes
 
 2. Clone your fork locally.
 
-3. Because Vagrant uses [SSH agent forwarding](http://stackoverflow.com/questions/11955525/how-to-use-ssh-agent-forwarding-with-vagrant-ssh), make sure your local SSH key -- the one you use with GitHub -- is ready to be used. From your host, try `ssh-add -L`. If your key is listed, you're good. If not, run `ssh-add` without arguments. It will add any of the 'standard' keys in: `$HOME/.ssh/identity, $HOME/.ssh/id_rsa, and $HOME/.ssh/id_dsa.` (To add a key with a nonstandard name, specify it like `ssh-add /path/to/key`.)
+3. Because Vagrant uses [SSH agent forwarding](http://stackoverflow.com/questions/11955525/how-to-use-ssh-agent-forwarding-with-vagrant-ssh), make sure your local SSH key -- the one you use with GitHub -- is ready to be used. 
+
+* From your host, try `ssh-add -L`. If your key is listed, you're good. 
+
+* If not, run `ssh-add` without arguments. It will add any of the 'standard' keys in: `$HOME/.ssh/identity, $HOME/.ssh/id_rsa, and $HOME/.ssh/id_dsa.` (To add a key with a nonstandard name, specify it like `ssh-add /path/to/key`.)
 
 4. To start up your environment, run `vagrant up` from the local directory of the clone of the dosomething repo fork.
 
@@ -197,9 +201,11 @@ Pull the latest upstream and run `vagrant provision`.
 
 You have to build the app first. Drush won't be able to define `@self` unless it can identify a functioning Drupal installation, which needs to be at `/var/www/vagrant/html`. Just remember to run `ds build` before you try any `ds pull` commands.
 
-#### When I run `ds pull stage`, during `pulling down db from staging`, I get errors that include `The command could not be executed successfully (returned: Permission denied (publickey)`.
+#### When I run `bin/ds pull stage`, during `pulling down db from staging`, I get errors that include `The command could not be executed successfully ... Permission denied (publickey)`.
 
-You may need to have your public ssh key added to the staging server. Check with Morgan / devops about this.
+* You may need to have your public ssh key added to the staging server. Check with Morgan / devops about this.
+
+* You may need to add your SSH keys to you local system again even if you did it before and followed all these steps. See **Vagrant setup** above, step 3 regarding SSH.
 
 #### My `dosomething-mount` no longer has any files, and `vagrant up` is showing errors like these:
 ````
