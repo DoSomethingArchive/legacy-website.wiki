@@ -81,12 +81,13 @@ This is not an issue as none of the X-Windows functionality is installed on the 
 
 ### Application setup
 
-1. From the original repo directory, run `vagrant ssh`.  This will take you into the mounted application.
+1. From the original repo directory, run `vagrant ssh`.  This will open a terminal into the vagrant vm.
 
 2. If this is the first time you ran `vagrant up`, make sure to run the setup
-script: `setup-www`. This will deploy your local DoSomething distribution to the base directory `/var/www/vagrant`,
+script: `/home/vagrant/bin/setup-www`. This will deploy your local DoSomething distribution to the base directory `/var/www/vagrant` in the vm.
 
 3. Run the following from `/var/www/vagrant` directory (**important:** make sure you're in the right directory) to install the site:
+
   * `cd /var/www/vagrant`
   * `bin/ds build --install`\*
   * `bin/ds pull stage`
@@ -94,13 +95,15 @@ script: `setup-www`. This will deploy your local DoSomething distribution to the
 
 4. :coffee: time. Step 3 takes 10–30 mins to complete, depending on your machine's happiness.
 
-5. Edit your local (not your vagrant box!) host file and add the development hostname. This is required to make sure that cookies work properly.  
+5. Edit your local (not your vagrant box!) host file and add the development hostname. This is required to make sure that cookies work properly.
+
   `sudo vim /etc/hosts`  
    
    Add this line to the bottom, and save:  
   `127.0.0.1 dev.dosomething.org`
 
 6. You're done!
+
    * Your environment will be available at http://localhost:8888/ and http://dev.dosomething.org:8888/.
    * The webroot in Vagrant is the `/var/www/vagrant/html` directory. In your host machine, it's `../dosomething-mount`.
 
