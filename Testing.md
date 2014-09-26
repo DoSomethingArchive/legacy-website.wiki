@@ -1,8 +1,8 @@
 # Automated Testing
 
-Tests are run automatically after every deploy to the [Staging](http://staging.beta.dosomething.org) server, by the [Staging-Tests](http://admin.dosomething.org/jenkins/job/Staging-Tests/) Jenkins job.
+Tests are run automatically after every deploy to the [Staging](http://staging.beta.dosomething.org) server, by the [Staging-Tests Jenkins job](http://admin.dosomething.org/jenkins/job/Staging-Tests/).
 
-We run automated functional tests through [CasperJS](http://casperjs.org), which controls a headless browser so that it can step through the site (clicking on links, scrolling, reading text, taking screenshots, etc.) just like a normal user would. We use [PhantomCSS](https://github.com/Huddle/PhantomCSS) to run visual regression tests (which take a screenshot of a section of the page, and compare them to an expected output) through CasperJS. We also run client-side unit tests using [Mocha](http://visionmedia.github.io/mocha/).
+We run automated functional tests through [CasperJS](http://casperjs.org), which controls a headless browser so that it can step through the site just like a normal user would (clicking on links, scrolling, reading text, taking screenshots, etc). We use [PhantomCSS](https://github.com/Huddle/PhantomCSS) to run visual regression tests (which take a screenshot of a section of the page, and compare them to an expected output) through CasperJS. We also run client-side unit tests using [Mocha](http://visionmedia.github.io/mocha/).
 
 ## Running Tests Locally
 You can run tests against your local development environment using the `ds` utility. Running `ds test` will run our default test suite against your local environment. This is a smart thing to do before submitting a pull request to make sure you don't break the build.
