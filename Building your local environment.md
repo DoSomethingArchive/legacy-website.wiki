@@ -90,7 +90,9 @@ This is not an issue as none of the X-Windows functionality is installed on the 
 2. If this is the first time you ran `vagrant up`, make sure to run the setup
 script: `/home/vagrant/bin/setup-www`. This will deploy your local DoSomething distribution to the base directory `/var/www/vagrant` in the vm.
 
-3. Run the following from `/var/www/vagrant` directory (**important:** make sure you're in the right directory) to install the site:
+3. Run the following from `/var/www/vagrant` directory (**important:** make sure you're in the right directory) to install the site.
+
+It might go a lot faster to be plugged into the office network via a network cable rather than using wi-fi. But the cable has to remain plugged in for the duration, otherwise, you may cause a process to hang.
 
   * `cd /var/www/vagrant`
   * `bin/ds build --install`\*
