@@ -1,4 +1,4 @@
-You'll be making commits and pushes against your local fork.  **All work being done should correspond to an open Github issue(s).**
+You'll be making commits and pushes against your local repo.  **All work being done should correspond to an open Github issue(s).**
 
 ### Where to write code
 
@@ -18,8 +18,8 @@ From github.com:DoSomething/dosomething
 [new branch]      gh-pages   -> upstream/gh-pages
 [new branch]      linting    -> upstream/linting
 ```
-    * `git rebase upstream/dev`
-    * `git push origin dev`
+    * git rebase upstream/dev
+    * git push origin dev
 
 ### Git workflow (draft)
 Our workflow is pretty much classic GitHub flow with the exception that instead of 'master', our deployable branch is 'dev'.
