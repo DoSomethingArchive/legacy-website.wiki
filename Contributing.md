@@ -61,7 +61,7 @@ class DosomethingUserWebTestCase extends DrupalWebTestCase {
   }
 ````
 
-* Another caviat of testing with an installation profile is that things will break if the profile's .info file does not list a module which a listed module depends on.  
+* Another caveat of testing with an installation profile is that things will break if the profile's .info file does not list a module which a listed module depends on.  
 ** Example: If `dependencies[] = dosomething_campaign` is listed, all the modules that dosomething_campaign is dependent on must also be listed.  See https://github.com/DoSomething/dosomething/pull/144 for details.
 
 * Write your functions knowing each function should have a unit test associated with it.  
