@@ -253,3 +253,7 @@ Host 127.0.0.1
    StrictHostKeyChecking no
    UserKnownHostsFile=/dev/null
 ```
+
+#### During `bin/ds build --install` I get several errors related to `WD Apache Solr`.
+
+If you're not working with Solr, you can safely ignore these errors. 
