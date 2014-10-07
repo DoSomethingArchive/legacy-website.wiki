@@ -36,7 +36,7 @@ subsequest authenticated requests during the session:
 Example request:
 
 ````
-curl https://www.dosomething.org/api/v1/user/login -d '{"username":"batman@example.com","password":"imB@tman789Kittycat$"}' -H "Content-type: application/json" --header "Accept: application/json"
+curl https://www.dosomething.org/api/v1/auth/login -d '{"username":"batman@example.com","password":"imB@tman789Kittycat$"}' -H "Content-type: application/json" --header "Accept: application/json"
 ````
 
 Example response:
@@ -83,7 +83,7 @@ Example response:
 Example request:
 
 ````
-curl https://www.dosomething.org/api/v1/user/logout -X POST --header "Content-type: application/json" --header "Accept: application/json" --header "X-CSRF-Token: -XmDawHfJ3MRBFGgBvHaF4_RlHq0Dp_xfffGimzr6mM" --header "Cookie: SESS8de1794320df15914c40c2b37d51eff2=OlRJjdQNZyYgxjmF7c0GtUSiO1pCczRCOzqetJJMs5w"
+curl https://www.dosomething.org/api/v1/auth/logout -X POST --header "Content-type: application/json" --header "Accept: application/json" --header "X-CSRF-Token: -XmDawHfJ3MRBFGgBvHaF4_RlHq0Dp_xfffGimzr6mM" --header "Cookie: SESS8de1794320df15914c40c2b37d51eff2=OlRJjdQNZyYgxjmF7c0GtUSiO1pCczRCOzqetJJMs5w"
 ````
 
 Example response:
