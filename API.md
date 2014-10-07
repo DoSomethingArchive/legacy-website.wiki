@@ -338,7 +338,7 @@ Example response:
 
 Must be authenticated as an administrator.
 
-POST https://www.dosomething.org/api/v1/system/set_variable
+POST `https://www.dosomething.org/api/v1/system/set_variable`
 
 name: (string) required. The name of the variable to set.
 value: (string) required. The value to set it to.
