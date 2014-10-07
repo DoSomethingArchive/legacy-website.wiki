@@ -5,6 +5,7 @@ https://www.dosomething.org/api/v1/
 * [Content](#content)
 * [Campaigns](#campaigns)
 * [Reportback](#reportback)
+* [System](#system)
 
 # Authentication
 
@@ -327,4 +328,15 @@ curl http://dev.dosomething.org:8888/api/v1/reportback/save -X POST --header "Co
 Example response:
 ````
 ["127"]
+````
+
+# System
+
+## Set a variable
+
+Must be authenticated as an administrator.
+
+Example request:
+````
+curl http://dev.dosomething.org:8888/api/v1/system/set_variable -X POST --header "Content-type: application/json" --header "Accept: application/json" --header "X-CSRF-Token: G136HF5yB5ZZawvrsOfU4gw0poUOaQygPrsJlaFakMU" --header "Cookie:SESSd57f2aef87e6d4352ce5db4659184fa7=mKI5_yfoXYBz3r4o95utui4fwBV_lUO1JNN1nEVsPRg" -d '{"name": "dosomething_user_random_variable", "value": 5234232}'
 ````
