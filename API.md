@@ -177,7 +177,7 @@ Example response:
     }
 }
 ````
-## Get Member Count
+## Get member count
 
 
 **POST** `https://beta.dosomething.org/api/v1/get_member_count`
