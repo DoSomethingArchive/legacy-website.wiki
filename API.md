@@ -177,6 +177,18 @@ Example response:
     }
 }
 ````
+## Get Member Count
+
+
+**POST** `https://beta.dosomething.org/api/v1/get_member_count`
+
+Response:
+````
+    {
+       "formatted": "2,900,343",
+       "readable": "2.9 million"
+    }
+````
 
 # Content
 
