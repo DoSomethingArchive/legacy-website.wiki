@@ -210,6 +210,17 @@ Optional parameters:
 * parameters.  An array of parameters to pass.  Possible values:
     * is_staff_pick.  If set to 1, only staff pick campaigns will be returned.  Example: `http://www.dosomething.org/api/v1/campaigns.json?parameters[is_staff_pick]=1`
 
+## Campaign signup
+
+**POST** `https://www.dosomething.org/api/v1/campaigns/[nid]/signup`
+
+If a user is logged in, creates a user signup for Campaign [nid].
+
+## Campaign reportback
+
+**POST** `https://www.dosomething.org/api/v1/campaigns/[nid]/reportback`
+
+If a user is logged in, creates a user reportback for Campaign [nid].
 
 # Reportback
 
