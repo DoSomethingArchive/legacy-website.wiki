@@ -256,4 +256,7 @@ Host 127.0.0.1
 
 #### During `bin/ds build --install` I get several errors related to `WD Apache Solr`.
 
-If you're not working with Solr, you can safely ignore these errors. 
+If you're not working with Solr, you can safely ignore these errors.
+
+#### `dosomething/drupal` box takes forever to download.
+Sometimes during first `vagrant up` or when `dosomething/drupal` box removed manually it takes up to 5-8 hours to download. It such cases just stop the vagrant by hitting `ctrl+c` and run `vagrant up` again. Normal download time is 15-30 minutes.
