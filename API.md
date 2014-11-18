@@ -180,7 +180,7 @@ Example response:
 ## Get member count
 
 
-**POST** `https://beta.dosomething.org/api/v1/get_member_count`
+**POST** `https://beta.dosomething.org/api/v1/users/get_member_count`
 
 Response:
 ````
