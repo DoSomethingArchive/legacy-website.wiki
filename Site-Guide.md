@@ -1,10 +1,8 @@
-# Site Guide
-
 How to use this thing!
 
 ## Uploading files
 
-Access: Administrators, Creative Team
+_Access: Administrators, Creative Team_
 
 To upload a file directly to the site, go to `admin/content/files` and upload the file.
 
