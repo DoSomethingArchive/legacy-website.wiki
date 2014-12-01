@@ -79,7 +79,6 @@ Example response:
 
 **POST** `https://www.dosomething.org/api/v1/auth/logout`
 
-
 Example request:
 
 ````
@@ -91,6 +90,16 @@ Example response:
 [true]
 ````
 
+## Get authentication token
+
+Returns the X-CSRF Token for the logged in user.
+
+**POST** http://www.dosomething.org/api/v1/auth/token
+
+Example response:
+````
+{"token":"TX5fHzUYtOmQyAi9LZkt1hZZlpHiNj9RhmjNocKK-a4"}
+````
 
 # Users
 
