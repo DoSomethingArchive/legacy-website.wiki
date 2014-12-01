@@ -227,8 +227,6 @@ If a user is logged in, creates or updates the User Reportback for Campaign [nid
 **POST** `https://www.dosomething.org/api/v1/campaigns/[nid]/reportback`
 
 
-
-
   - **uid**: (int) required.
     The user uid reporting back.
   - **nid**: (int) required.
@@ -239,12 +237,20 @@ If a user is logged in, creates or updates the User Reportback for Campaign [nid
     The reason why the user participated.
   - **file_url**: (string) required.
     An image URL for the reportback.
+  - **caption**: (string).
+    Corresponding caption for the reportback image.
 
 Response: The reportback rbid if success, `FALSE` if not.
 
 Example request:
 ````
-curl http://dev.dosomething.org:8888/api/v1/reportback/save -X POST --header "Content-type: application/json" --header "Accept: application/json" --header "X-CSRF-Token: G136HF5yB5ZZawvrsOfU4gw0poUOaQygPrsJlaFakMU" --header "Cookie:SESSd57f2aef87e6d4352ce5db4659184fa7=mKI5_yfoXYBz3r4o95utui4fwBV_lUO1JNN1nEVsPRg" -d '{"nid": 1271, "uid": 5, "quantity": 32, "why_participated": "This cause means a lot to me!", "file_url": "http://1.bp.blogspot.com/-WAGbn8aRoaQ/UUnHd6AvLkI/AAAAAAAAAy0/okWpgrxlpJI/s400/Commando+thumb+Jonathon+J.jpg"}'
+curl https://www.dosomething.org/api/v1/campaigns/23/reportback -X POST --header "Content-type: application/json" --header "Accept: application/json" --header "X-CSRF-Token: G136HF5yB5ZZawvrsOfU4gw0poUOaQygPrsJlaFakMU" --header "Cookie:SESSd57f2aef87e6d4352ce5db4659184fa7=mKI5_yfoXYBz3r4o95utui4fwBV_lUO1JNN1nEVsPRg" -d '{
+  "quantity": 30,
+  "uid": 1702889,
+  "file_url": "http://voldemortwearsarmani.files.wordpress.com/2013/01/batman-chronicles.jpg",
+  "why_participated": "Test from API",
+  "caption": "API Testing!"
+}'
 ````
 
 Example response:
