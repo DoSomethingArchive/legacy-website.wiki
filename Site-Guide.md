@@ -18,3 +18,11 @@ e.g. http://www.dosomething.org/clothes redirects to http://www.dosomething.org/
 
 Add, edit, and delete redirects at `admin/config/search/redirect`
 
+## Member Count tokens
+
+The Member Count tokens can be used anywhere Drupal tokens are supported, such as within a Metatag description.
+
+**[site:member-count]** Displays current member count formatted as "3,167,131".
+**[site:member-count-readable]** Displays current member count formatted as "3.1 million".
+
+![Tokens](https://s3.amazonaws.com/uploads.hipchat.com/34218/298747/knIhLhwcPBpApyR/Screen%20Shot%202014-12-01%20at%205.29.20%20PM.png)
