@@ -219,63 +219,14 @@ Optional parameters:
 * parameters.  An array of parameters to pass.  Possible values:
     * is_staff_pick.  If set to 1, only staff pick campaigns will be returned.  Example: `http://www.dosomething.org/api/v1/campaigns.json?parameters[is_staff_pick]=1`
 
-## Campaign signup
 
-**POST** `https://www.dosomething.org/api/v1/campaigns/[nid]/signup`
-
-If a user is logged in, creates a user signup for Campaign [nid].
+If a user is logged in, creates or updates the User Reportback for Campaign [nid].
 
 ## Campaign reportback
 
 **POST** `https://www.dosomething.org/api/v1/campaigns/[nid]/reportback`
 
-If a user is logged in, creates a user reportback for Campaign [nid].
 
-# Reportback
-
-Currently, only an administrator can access or save a reportback.  This will be revisited if we build out an app to allow an authenticated user to reportback, however the immediate use case is to provide an endpoint that a Node.js mData responder could use to save reportbacks over SMS.
-
-## Retrieve a reportback
-
-**GET** `https://www.dosomething.org/api/v1/reportback/:rbid`
-
-**nid** (int) Required. The Reportback rbid to retrieve content for.
-
-Response: A reportback object.
-
-The X-CSRF-Token and Session information must be passed through the header, as only administrators can access.
-
-Example request:
-````
-curl http://dev.dosomething.org:8888/api/v1/reportback/127 -X GET --header "Content-type: application/json" --header "Accept: application/json" --header "X-CSRF-Token: G136HF5yB5ZZawvrsOfU4gw0poUOaQygPrsJlaFakMU" --header "Cookie:SESSd57f2aef87e6d4352ce5db4659184fa7=mKI5_yfoXYBz3r4o95utui4fwBV_lUO1JNN1nEVsPRg"
-````
-
-Example response:
-````
-{  
-   "rbid":"127",
-   "uid":"5",
-   "nid":"1271",
-   "created":"1405614012",
-   "updated":"1405615191",
-   "quantity":"234",
-   "why_participated":"Testing this out",
-   "fids":[  
-      "677",
-      "678"
-   ],
-   "node_title":"Phone Fund",
-   "noun":"phones",
-   "verb":"collected",
-   "field":false
-}
-````
-
-## Save a reportback
-
-Either creates or updates a reportback.
-
-**POST** `https://www.dosomething.org/api/v1/reportback/save`
 
 
   - **uid**: (int) required.
@@ -379,3 +330,9 @@ Example request:
 ````
 curl http://dev.dosomething.org:8888/api/v1/system/set_variable -X POST --header "Content-type: application/json" --header "Accept: application/json" --header "X-CSRF-Token: G136HF5yB5ZZawvrsOfU4gw0poUOaQygPrsJlaFakMU" --header "Cookie:SESSd57f2aef87e6d4352ce5db4659184fa7=mKI5_yfoXYBz3r4o95utui4fwBV_lUO1JNN1nEVsPRg" -d '{"name": "dosomething_user_random_variable", "value": 5234232}'
 ````
+
+## Under Construction
+
+ ## Campaign signup
+
+**POST** `https://www.dosomething.org/api/v1/campaigns/[nid]/signup`
