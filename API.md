@@ -34,7 +34,12 @@ subsequest authenticated requests during the session:
 Example request:
 
 ````
-curl https://www.dosomething.org/api/v1/auth/login -d '{"username":"batman@example.com","password":"imB@tman789Kittycat$"}' -H "Content-type: application/json" --header "Accept: application/json"
+curl https://www.dosomething.org/api/v1/auth/login 
+ -d '{
+  "username":"batman@example.com",
+  "password":"imB@tman789Kittycat$"
+  }' -H "Content-type: application/json" 
+  --header "Accept: application/json"
 ````
 
 Example response:
@@ -142,7 +147,12 @@ Response: The reportback rbid if success, `FALSE` if not.
 
 Example request:
 ````
-curl https://www.dosomething.org/api/v1/campaigns/23/reportback -X POST --header "Content-type: application/json" --header "Accept: application/json" --header "X-CSRF-Token: G136HF5yB5ZZawvrsOfU4gw0poUOaQygPrsJlaFakMU" --header "Cookie:SESSd57f2aef87e6d4352ce5db4659184fa7=mKI5_yfoXYBz3r4o95utui4fwBV_lUO1JNN1nEVsPRg" -d '{
+curl https://www.dosomething.org/api/v1/campaigns/23/reportback -X POST 
+--header "Content-type: application/json" 
+--header "Accept: application/json" 
+--header "X-CSRF-Token: G136HF5yB5ZZawvrsOfU4gw0poUOaQygPrsJlaFakMU" 
+--header "Cookie:SESSd57f2aef87e6d4352ce5db4659184fa7=mKI5_yfoXYBz3r4o95utui4fwBV_lUO1JNN1nEVsPRg" 
+-d '{
   "quantity": 30,
   "uid": 1702889,
   "file_url": "http://voldemortwearsarmani.files.wordpress.com/2013/01/batman-chronicles.jpg",
