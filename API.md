@@ -1,9 +1,9 @@
 https://www.dosomething.org/api/v1/
 
 * [Authentication](#authentication)
-* [Users](#users)
 * [Campaigns](#campaigns)
 * [System](#system)
+* [Users](#users)
 
 # Authentication
 
