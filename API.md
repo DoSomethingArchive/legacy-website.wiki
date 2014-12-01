@@ -2,9 +2,7 @@ https://www.dosomething.org/api/v1/
 
 * [Authentication](#authentication)
 * [Users](#users)
-* [Content](#content)
 * [Campaigns](#campaigns)
-* [Reportback](#reportback)
 * [System](#system)
 
 # Authentication
@@ -199,9 +197,7 @@ Response:
     }
 ````
 
-# Content
-
-Currently, only campaigns can be retrieved from the Content API.  Content is available to all users (anonymous and authenticated)
+# Campaigns
 
 ## Retrieve a campaign
 
@@ -209,7 +205,7 @@ Currently, only campaigns can be retrieved from the Content API.  Content is ava
 
 **nid** (int) Required. The Node nid to retrieve content for. 
 
-# Campaigns
+`@todo`: Make this live under `api/v1/campaigns/:nid` as well to keep consistent.
 
 ## Retrieve all active campaigns
 
