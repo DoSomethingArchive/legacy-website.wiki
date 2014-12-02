@@ -125,6 +125,39 @@ Optional parameters:
 
 If a user is logged in, creates or updates the User Reportback for Campaign [nid].
 
+## Campaign signup
+
+Creates a User Signup for the given Campaign nid if a Signup does not exist.
+
+**POST** `https://www.dosomething.org/api/v1/campaigns/[nid]/signup`
+
+Must be authenticated to post.
+
+  - **uid**: (int).
+    The user uid reporting back.  If not included, the uid of the current user will be used.
+  - **source**: (string) required.
+    The signup source, e.g. `iphone`, `android`
+
+Example request:
+````
+curl https://www.dosomething.org/api/v1/campaigns/23/signup -X POST 
+--header "Content-type: application/json" 
+--header "Accept: application/json" 
+--header "X-CSRF-Token: G136HF5yB5ZZawvrsOfU4gw0poUOaQygPrsJlaFakMU" 
+--header "Cookie:SESSd57f2aef87e6d4352ce5db4659184fa7=mKI5_yfoXYBz3r4o95utui4fwBV_lUO1JNN1nEVsPRg" 
+-d '{
+  "source": "sms"
+}'
+````
+
+Response: Signup sid, if success.
+
+````
+[
+    "1307"
+]
+````
+
 ## Campaign reportback
 
 Creates or updates a User Reportback for the given Campaign nid.
