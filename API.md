@@ -206,7 +206,18 @@ Example response:
 
 ## Retrieve Reportback Files
 
+Returns array of Reportback Files for given parameters.
+
 **GET** https://beta.dosomething.org/api/v1/reportback_files.json
+
+  - **parameters**: (array).
+    Array of parameters to query by.  Supported:
+    - **nid**: Query by the campaign nid.
+  - **pagesize**: (int).
+    Number of results to display for the page
+  - **page**: (int).
+    Which page to return.
+
 
 Examples:
 ````
@@ -219,20 +230,20 @@ Example Response:
 ````
 [
 {
-rbid: "5031",
-fid: "7152",
-fid_processed: "0",
-caption: null,
-uri: "https://beta.dosomething.org/api/v1/reportbacks/5031",
-src: "https://dosomething-a.akamaihd.net/sites/default/files/styles/300x300/public/reportbacks/362/uid_1814775-nid_362-0.jpg?itok=AMIxdLw-"
+  rbid: "5031",
+  fid: "7152",
+  fid_processed: "0",
+  caption: null,
+  uri: "https://beta.dosomething.org/api/v1/reportbacks/5031",
+  src: "https://dosomething-a.akamaihd.net/sites/default/files/styles/300x300/public/reportbacks/362/uid_1814775-nid_362-0.jpg?itok=AMIxdLw-"
 },
 {
-rbid: "5029",
-fid: "7150",
-fid_processed: "0",
-caption: null,
-uri: "https://beta.dosomething.org/api/v1/reportbacks/5029",
-src: "https://dosomething-a.akamaihd.net/sites/default/files/styles/300x300/public/reportbacks/362/uid_1814713-nid_362-0.jpg?itok=ckRJ2Jeo"
+  rbid: "5029",
+  fid: "7150",
+  fid_processed: "0",
+  caption: null,
+  uri: "https://beta.dosomething.org/api/v1/reportbacks/5029",
+  src: "https://dosomething-a.akamaihd.net/sites/default/files/styles/300x300/public/reportbacks/362/uid_1814713-nid_362-0.jpg?itok=ckRJ2Jeo"
 }
 ]
 ````
