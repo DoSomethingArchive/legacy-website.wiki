@@ -127,11 +127,14 @@ If a user is logged in, creates or updates the User Reportback for Campaign [nid
 
 ## Campaign reportback
 
+Creates or updates a User Reportback for the given Campaign nid.
+
 **POST** `https://www.dosomething.org/api/v1/campaigns/[nid]/reportback`
 
+Must be authenticated to post.
 
-  - **uid**: (int) required.
-    The user uid reporting back.
+  - **uid**: (int).
+    The user uid reporting back.  If not included, the uid of the current user will be used.
   - **nid**: (int) required.
     The node nid the user is reporting back to.
   - **quantity**: (int) required.
@@ -166,6 +169,40 @@ Example response:
 ["127"]
 ````
 
+# Reportbacks
+
+## Retrieve Reportback Files
+
+**GET** https://beta.dosomething.org/api/v1/reportback_files.json
+
+Examples:
+````
+http://www.dosomething.org/api/v1/reportback_files.json?parameters[nid]=362
+
+http://www.dosomething.org/api/v1/reportback_files.json?parameters[nid]=362&page=10&pagesize=2
+````
+
+Example Response:
+````
+[
+{
+rbid: "5031",
+fid: "7152",
+fid_processed: "0",
+caption: null,
+uri: "https://beta.dosomething.org/api/v1/reportbacks/5031",
+src: "https://dosomething-a.akamaihd.net/sites/default/files/styles/300x300/public/reportbacks/362/uid_1814775-nid_362-0.jpg?itok=AMIxdLw-"
+},
+{
+rbid: "5029",
+fid: "7150",
+fid_processed: "0",
+caption: null,
+uri: "https://beta.dosomething.org/api/v1/reportbacks/5029",
+src: "https://dosomething-a.akamaihd.net/sites/default/files/styles/300x300/public/reportbacks/362/uid_1814713-nid_362-0.jpg?itok=ckRJ2Jeo"
+}
+]
+````
 # System
 
 ## Connection status
