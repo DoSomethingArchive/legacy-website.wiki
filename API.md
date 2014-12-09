@@ -342,6 +342,7 @@ Currently available to anonymous users.
     Expected format YYYY-MM-DD
   - **first_name**: (string)
   - **last_name**: (string)
+  - **mobile**: (string)
   - **user_registration_source** (string)
     Used to indicate if an import or external app has created the User.
 
