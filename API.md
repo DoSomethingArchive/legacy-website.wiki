@@ -329,6 +329,32 @@ curl http://dev.dosomething.org:8888/api/v1/system/set_variable -X POST --header
 
 # Users
 
+## Find a user
+
+Allows for finding a User uid by mobile or email. Only available to a logged in administrator.
+
+**GET** `https://www.dosomething.org/api/v1/users`
+
+* parameters (array). Required.  Possible keys:
+    * email (string)
+    * mobile (string)
+
+Response: An array of Users (with only uid exposed).  If no Users found, an empty array is returned.
+
+Example URL:
+````
+http://staging.beta.dosomething.org/api/v1/users.json?parameters[mobile]=2125550001
+````
+
+Example response:
+````
+[
+    {
+        "uid": "5"
+    }
+]
+````
+
 ## Create a user
 
 Currently available to anonymous users.
@@ -428,10 +454,6 @@ Response:
 
 
 ## Under Construction
-
-### Campaign signup
-
-**POST** `https://www.dosomething.org/api/v1/campaigns/[nid]/signup`
 
 ### Reportback retrieve
 
