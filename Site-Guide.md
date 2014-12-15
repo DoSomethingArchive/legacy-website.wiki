@@ -18,6 +18,8 @@ e.g. http://www.dosomething.org/clothes redirects to http://www.dosomething.org/
 
 Add, edit, and delete redirects at `admin/config/search/redirect`
 
+`https://www.dosomething.org/admin/config/search/redirect`
+
 ## Member Count tokens
 
 The Member Count tokens can be used anywhere Drupal tokens are supported, such as within a Metatag description.
