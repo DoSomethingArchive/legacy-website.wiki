@@ -16,9 +16,11 @@ _Access: site admin_
 
 e.g. http://www.dosomething.org/clothes redirects to http://www.dosomething.org/campaign/comeback-clothes
 
-Add, edit, and delete redirects at `admin/config/search/redirect`
+Add, edit, and delete redirects here: https://www.dosomething.org/admin/config/search/redirect
 
-`https://www.dosomething.org/admin/config/search/redirect`
+1. Click Add Redirect
+2. In the From field, put the vanity URL that you'd like. e.g. `jeans`
+3. In the To field, put the URL that you'd like to direct that to. Ideally as a node ID, in the format `node/666`, you could also enter this as `campaigns/teens-jeans`
 
 ## Member Count tokens
 
