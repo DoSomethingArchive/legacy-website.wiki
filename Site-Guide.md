@@ -14,7 +14,7 @@ To upload a file directly to the site, go to `admin/content/files` and upload th
 
 _Access: site admin_
 
-e.g. http://www.dosomething.org/clothes redirects to http://www.dosomething.org/campaign/comeback-clothes
+e.g. http://www.dosomething.org/jeans redirects to http://www.dosomething.org/campaign/teens-jeans
 
 Add, edit, and delete redirects here: https://www.dosomething.org/admin/config/search/redirect
 
