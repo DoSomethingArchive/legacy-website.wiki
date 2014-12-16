@@ -260,3 +260,27 @@ If you're not working with Solr, you can safely ignore these errors.
 
 #### `dosomething/drupal` box takes forever to download.
 Sometimes during first `vagrant up` or when `dosomething/drupal` box removed manually it takes up to 5-8 hours to download. It such cases just stop the vagrant by hitting `ctrl+c` and run `vagrant up` again. Normal download time is 15-30 minutes.
+
+#### Can't connect to Sequel Pro
+
+May happen upon a new build of your Vagrant box.  If your SSH tunnel fails, with an error like so:
+````
+debug1: Server host key: RSA 06:58:fa:6d:4c:d7:2c:80:25:9a:d9:0f:ad:f7:b9:9f
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+@    WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!     @
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+IT IS POSSIBLE THAT SOMEONE IS DOING SOMETHING NASTY!
+Someone could be eavesdropping on you right now (man-in-the-middle attack)!
+It is also possible that a host key has just been changed.
+The fingerprint for the RSA key sent by the remote host is
+06:58:fa:6d:4c:d7:2c:80:25:9a:d9:0f:ad:f7:b9:9f.
+Please contact your system administrator.
+Add correct host key in /Users/aschachter/.ssh/known_hosts to get rid of this message.
+Offending RSA key in /Users/aschachter/.ssh/known_hosts:28
+RSA host key for [dev.dosomething.org]:2222 has changed and you have requested strict checking.
+Host key verification failed.
+````
+
+Try the following steps:
+* On your local machine, edit your .ssh/known_hosts file
+* Remove the line for dev.dosomething.org
