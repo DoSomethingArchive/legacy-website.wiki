@@ -2,6 +2,7 @@ https://www.dosomething.org/api/v1/
 
 * [Authentication](#authentication)
 * [Campaigns](#campaigns)
+* [Reportbacks](#reportbacks)
 * [System](#system)
 * [Users](#users)
 
@@ -247,6 +248,20 @@ Example Response:
 }
 ]
 ````
+
+## Review a Reportback File
+
+Only available to Users with `view any reportback` permissions.
+
+**POST** https://www.dosomething.org/api/v1/reportback_files/[fid]/review
+
+  - **status**: (string) required.
+    The status to set on the Reportback File. Possible values: `approved`, `promoted`, `excluded`, `flagged`
+  - **flagged_reason**: (string)
+    If status is set to `flagged`, the reason why.
+  - **delete**: (int)
+    If status is set as `flagged`, sending a `delete` value of 1 will delete the Reportback File from the server.
+
 # System
 
 ## Connection status
