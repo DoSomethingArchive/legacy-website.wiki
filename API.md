@@ -257,8 +257,10 @@ Only available to Users with `view any reportback` permissions.
 
   - **status**: (string) required.
     The status to set on the Reportback File. Possible values: `approved`, `promoted`, `excluded`, `flagged`
+
   - **flagged_reason**: (string)
     If status is set to `flagged`, the reason why.
+
   - **delete**: (int)
     If status is set as `flagged`, sending a `delete` value of 1 will delete the Reportback File from the server.
 
