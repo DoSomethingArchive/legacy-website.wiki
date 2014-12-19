@@ -8,8 +8,13 @@ When a new reportback comes in it goes into the "inbox". The inbox lists the 25 
 - Approved
 - Promoted
 - Excluded
-- Flagged
+- Flagged:
     - Irrelevant
     - Inappropriate
     - Unrealistic Quantity
     - Delete this image
+
+### Approved Reportbacks
+### Promoted Reportbacks
+### Excluded Reportbacks
+### Flagged Reportbacks
