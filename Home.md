@@ -11,7 +11,8 @@ Welcome to the wiki for the dosomething repo.
 * [Deployments](https://github.com/DoSomething/dosomething/wiki/Deployments)
 * [Testing](https://github.com/DoSomething/dosomething/wiki/Testing)
 * Content Management
-  * [Site Guide](/DoSomething/dosomething/wiki/Site-Guide)
+  * [Campaigns Guide](/DoSomething/dosomething/wiki/Campaigns-Guide)
+  * [Site Admin Guide](/DoSomething/dosomething/wiki/Site-Guide)
   * [Theme Translation Guide](/DoSomething/dosomething/wiki/Theme-Translation-Guide)
 * External Systems
   * [Message Broker](https://github.com/DoSomething/message-broker/wiki)
