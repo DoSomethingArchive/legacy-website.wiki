@@ -40,6 +40,9 @@ After flagging a reportback, you will be asked to indicate if you are flagging i
 - Irrelevant
     - means that the photo has nothing to do with the campaign (i.e. a cat photo for Teens for Jeans)
 - Inappropriate
-    - means there is 
+    - means there is inappropriate content either (i.e. d*** pics, middle finger in the background of the image, etc.)
 - Unrealistic Quantity
+    - someone puts a ridiculously high number in the quantity field
 - Delete this image
+
+For every category of flagged image, the quantity will be removed from the output total and the photo won't be available in the gallery. If "Delete" is selected, the reportback will be completely removed from our servers. This should be used sparingly and only if there reportback includes illegal content.
