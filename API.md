@@ -21,7 +21,7 @@ https://www.dosomething.org/api/v1/
 Response:
 
 If login was successful, the response contains values to use when making 
-subsequest authenticated requests during the session:
+subsequest authenticated requests during the session. See https://www.drupal.org/node/910598 for details.
 
   - **token**: (string).
     The header value to post as `X-CSRF-Token`.
