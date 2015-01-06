@@ -203,51 +203,53 @@ Example response:
 ["127"]
 ````
 
-# Reportbacks
+## Campaign gallery
 
-## Retrieve Reportback Files
+Retrieves approved Reportback Files for the given Campaign nid.
 
-Returns array of Reportback Files for given parameters.
+**GET** `https://www.dosomething.org/api/v1/campaigns/[nid]/gallery`
 
-**GET** https://beta.dosomething.org/api/v1/reportback_files.json
+Available to all (including anonymous) users.
 
-  - **parameters**: (array).
-    Array of parameters to query by.  Supported:
-    - **nid**: Query by the campaign nid.
-  - **pagesize**: (int).
-    Number of results to display for the page
-  - **page**: (int).
-    Which page to return.
+Additional parameters:
+* **offset** (int) Number to start from.
+* **count** (int) The number of files to return.
 
+Example request:
+http://www.dosomething.org/api/v1/campaigns/362/gallery.json?offset=5&count=2
 
-Examples:
-````
-http://www.dosomething.org/api/v1/reportback_files.json?parameters[nid]=362
-
-http://www.dosomething.org/api/v1/reportback_files.json?parameters[nid]=362&page=10&pagesize=2
-````
-
-Example Response:
 ````
 [
-{
-  rbid: "5031",
-  fid: "7152",
-  fid_processed: "0",
-  caption: null,
-  uri: "https://beta.dosomething.org/api/v1/reportbacks/5031",
-  src: "https://dosomething-a.akamaihd.net/sites/default/files/styles/300x300/public/reportbacks/362/uid_1814775-nid_362-0.jpg?itok=AMIxdLw-"
-},
-{
-  rbid: "5029",
-  fid: "7150",
-  fid_processed: "0",
-  caption: null,
-  uri: "https://beta.dosomething.org/api/v1/reportbacks/5029",
-  src: "https://dosomething-a.akamaihd.net/sites/default/files/styles/300x300/public/reportbacks/362/uid_1814713-nid_362-0.jpg?itok=ckRJ2Jeo"
-}
+    {
+        "fid": 1838,
+        "caption": "Defui loquor magna premo voco.",
+        "rbid": 676,
+        "quantity": "606",
+        "why_participated": "Augue bene commoveo eros exerci minim quae voco. Amet autem decet importunus macto nisl quis ratis. Aliquam appellatio gravis molior nimis nisl pecus vindico.",
+        "nid": "362",
+        "title": "Comeback Clothes",
+        "timestamp": "1420500054",
+        "uri": "http://dev.dosomething.org:8888/api/v1/reportback_files/1838",
+        "fid_processed": 0,
+        "src": "http://dev.dosomething.org:8888/sites/default/files/styles/300x300/public/reportbacks/362/uid_5-nid_362-1_7.jpg?itok=P_ISLoD0"
+    },
+    {
+        "fid": 1839,
+        "caption": "Comis defui facilisi gravis ibidem molior paulatim quia ulciscor vindico.",
+        "rbid": 677,
+        "quantity": "781",
+        "why_participated": "Eu jugis macto neo te utrum uxor. Causa illum nobis valde.",
+        "nid": "362",
+        "title": "Comeback Clothes",
+        "timestamp": "1420500054",
+        "uri": "http://dev.dosomething.org:8888/api/v1/reportback_files/1839",
+        "fid_processed": 0,
+        "src": "http://dev.dosomething.org:8888/sites/default/files/styles/300x300/public/reportbacks/362/uid_5-nid_362-1_8.jpg?itok=irOGvo1t"
+    }
 ]
 ````
+
+# Reportbacks
 
 ## Review a Reportback File
 
