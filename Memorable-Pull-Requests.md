@@ -37,3 +37,9 @@ Upon launch, we had attempted to login against the legacy Services endpoint in o
 https://github.com/DoSomething/dosomething/pull/2852
 
 Install new language guide
+
+***
+
+https://github.com/DoSomething/dosomething/issues/3720
+
+Multilingual site prototype
