@@ -96,7 +96,7 @@ script: `/home/vagrant/bin/setup-www`. This will deploy your local DoSomething d
   * `cd /var/www/vagrant`
   * `bin/ds build --install`\*
   * `bin/ds pull stage`
-  * `ln -s ../../hooks/pre-commit .git/hooks/pre-commit` _this is only needed on the first setup_
+  * `ln -s /hooks/pre-commit .git/hooks/pre-commit` _run from within the /vagrant directory and this is only needed on the first setup_
 
 4. :coffee: time. Step 3 takes 10–30 mins to complete, depending on your machine's happiness.
 
