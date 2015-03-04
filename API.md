@@ -471,6 +471,18 @@ Response:
     }
 ````
 
+## Get password reset URL
+
+Only available to a logged in administrator.
+
+* Must include UID of the user
+
+**POST** `http://beta.dosomething.org/api/v1/users/[uid]/password_reset_url`
+
+Response:
+````
+[ 'http://dev.dosomething.org:8888/user/reset/1700226/1425495228/P-f-5d6kHLrOXl0VrQfXavgmMjiNz042uihpxJW4jBc' ]
+````
 
 ## Under Construction
 
