@@ -458,6 +458,7 @@ Example response:
     }
 }
 ````
+
 ## Get member count
 
 
@@ -469,6 +470,36 @@ Response:
        "formatted": "2,900,343",
        "readable": "2.9 million"
     }
+````
+
+## Get User activity
+
+Returns signup and reportback data, if exists, for given uid and nid.
+
+**GET** `https://www.dosomething.org/api/v1/users/current/activity?nid=362`
+
+Response:
+````
+{
+  sid: "1361",
+  signed_up: "1422312631",
+  source: null,
+  rbid: "681",
+  created: "1422046181",
+  updated: "1422046181",
+  quantity: "1",
+  why_participated: "12",
+  num_participants: null,
+  flagged: "0",
+  flagged_reason: null,
+  fids: [
+    "1881"
+  ],
+  node_title: "Comeback Clothes",
+  noun: "Items",
+  verb: "Recycled",
+  quantity_label: "Items Recycled"
+}
 ````
 
 ## Get password reset URL
