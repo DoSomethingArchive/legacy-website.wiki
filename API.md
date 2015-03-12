@@ -3,6 +3,7 @@ https://www.dosomething.org/api/v1/
 * [Authentication](#authentication)
 * [Campaigns](#campaigns)
 * [Reportbacks](#reportbacks)
+* [Terms](#terms)
 * [System](#system)
 * [Users](#users)
 
@@ -344,6 +345,21 @@ Example request:
 ````
 curl http://dev.dosomething.org:8888/api/v1/system/set_variable -X POST --header "Content-type: application/json" --header "Accept: application/json" --header "X-CSRF-Token: G136HF5yB5ZZawvrsOfU4gw0poUOaQygPrsJlaFakMU" --header "Cookie:SESSd57f2aef87e6d4352ce5db4659184fa7=mKI5_yfoXYBz3r4o95utui4fwBV_lUO1JNN1nEVsPRg" -d '{"name": "dosomething_user_random_variable", "value": 5234232}'
 ````
+
+# Terms
+
+## List of terms
+
+Currently only returns Cause terms. Available to public, but users with relevant access will see a Inbox Count.
+
+**GET** `https://www.dosomething.org/api/v1/terms.json`
+
+
+## Get Term pending Reportback Files
+
+Must have access to review reportbacks.
+
+**GET** `https://www.dosomething.org/api/v1/terms/:tid/inbox.json?count=1`
 
 
 # Users
