@@ -96,7 +96,7 @@ Latency               406ms    1176us     402ms     404ms    1314us     761ms
 ### VM Disc
 Benchmark settings on VM are different: VM syncs with real disc in a different manner. Default file size limit used: 2 x RAM size. Also `-D`: direct IO (O_DIRECT) and `-b`: `fsync()` after every write are set.
 - `sudo apt-get install bonnie++`
-- `cd /home/vagrant/`
+- `cd /home/dosomething/`
 - `bonnie++ -bD -d. -f0 -mVM`
 
 ```

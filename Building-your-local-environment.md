@@ -88,12 +88,12 @@ This is not an issue as none of the X-Windows functionality is installed on the 
 1. From the original repo directory, run `vagrant ssh`.  This will open a terminal into the vagrant vm.
 
 2. If this is the first time you ran `vagrant up`, make sure to run the setup
-script: `/home/vagrant/bin/setup-www`. This will deploy your local DoSomething distribution to the base directory `/var/www/vagrant` in the vm.
+script: `/home/dosomething/bin/setup-www`. This will deploy your local DoSomething distribution to the base directory `/var/www/dev.dosomething.org` in the vm.
 
-3. Run the following from `/var/www/vagrant` directory (**important:** make sure you're in the right directory) to install the site. It might go a lot faster to be plugged into the office network via a network cable rather than using wi-fi. But the cable has to remain plugged in for the duration, otherwise, you may cause a process to hang.
+3. Run the following from `/var/www/dev.dosomething.org` directory (**important:** make sure you're in the right directory) to install the site. It might go a lot faster to be plugged into the office network via a network cable rather than using wi-fi. But the cable has to remain plugged in for the duration, otherwise, you may cause a process to hang.
 
 
-  * `cd /var/www/vagrant`
+  * `cd /var/www/dev.dosomething.org`
   * `bin/ds build --install`\*
   * `bin/ds pull stage`
   * `ln -s hooks/pre-commit .git/hooks/pre-commit` _run from within the /vagrant directory and this is only needed on the first setup_
@@ -110,7 +110,7 @@ script: `/home/vagrant/bin/setup-www`. This will deploy your local DoSomething d
 6. You're done!
 
    * Your environment will be available at http://localhost:8888/ and http://dev.dosomething.org:8888/.
-   * The webroot in Vagrant is the `/var/www/vagrant/html` directory. In your host machine, it's `../dosomething-mount`.
+   * The webroot in Vagrant is the `/var/www/dev.dosomething.org/html` directory. In your host machine, it's `../dosomething-mount`.
 
 > \* `--install` is required again since [#2809](/DoSomething/dosomething/pull/2809)
 
@@ -128,7 +128,7 @@ The ds script creates a `html` directory in the working folder, which serves as 
 
 Contributed and custom modules, themes, and libraries will be found in the html/profiles/dosomething directory.  The "html/profiles/dosomething/modules/dosomething" directory is a symlink to the root directory "modules/dosomething", as is the corresponding themes directory (See #51)
 
-**Note**: If you're editing files in `dosomething-mount/lib` but the browser doesn't reflect your changes, you may have run `ds` from the `/vagrant/bin` directory (_muy incorrecto_). To fix this, simply log in into your vagrant box and repeat "Application Setup" step 2 again. Make sure you're running new `ds` script from `/var/www/vagrant/bin`.
+**Note**: If you're editing files in `dosomething-mount/lib` but the browser doesn't reflect your changes, you may have run `ds` from the `/vagrant/bin` directory (_muy incorrecto_). To fix this, simply log in into your vagrant box and repeat "Application Setup" step 2 again. Make sure you're running new `ds` script from `/var/www/dev.dosomething.org/bin`.
 
 **Note**: Do not use `sudo` when running the `ds` script as ownership and access settings are important to the script which should be setup as part of the script process. Doing a fresh `ds build --install` will reset all of the ownership / access settings.
 
@@ -137,7 +137,7 @@ Contributed and custom modules, themes, and libraries will be found in the html/
 
 To run drush commands, you must be within the Vagrant instance, and in the webroot:
 
-`cd /var/www/vagrant/html`
+`cd /var/www/dev.dosomething.org/html`
 
 ### MySQL
 
@@ -152,7 +152,7 @@ SHOW TABLES;
 If you're feeling drush-y:
 
 ````
-cd /var/www/vagrant/html
+cd /var/www/dev.dosomething.org/html
 drush sql-cli
 ````
 
@@ -200,7 +200,7 @@ Pull the latest upstream and run `vagrant provision`.
 
 #### When I run `ds pull stage`, drush says is can't find "target @self".
 
-You have to build the app first. Drush won't be able to define `@self` unless it can identify a functioning Drupal installation, which needs to be at `/var/www/vagrant/html`. Just remember to run `ds build` before you try any `ds pull` commands.
+You have to build the app first. Drush won't be able to define `@self` unless it can identify a functioning Drupal installation, which needs to be at `/var/www/dev.dosomething.org/html`. Just remember to run `ds build` before you try any `ds pull` commands.
 
 #### When I run `bin/ds pull stage`, during `pulling down db from staging`, I get errors that include `The command could not be executed successfully ... Permission denied (publickey)`.
 
@@ -211,7 +211,7 @@ You have to build the app first. Drush won't be able to define `@self` unless it
 #### My `dosomething-mount` no longer has any files, and `vagrant up` is showing errors like these:
 ````
 umount(/Users/aschachter/Development/dosomething-mount): Resource busy -- try 'diskutil unmount'
-==> default: Mounting SSHFS for `/var/www/vagrant` to `../dosomething-mount`
+==> default: Mounting SSHFS for `/var/www/dev.dosomething.org` to `../dosomething-mount`
 /Users/aschachter/.vagrant.d/gems/gems/vagrant-sshfs-0.0.5/lib/vagrant-sshfs/builders/host.rb:34:in `port': undefined method `[]' for nil:NilClass (NoMethodError)
 	from /Users/aschachter/.vagrant.d/gems/gems/vagrant-sshfs-0.0.5/lib/vagrant-sshfs/builders/host.rb:18:in `mount'
 ````
@@ -225,15 +225,15 @@ vagrant up
 #### I try to rebuild with `bin/ds build`, but it returns `rm: … Permission denied`
 The errors look like this:
 ```
-rm: cannot remove `/var/www/vagrant/html/sites/default/settings.php': Permission denied
-rm: cannot remove `/var/www/vagrant/html/sites/default/files': Permission denied
-rm: cannot remove `/var/www/vagrant/html/sites/default/settings.local.php': Permission denied
-rm: cannot remove `/var/www/vagrant/html/sites/default/settings.stage.php': Permission denied
-rm: cannot remove `/var/www/vagrant/html/sites/default/default.settings.php': Permission denied
+rm: cannot remove `/var/www/dev.dosomething.org/html/sites/default/settings.php': Permission denied
+rm: cannot remove `/var/www/dev.dosomething.org/html/sites/default/files': Permission denied
+rm: cannot remove `/var/www/dev.dosomething.org/html/sites/default/settings.local.php': Permission denied
+rm: cannot remove `/var/www/dev.dosomething.org/html/sites/default/settings.stage.php': Permission denied
+rm: cannot remove `/var/www/dev.dosomething.org/html/sites/default/default.settings.php': Permission denied
 ```
 
 This happens because Drupal automatically secures setting files by forcing read-only mode, even for its rightful owner.  
-You can fix it by running: `sudo chmod -R u+rw /var/www/vagrant/html/sites/default`.
+You can fix it by running: `sudo chmod -R u+rw /var/www/dev.dosomething.org/html/sites/default`.
 
 #### I got `mount@/dev/osxfuse0: Socket is not connected` error during `vagrant up` or `vagrant ssh`
 This error is just a terrible way of saying that Vagrant can't reach SSH server on its virtual machine.
