@@ -168,9 +168,7 @@ Additionally, you can connect with sql pro or other sql tools with credentials:
 * SSH Password: dosomething
 * SSH Port: 2222
 
-![sql-pro-details](https://files.slack.com/files-pri/T024GV2BW-F042EG1RT/pasted_image_at_2015_03_17_10_50_pm.png)
-
-
+![sql-pro-details](https://cloud.githubusercontent.com/assets/672669/6697356/aa65b3a4-ccf8-11e4-9844-d9fb2cf8e798.png)
 
 ### Troubleshooting
 
