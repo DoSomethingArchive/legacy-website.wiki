@@ -169,7 +169,7 @@ Additionally, you can connect with sql pro or other sql tools with credentials:
 * SSH Port: 2222
 
 
-![sql-pro-details](http://cl.ly/image/1y212y1X1t3c/Screen%20Shot%202015-03-17%20at%204.49.39%20PM.png)
+![sql-pro-details](http://cl.ly/image/0u3c0I2y3k3B/Screen%20Shot%202015-03-17%20at%204.50.13%20PM.png)
 
 
 ### Troubleshooting
