@@ -164,8 +164,8 @@ Additionally, you can connect with sql pro or other sql tools with credentials:
 * Database: dosomething
 * Port: 3306
 * SSH Host: dev.dosomething.org
-* SSH User: vagrant
-* SSH Password: vagrant
+* SSH User: dosomething
+* SSH Password: dosomething
 * SSH Port: 2222
 
 
