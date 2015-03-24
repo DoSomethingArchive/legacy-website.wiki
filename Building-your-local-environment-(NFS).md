@@ -20,11 +20,12 @@ Set the following environment variable to tell Vagrant to use NFS
 
 3. Because Vagrant uses [SSH agent forwarding](http://stackoverflow.com/questions/11955525/how-to-use-ssh-agent-forwarding-with-vagrant-ssh), make sure your local SSH key -- the one you use with GitHub -- is ready to be used. 
 
-* From your host, try `ssh-add -L`. If your key is listed, you're good. 
+ * From your host, try `ssh-add -L`. If your key is listed, you're good. 
 
-* If not, run `ssh-add` without arguments. It will add any of the 'standard' keys in: `$HOME/.ssh/identity, $HOME/.ssh/id_rsa, and $HOME/.ssh/id_dsa.` (To add a key with a nonstandard name, specify it like `ssh-add /path/to/key`.)
+ * If not, run `ssh-add` without arguments. It will add any of the 'standard' keys in: `$HOME/.ssh/identity, $HOME/.ssh/id_rsa, and $HOME/.ssh/id_dsa.` (To add a key with a nonstandard name, specify it like `ssh-add /path/to/key`.)
 
 4. To start up your environment, run `vagrant up` from the local directory of the clone of the dosomething repo fork.
+ * During this process you will be asked for a password, it's asking for the password on your computer
 
 
 ### Application setup
