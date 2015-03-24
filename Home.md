@@ -1,7 +1,9 @@
 Welcome to the wiki for the dosomething repo.
 
-* [Building your local environment](https://github.com/DoSomething/dosomething/wiki/Building-your-local-environment)
+* [Building your local environment SSHFS](https://github.com/DoSomething/dosomething/wiki/Building-your-local-environment) or
+* [Building your local environment NFS](https://github.com/DoSomething/dosomething/wiki/Building-your-local-environment-(NFS))
     * [Environment breaking changes](https://github.com/DoSomething/dosomething/wiki/Environment-breaking-changes)
+    * [Troubleshooting your local](https://github.com/DoSomething/dosomething/wiki/Troubleshooting-your-local-environment)
     * [Front-End Development](https://github.com/DoSomething/dosomething/wiki/Front-End-Development)
 * [Contributing](https://github.com/DoSomething/dosomething/wiki/Contributing)
 * [DoSomething Installation Profile](https://github.com/DoSomething/dosomething/wiki/DoSomething-Profile)
