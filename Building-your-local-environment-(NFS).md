@@ -36,7 +36,7 @@ Set the following environment variable to tell Vagrant to use NFS
   * `cd /var/www/dev.dosomething.org`
   * `bin/ds build --install`\*
   * `bin/ds pull stage`
-  * `ln -s hooks/pre-commit .git/hooks/pre-commit` _run from within the /vagrant directory and this is only needed on the first setup_
+  * `ln -s hooks/pre-commit .git/hooks/pre-commit` 
 
 3. :coffee: time. Step 3 takes 10–30 mins to complete, depending on your machine's happiness.
 
