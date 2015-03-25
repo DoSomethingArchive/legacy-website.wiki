@@ -31,8 +31,7 @@ Set the following environment variable to tell Vagrant to use NFS
 ### Application setup
 
 1. From the original repo directory, run `vagrant ssh`.  This will open a terminal into the vagrant vm.
-2. Run the following from `/var/www/dev.dosomething.org` directory (**important:** make sure you're in the right directory) to install the site. It might go a lot faster to be plugged into the office network via a network cable rather than using wi-fi. But the cable has to remain plugged in for the duration, otherwise, you may cause a process to hang.
-
+2. After ssh'ed in do the following steps: 
 
   * `cd /var/www/dev.dosomething.org`
   * `bin/ds build --install`\*
