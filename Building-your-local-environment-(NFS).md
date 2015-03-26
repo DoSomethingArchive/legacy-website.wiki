@@ -49,6 +49,6 @@ Set the following environment variable to tell Vagrant to use NFS
 
 5. You're done!
 
-   * Your environment will be available at http://localhost:8888/ and http://dev.dosomething.org:8888/.
+   * Your environment will be available at [http://localhost:8888/](http://localhost:8888/) and http://dev.dosomething.org:8888/.
    * The webroot in Vagrant is the `/var/www/dev.dosomething.org/html` directory.
 
