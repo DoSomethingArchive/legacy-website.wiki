@@ -88,14 +88,13 @@ This is not an issue as none of the X-Windows functionality is installed on the 
 1. From the original repo directory, run `vagrant ssh`.  This will open a terminal into the vagrant vm.
 
 2. If this is the first time you ran `vagrant up`, make sure to run the setup
-script: `/home/dosomething/bin/setup-www`. This will deploy your local DoSomething distribution to the base directory `/var/www/dev.dosomething.org` in the vm.
+script: `setup-www`. This will deploy your local DoSomething distribution to the base directory `/var/www/dev.dosomething.org` in the vm.
 
-3. Run the following from `/var/www/dev.dosomething.org` directory (**important:** make sure you're in the right directory) to install the site. It might go a lot faster to be plugged into the office network via a network cable rather than using wi-fi. But the cable has to remain plugged in for the duration, otherwise, you may cause a process to hang.
+3. Run the following to install the site. It might go a lot faster to be plugged into the office network via a network cable rather than using wi-fi. But the cable has to remain plugged in for the duration, otherwise, you may cause a process to hang.
 
 
-  * `cd /var/www/dev.dosomething.org`
-  * `bin/ds build --install`\*
-  * `bin/ds pull stage`
+  * `ds build --install`\*
+  * `ds pull stage`
   * `ln -s hooks/pre-commit .git/hooks/pre-commit` _run from within the /vagrant directory and this is only needed on the first setup_
 
 4. :coffee: time. Step 3 takes 10–30 mins to complete, depending on your machine's happiness.

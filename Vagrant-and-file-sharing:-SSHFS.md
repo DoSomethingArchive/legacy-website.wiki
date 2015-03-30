@@ -22,8 +22,7 @@ Remember, __Do not build the app in /vagrant. This is the wrong place.__
 Instead,
 
 ````
-% cd /var/www/dev.dosomething.org
-% bin/ds build --install
+% ds build --install
 ````
 
 And when you need to `drush`:

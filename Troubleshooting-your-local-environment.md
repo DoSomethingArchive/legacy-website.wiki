@@ -28,7 +28,7 @@ Pull the latest upstream and run `vagrant provision`.
 
 You have to build the app first. Drush won't be able to define `@self` unless it can identify a functioning Drupal installation, which needs to be at `/var/www/dev.dosomething.org/html`. Just remember to run `ds build` before you try any `ds pull` commands.
 
-#### When I run `bin/ds pull stage`, during `pulling down db from staging`, I get errors that include `The command could not be executed successfully ... Permission denied (publickey)`.
+#### When I run `ds pull stage`, during `pulling down db from staging`, I get errors that include `The command could not be executed successfully ... Permission denied (publickey)`.
 
 * You may need to have your public ssh key added to the staging server. Check with Morgan / devops about this.
 
@@ -48,7 +48,7 @@ diskutil unmount force ../dosomething-mount
 vagrant up
 ````
 
-#### I try to rebuild with `bin/ds build`, but it returns `rm: … Permission denied`
+#### I try to rebuild with `ds build`, but it returns `rm: … Permission denied`
 The errors look like this:
 ```
 rm: cannot remove `/var/www/dev.dosomething.org/html/sites/default/settings.php': Permission denied
@@ -80,7 +80,7 @@ Host 127.0.0.1
    UserKnownHostsFile=/dev/null
 ```
 
-#### During `bin/ds build --install` I get several errors related to `WD Apache Solr`.
+#### During `ds build --install` I get several errors related to `WD Apache Solr`.
 
 If you're not working with Solr, you can safely ignore these errors.
 
