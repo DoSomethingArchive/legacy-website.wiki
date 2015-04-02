@@ -35,7 +35,6 @@ Set the following environment variable to tell Vagrant to use NFS
 
   * `ds build --install`\*
   * `ds pull stage`
-  * `ln -s hooks/pre-commit .git/hooks/pre-commit` 
 
 3. :coffee: time. Step 3 takes 10–30 mins to complete, depending on your machine's happiness.
 
