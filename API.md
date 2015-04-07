@@ -176,8 +176,10 @@ Must be authenticated to post.
     The number of reportback nouns verbed.
   - **why_participated**: (string) required.
     The reason why the user participated.
-  - **file_url**: (string) required.
+  - **file_url**: (string) required if `file` is not provided.
     An image URL for the reportback.
+  - **file**: (string) required if `file_url` is not provided.
+    Base64 encoded file string to save.
   - **caption**: (string).
     Corresponding caption for the reportback image.
 
