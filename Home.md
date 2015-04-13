@@ -7,6 +7,7 @@ Welcome to the wiki for the dosomething repo.
     * [Front-End Development](https://github.com/DoSomething/dosomething/wiki/Front-End-Development)
     * [Back-End Development](https://github.com/DoSomething/dosomething/wiki/Backend-Development)
 * [Contributing](https://github.com/DoSomething/dosomething/wiki/Contributing)
+  * [Debugging with XDebug](/DoSomething/dosomething/wiki/Debugging-with-Xdebug)
 * [DoSomething Installation Profile](https://github.com/DoSomething/dosomething/wiki/DoSomething-Profile)
     * [Contrib](https://github.com/DoSomething/dosomething/wiki/Contrib-modules)
     * [DoSomething code](https://github.com/DoSomething/dosomething/wiki/DoSomething-code)
