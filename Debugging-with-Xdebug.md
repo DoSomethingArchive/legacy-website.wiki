@@ -3,7 +3,7 @@ Vagrant box (>= [v1.0.0.rc2](https://github.com/DoSomething/vagrant-platform/rel
 In this article explained how to connect Sublime Text to remote Xdebug, but most steps are general for any IDE.
 
 ### Install IDE debug client
-If your IDE is not bundled with DBGp-compatible debugger, install it.  
+If your IDE is not bundled with DBGp-compatible debugger, install a plugin with Xdebug support.  
 For Sublime Text, you'll need [Xdebug Client](https://packagecontrol.io/packages/Xdebug%20Client) package.
 
 ### Setup the client
