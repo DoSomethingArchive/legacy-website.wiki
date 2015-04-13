@@ -51,3 +51,5 @@ Most browser has convenient plugins to turn on/off debugging. For Chrome you can
 You'll need to set `ide_key` in the plugin settings as well. For example, here's Xdebug helper configuration:  
 ![image](https://cloud.githubusercontent.com/assets/672669/7124255/4cd5ab2a-e230-11e4-96a0-6e024eda5e72.png)
 
+Then you'll be able to enable debugging easily: go to http://dev.dosomething.org/ and click the bug icon at the end of Address Bar:  
+![image](https://cloud.githubusercontent.com/assets/672669/7124316/a16f922c-e230-11e4-9b0c-86e29b7a2cfe.png)
