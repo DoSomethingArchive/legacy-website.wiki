@@ -61,4 +61,9 @@ For test purposes, open `index.php` and set a breakpoint at one of lines:
 ![image](https://cloud.githubusercontent.com/assets/672669/7124648/6eb6e6c0-e233-11e4-9952-78aba742375d.png)
 
 ##### 3. Turn on the debugger
-![image](https://cloud.githubusercontent.com/assets/672669/7124666/907f2d12-e233-11e4-8837-8dc65f7d804d.png)
+![image](https://cloud.githubusercontent.com/assets/672669/7124710/e56e2dd2-e233-11e4-95da-9c97f291d828.png)
+
+##### 4. Debug!
+Go back to the browser and hit refresh. If everything worked out, you'll get your context variables in IDE:
+![image](https://cloud.githubusercontent.com/assets/672669/7124751/452f5f34-e234-11e4-9ccc-2d80d9bb0a5f.png)
+
