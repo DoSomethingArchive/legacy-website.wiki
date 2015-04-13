@@ -45,3 +45,8 @@ In Sublime Text, you can set it in the same `"xdebug"` section, where you set yo
 ```
 
 ### Debug
+##### 1. Enable debugging in your browser
+Most browser has convenient plugins to turn on/off debugging. For Chrome you can use [Xdebug helper](https://chrome.google.com/webstore/detail/xdebug-helper/eadndfjplgieldjbigjakmdgkmoaaaoc?hl=en).  
+You'll need to set `ide_key` in the plugin settings as well. For example, here's Xdebug helper configuration:
+![image](https://cloud.githubusercontent.com/assets/672669/7124255/4cd5ab2a-e230-11e4-96a0-6e024eda5e72.png)
+
