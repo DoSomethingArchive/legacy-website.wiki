@@ -27,8 +27,7 @@ In Sublime Text, [edit the project](https://www.sublimetext.com/docs/3/projects.
 
 #### 2. Map the folders
 Xdebug needs to know how files and folders on your drive correspond with same files and folders inside Vagrant.  
-In Sublime text, you can set it in the same `"xdebug"` section, where you set your `"ide_key"`.  
-Let's assume, you have your project located in `/Users/sergii/Development/dosomething-mount/`:
+In Sublime text, you can set it in the same `"xdebug"` section, where you set your `"ide_key"`. Let's assume, you have your project located in `/Users/sergii/Development/dosomething-mount/`:
 
 ```json
 {
