@@ -54,6 +54,6 @@ You'll need to set `ide_key` in the plugin settings as well. For example, here's
 Then you'll be able to enable debugging easily: go to http://dev.dosomething.org/ and click the bug icon at the end of Address Bar:  
 ![image](https://cloud.githubusercontent.com/assets/672669/7124316/a16f922c-e230-11e4-9b0c-86e29b7a2cfe.png)
 
-From now, Xdebug will be attempting to connect to your IDE debugger on port 9000.
+From now on, on every page refresh, Xdebug will be attempting to connect to your IDE debugger on port 9000.
 
 ##### 2. Set some breakpoints
