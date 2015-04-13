@@ -57,3 +57,8 @@ Then you'll be able to enable debugging easily: go to http://dev.dosomething.org
 From now on, on every page refresh, Xdebug will be attempting to connect to your IDE debugger on port 9000.
 
 ##### 2. Set some breakpoints
+For test purposes, open `index.php` and set a breakpoint at one of lines:  
+![image](https://cloud.githubusercontent.com/assets/672669/7124648/6eb6e6c0-e233-11e4-9952-78aba742375d.png)
+
+##### 3. Turn on the debugger
+![image](https://cloud.githubusercontent.com/assets/672669/7124666/907f2d12-e233-11e4-8837-8dc65f7d804d.png)
