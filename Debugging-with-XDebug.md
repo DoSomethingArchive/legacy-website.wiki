@@ -7,7 +7,7 @@ If your IDE is not bundled with DBGp-compatible debugger, install it.
 For Sublime Text, you'll need [Xdebug Client](https://packagecontrol.io/packages/Xdebug%20Client) package.
 
 ### Setup the client
-Edit the project, corresponding to `dosomething-mount` folder:
+Edit the project, corresponding to `dosomething-mount` folder. You'll need set two things in your IDE:
 
 ##### 1. Set IDE key
 IDE key inside the box is set to `vagrant`. Make sure your project uses same Xdebug key to communicate with it.  
