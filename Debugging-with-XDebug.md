@@ -9,9 +9,9 @@ For Sublime text, you'll need [Xdebug Client](https://packagecontrol.io/packages
 ### Setup the client
 Edit the project, corresponding to `dosomething-mount` folder:
 
-#### Set IDE key
+#### 1. Set IDE key
 IDE key inside the box is set to `vagrant`. Make sure your project uses same Xdebug key to communicate with it.  
-In Sublime text, [edit the project](https://www.sublimetext.com/docs/3/projects.html):
+In Sublime Text, [edit the project](https://www.sublimetext.com/docs/3/projects.html):
 - Into `"settings"` section, add `"vagrant"` array and set `"ide_key": "vagrant"` inside it:
 
 ```json
@@ -24,3 +24,25 @@ In Sublime text, [edit the project](https://www.sublimetext.com/docs/3/projects.
   }
 }
 ```
+
+#### 2. Map the folders
+Xdebug needs to know how files and folders on your drive correspond with same files and folders inside Vagrant.  
+In Sublime text, you can set it in the same `"xdebug"` section, where you set your `"ide_key"`.  
+Let's assume, you have your project located in `/Users/sergii/Development/dosomething-mount/`:
+
+```json
+{
+  "settings":
+  {
+    "xdebug": {
+      "ide_key": "vagrant",
+      "path_mapping": {
+        "/var/www/dev.dosomething.org/html": "/Users/sergii/Development/dosomething-mount/html",
+        "/var/www/dev.dosomething.org/lib/modules/dosomething": "/Users/sergii/Development/dosomething-mount/lib/modules/dosomething",
+      },
+    }
+  }
+}
+```
+
+
