@@ -4,12 +4,12 @@ In this article explained how to connect Sublime Text to remote Xdebug, but most
 
 ### Install IDE debug client
 If your IDE is not bundled with DBGp-compatible debugger, install it.  
-For Sublime text, you'll need [Xdebug Client](https://packagecontrol.io/packages/Xdebug%20Client) package.
+For Sublime Text, you'll need [Xdebug Client](https://packagecontrol.io/packages/Xdebug%20Client) package.
 
 ### Setup the client
 Edit the project, corresponding to `dosomething-mount` folder:
 
-#### 1. Set IDE key
+##### 1. Set IDE key
 IDE key inside the box is set to `vagrant`. Make sure your project uses same Xdebug key to communicate with it.  
 In Sublime Text, [edit the project](https://www.sublimetext.com/docs/3/projects.html):
 - Into `"settings"` section, add `"vagrant"` array and set `"ide_key": "vagrant"` inside it:
@@ -25,9 +25,9 @@ In Sublime Text, [edit the project](https://www.sublimetext.com/docs/3/projects.
 }
 ```
 
-#### 2. Map the folders
+##### 2. Map the folders
 Xdebug needs to know how files and folders on your drive correspond with same files and folders inside Vagrant.  
-In Sublime text, you can set it in the same `"xdebug"` section, where you set your `"ide_key"`. Let's assume, you have your project located in `/Users/sergii/Development/dosomething-mount/`:
+In Sublime Text, you can set it in the same `"xdebug"` section, where you set your `"ide_key"`. Let's assume, you have your project located in `/Users/sergii/Development/dosomething-mount/`:
 
 ```json
 {
@@ -44,4 +44,4 @@ In Sublime text, you can set it in the same `"xdebug"` section, where you set yo
 }
 ```
 
-
+### Debug
