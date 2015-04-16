@@ -33,7 +33,7 @@ Set the following environment variable to tell Vagrant to use NFS
 1. From the original repo directory, run `vagrant ssh`.  This will open a terminal into the vagrant vm.
 2. After ssh'ed in do the following steps: 
 
-  * `ds build --install`\*
+  * `ds build --install`
   * `ds pull stage`
 
 3. :coffee: time. Step 3 takes 10–30 mins to complete, depending on your machine's happiness.
