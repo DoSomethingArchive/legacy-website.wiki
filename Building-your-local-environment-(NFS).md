@@ -36,7 +36,7 @@ Set the following environment variable to tell Vagrant to use NFS
   * `ds build --install`
   * `ds pull stage`
 
-3. :coffee: time. Step 3 takes 10–30 mins to complete, depending on your machine's happiness.
+3. :coffee: time. The previous step takes 10–30 mins to complete, depending on your machine's happiness.
 
 4. Edit your local (not your vagrant box!) host file and add the development hostname. This is required to make sure that cookies work properly.
 
