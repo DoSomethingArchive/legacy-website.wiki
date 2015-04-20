@@ -261,9 +261,9 @@ http://www.dosomething.org/api/v1/campaigns/362/gallery.json?offset=5&count=2
 
 # Reportbacks
 
-## Retrieve a Specific Reportback
+## Retrieve a specific Reportback
 
-**GET** `https://www.dosomething.org/api/v1/reportbacks/:nid.json`
+**GET** `https://www.dosomething.org/api/v1/reportbacks/:id.json`
 
 Example request:
 
@@ -324,8 +324,9 @@ Example response:
 
 # Reportback-Items
 
-**GET** `https://www.dosomething.org/api/v1/reportback-items.json`
+## Retrieve a collection of Reportback Items
 
+**GET** `https://www.dosomething.org/api/v1/reportback-items.json`
 
 ## Query Parameters
 Parameter     | Default  | Description
@@ -339,7 +340,7 @@ Parameter     | Default  | Description
 Example request:
 
 ```
-https://www.dosomething.org/api/v1/reportback-items.json?campaigns=1321,362,1283&status=promoted,approved&count=5&random=true
+https://www.dosomething.org/api/v1/reportback-items.json?campaigns=1321,362,1283&status=promoted,approved&count=3&random=true
 ```
 
 Example response:
@@ -347,14 +348,14 @@ Example response:
 ```
   {
   pagination: {
-    total: 96,
-    per_page: 5,
+    total: 166,
+    per_page: 3,
     current_page: 1,
-    total_pages: 20,
+    total_pages: 56,
     prev_uri: null,
-    next_uri: "https://www.dosomething.org/api/v1/reportback-items.json?&campaigns=1321,362,1283&status=promoted,approved&count=5&page=2"
+    next_uri: "https://www.dosomething.org/api/v1/reportback-items.json?&campaigns=1321,362,1283&status=promoted,approved&count=3&page=2"
   },
-  retrieved_count: 5,
+  retrieved_count: 3,
   data: [
     {
       id: "572",
@@ -433,67 +434,54 @@ Example response:
       user: {
         id: "4878995"
       }
-    },
-    {
-      id: "785",
-      caption: "DoSomething? Just did!",
-      uri: "https://www.dosomething.org/api/v1/reportback-items/785",
-      media: {
-        uri: "https://www.dosomething.org/sites/default/files/styles/480x480/public/reportbacks/362/image459.jpeg",
-        type: "image"
-      },
-      created_at: "1402439166",
-      status: "approved",
-      reportback: {
-        id: "68",
-        created_at: "1401231513",
-        updated_at: "1401231513",
-        quantity: 78,
-        why_participated: "Curabitur blandit tempus porttitor.",
-        flagged: false
-      },
-      campaign: {
-        id: "362",
-        title: "Comeback Clothes"
-      },
-      user: {
-        id: "6848945"
-      }
-    },
-    {
-      id: "8985",
-      caption: "DoSomething? Just did!",
-      uri: "https://www.dosomething.org/api/v1/reportback-items/8985",
-      media: {
-        uri: "https://www.dosomething.org/sites/default/files/styles/480x480/public/reportbacks/362/image517.jpeg",
-        type: "image"
-      },
-      created_at: "1402439166",
-      status: "approved",
-      reportback: {
-        id: "871",
-        created_at: "1395757751",
-        updated_at: "1400791742",
-        quantity: 12,
-        why_participated: "Nullam quis risus eget urna mollis ornare vel eu leo.",
-        flagged: false
-      },
-      campaign: {
-        id: "362",
-        title: "Comeback Clothes"
-      },
-      user: {
-        id: "184848"
-      }
     }
   ]
 }
 ```
 
+## Retrieve a specific Reportback Item
 
-## Retrieve Reportback items for a specific Campaign
+**GET** `http://dev.dosomething.org:8888/api/v1/reportback-items/:id.json`
 
-**GET** `https://www.dosomething.org/api/v1/reportback-items.json?campaigns=1321`
+Example request:
+
+```
+https://www.dosomething.org/api/v1/reportback-items/85071.json
+```
+
+Example response:
+
+```
+{
+  data: {
+    id: "85071",
+    caption: "For a great cause!",
+    uri: "https://www.dosomething.org/api/v1/reportback-items/85071",
+    media: {
+      uri: "https://dosomething-a.akamaihd.net/sites/default/files/styles/480x480/public/reportbacks/362/image.jpg",
+      type: "image"
+    },
+    created_at: "1426110120",
+    status: "approved",
+    reportback: {
+      id: "63344",
+      created_at: "1425694214",
+      updated_at: "1426697649",
+      quantity: 151,
+      why_participated: "So many clothes and other textiles go to waste every year because they are unwanted and too worn to go to Goodwill. This is a great way to get rid of those clothes and help out the environment too!",
+      flagged: false
+    },
+    campaign: {
+      id: "362",
+      title: "Comeback Clothes"
+    },
+    user: {
+      id: "1892717"
+    }
+  }
+}
+```
+
 
 
 ## Review a Reportback File
