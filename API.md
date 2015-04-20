@@ -334,6 +334,8 @@ Parameter     | Default  | Description
 **status**    | approved | Comma separated list of statuses. These include _promoted_, _approved_, _excluded_, _flagged_.
 **count**     | 25       | Number of items to retrieve. If paginated, number to show per page.
 **random**    | false    | Boolean to indicate whether to retrieve items randomly.
+**page**      | 1        | If data is paginated, can specify a specific page of retrieved data.
+
 Example request:
 
 ```
