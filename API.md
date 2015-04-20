@@ -3,7 +3,7 @@ https://www.dosomething.org/api/v1/
 * [Authentication](#authentication)
 * [Campaigns](#campaigns)
 * [Reportbacks](#reportbacks)
-* [Reportback Items](#reportback items)
+* [Reportback Items](#reportback-items)
 * [Terms](#terms)
 * [System](#system)
 * [Users](#users)
@@ -324,7 +324,7 @@ https://www.dosomething.org/api/v1/reportbacks/1982.json
 **GET** `https://www.dosomething.org/api/v1/reportbacks.json?campaigns=:nid`
 
 
-# Reportback Items
+# Reportback-Items
 
 ## Retrieve Reportback items
 
