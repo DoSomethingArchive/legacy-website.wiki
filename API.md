@@ -334,8 +334,159 @@ Parameter     | Default  | Description
 **status**    | approved | Comma separated list of statuses. These include _promoted_, _approved_, _excluded_, _flagged_.
 **count**     | 25       | Number of items to retrieve. If paginated, number to show per page.
 **random**    | false    | Boolean to indicate whether to retrieve items randomly.
+Example request:
 
+```
+https://www.dosomething.org/api/v1/reportback-items.json?campaigns=1321,362,1283&status=promoted,approved&count=5&random=true
+```
 
+Example response:
+
+```
+  {
+  pagination: {
+    total: 96,
+    per_page: 5,
+    current_page: 1,
+    total_pages: 20,
+    prev_uri: null,
+    next_uri: "https://www.dosomething.org/api/v1/reportback-items.json?&campaigns=1321,362,1283&status=promoted,approved&count=5&page=2"
+  },
+  retrieved_count: 5,
+  data: [
+    {
+      id: "572",
+      caption: "DoSomething? Just did!",
+      uri: "https://www.dosomething.org/api/v1/reportback-items/572",
+      media: {
+        uri: "https://www.dosomething.org/sites/default/files/styles/480x480/public/reportbacks/362/image12.jpeg",
+        type: "image"
+      },
+      created_at: "1402439166",
+      status: "approved",
+      reportback: {
+        id: "78",
+        created_at: "1395858155",
+        updated_at: "1423857962",
+        quantity: 20,
+        why_participated: "Nulla vitae elit libero, a pharetra augue.",
+        flagged: false
+      },
+      campaign: {
+        id: "362",
+        title: "Comeback Clothes"
+      },
+      user: {
+        id: "2688313"
+      }
+    },
+    {
+      id: "658",
+      caption: "DoSomething? Just did!",
+      uri: "https://www.dosomething.org/api/v1/reportback-items/658",
+      media: {
+        uri: "https://www.dosomething.org/sites/default/files/styles/480x480/public/reportbacks/362/image42.jpeg",
+        type: "image"
+      },
+      created_at: "1402428343",
+      status: "approved",
+      reportback: {
+        id: "89",
+        created_at: "1394658072",
+        updated_at: "1394743866",
+        quantity: 12,
+        why_participated: "Because I want everybody to look cool!",
+        flagged: false
+      },
+      campaign: {
+        id: "362",
+        title: "Comeback Clothes"
+      },
+      user: {
+        id: "486418"
+      }
+    },
+    {
+      id: "5874",
+      caption: "Morbi leo risus porta ac.",
+      uri: "https://www.dosomething.org/api/v1/reportback-items/5874",
+      media: {
+        uri: "https://www.dosomething.org/sites/default/files/styles/480x480/public/reportbacks/1321/image679.jpeg",
+        type: "image"
+      },
+      created_at: "1423757294",
+      status: "approved",
+      reportback: {
+        id: "895",
+        created_at: "1423757294",
+        updated_at: "1423757423",
+        quantity: 1,
+        why_participated: "Duis mollis, est non commodo luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit.",
+        flagged: false
+      },
+      campaign: {
+        id: "1321",
+        title: "Hunt Day 5: Band-Aid Brigade"
+      },
+      user: {
+        id: "4878995"
+      }
+    },
+    {
+      id: "785",
+      caption: "DoSomething? Just did!",
+      uri: "https://www.dosomething.org/api/v1/reportback-items/785",
+      media: {
+        uri: "https://www.dosomething.org/sites/default/files/styles/480x480/public/reportbacks/362/image459.jpeg",
+        type: "image"
+      },
+      created_at: "1402439166",
+      status: "approved",
+      reportback: {
+        id: "68",
+        created_at: "1401231513",
+        updated_at: "1401231513",
+        quantity: 78,
+        why_participated: "Curabitur blandit tempus porttitor.",
+        flagged: false
+      },
+      campaign: {
+        id: "362",
+        title: "Comeback Clothes"
+      },
+      user: {
+        id: "6848945"
+      }
+    },
+    {
+      id: "8985",
+      caption: "DoSomething? Just did!",
+      uri: "https://www.dosomething.org/api/v1/reportback-items/8985",
+      media: {
+        uri: "https://www.dosomething.org/sites/default/files/styles/480x480/public/reportbacks/362/image517.jpeg",
+        type: "image"
+      },
+      created_at: "1402439166",
+      status: "approved",
+      reportback: {
+        id: "871",
+        created_at: "1395757751",
+        updated_at: "1400791742",
+        quantity: 12,
+        why_participated: "Nullam quis risus eget urna mollis ornare vel eu leo.",
+        flagged: false
+      },
+      campaign: {
+        id: "362",
+        title: "Comeback Clothes"
+      },
+      user: {
+        id: "184848"
+      }
+    }
+  ]
+}
+```
 
 
 ## Retrieve Reportback items for a specific Campaign
