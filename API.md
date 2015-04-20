@@ -3,6 +3,7 @@ https://www.dosomething.org/api/v1/
 * [Authentication](#authentication)
 * [Campaigns](#campaigns)
 * [Reportbacks](#reportbacks)
+* [Reportback Items](#reportback items)
 * [Terms](#terms)
 * [System](#system)
 * [Users](#users)
