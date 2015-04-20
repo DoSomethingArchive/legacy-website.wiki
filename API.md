@@ -114,6 +114,12 @@ Example response:
 
 **nid** (int) Required. The Node nid to retrieve content for. 
 
+Example request:
+```
+curl https://www.dosomething.org/api/v1/content/5140 \
+ -H "Accept: application/json"
+```
+
 `@todo`: Make this live under `api/v1/campaigns/:nid` as well to keep consistent.
 
 ## Retrieve all active campaigns
