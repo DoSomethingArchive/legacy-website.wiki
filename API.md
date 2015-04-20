@@ -262,8 +262,72 @@ http://www.dosomething.org/api/v1/campaigns/362/gallery.json?offset=5&count=2
 
 ## Retrieve a Specific Reportback
 
-**GET** `http://dev.dosomething.org:8888/api/v1/reportbacks/:nid.json`
+**GET** `https://www.dosomething.org/api/v1/reportbacks/:nid.json`
 
+Example Request:
+
+```
+https://www.dosomething.org/api/v1/reportbacks/1982.json
+```
+
+
+```json
+{
+  data: {
+    id: "1982",
+    created_at: "1427226250",
+    updated_at: "1428442705",
+    quantity: 12,
+    why_participated: "Nulla vitae elit libero, a pharetra augue.",
+    flagged: false,
+    items: {
+      total: 2,
+      data: [
+        {
+          id: "1990",
+          caption: "Sed posuere consectetur est.",
+          uri: "https://www.dosomething.org/api/v1/reportback-items/1990",
+          media: {
+            uri: "https://www.dosomething.org/sites/default/files/styles/480x480/public/image1990.jpeg",
+            type: "image"
+          },
+          created_at: "1427226250",
+          status: "approved"
+        },
+        {
+          id: "1992",
+          caption: "Cras justo odio, facilisis.",
+          uri: "https://www.dosomething.org/api/v1/reportback-items/1992",
+          media: {
+            uri: "https://www.dosomething.org/sites/default/files/styles/480x480/public/image1992.jpeg",
+            type: "image"
+          },
+          created_at: "1427226629",
+          status: "approved"
+        }
+      ]
+    },
+    campaign: {
+      id: "58",
+      title: "Shelter Pet PR"
+    },
+    user: {
+      id: "128847239"
+    }
+  }
+}
+```
+
+## Retrieve Reportback for specific Campaign
+
+**GET** `https://www.dosomething.org/api/v1/reportbacks.json?campaigns=:nid`
+
+
+# Reportback Items
+
+## Retrieve Reportback items
+
+**GET** `https://www.dosomething.org/api/v1/reportback-items.json`
 
 ## Review a Reportback File
 
