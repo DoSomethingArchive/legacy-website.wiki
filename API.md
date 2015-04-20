@@ -260,6 +260,11 @@ http://www.dosomething.org/api/v1/campaigns/362/gallery.json?offset=5&count=2
 
 # Reportbacks
 
+## Retrieve a Specific Reportback
+
+**GET** `http://dev.dosomething.org:8888/api/v1/reportbacks/:nid.json`
+
+
 ## Review a Reportback File
 
 Only available to Users with `view any reportback` permissions.
