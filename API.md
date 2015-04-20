@@ -265,14 +265,15 @@ http://www.dosomething.org/api/v1/campaigns/362/gallery.json?offset=5&count=2
 
 **GET** `https://www.dosomething.org/api/v1/reportbacks/:nid.json`
 
-Example Request:
+Example request:
 
 ```
 https://www.dosomething.org/api/v1/reportbacks/1982.json
 ```
 
+Example response:
 
-```json
+```
 {
   data: {
     id: "1982",
@@ -319,16 +320,27 @@ https://www.dosomething.org/api/v1/reportbacks/1982.json
 }
 ```
 
-## Retrieve Reportback for specific Campaign
-
-**GET** `https://www.dosomething.org/api/v1/reportbacks.json?campaigns=:nid`
 
 
 # Reportback-Items
 
-## Retrieve Reportback items
-
 **GET** `https://www.dosomething.org/api/v1/reportback-items.json`
+
+
+## Query Parameters
+Parameter | Default  | Description
+:-------- | :------- | :-----------------------------------------
+campaigns |          | Comma separated list of campaign ids.
+status    | approved | Comma separated list of statuses. These include `promoted`, `approved`, `excluded`, `flagged`.
+count     | 25       | Number of items to retrieve. If paginated, number to show per page.
+random    | false    | Boolean to indicate whether to retrieve items randomly.
+
+
+
+## Retrieve Reportback items for a specific Campaign
+
+**GET** `https://www.dosomething.org/api/v1/reportback-items.json?campaigns=1321`
+
 
 ## Review a Reportback File
 
