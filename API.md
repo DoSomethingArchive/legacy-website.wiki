@@ -155,6 +155,7 @@ curl https://www.dosomething.org/api/v1/campaigns/23/signup -X POST
 --header "X-CSRF-Token: G136HF5yB5ZZawvrsOfU4gw0poUOaQygPrsJlaFakMU" 
 --header "Cookie:SESSd57f2aef87e6d4352ce5db4659184fa7=mKI5_yfoXYBz3r4o95utui4fwBV_lUO1JNN1nEVsPRg" 
 -d '{
+  "uid": 1702889,
   "source": "sms"
 }'
 ````
