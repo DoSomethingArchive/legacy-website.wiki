@@ -94,7 +94,7 @@ script: `setup-www`. This will deploy your local DoSomething distribution to the
 
 
   * `ds build --install`\*
-  * `ds pull stage`
+  * `ds pull stage --db`
 
 4. :coffee: time. Step 3 takes 10–30 mins to complete, depending on your machine's happiness.
 
