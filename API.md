@@ -113,11 +113,11 @@ Example response:
 
 **GET** `https://www.dosomething.org/api/v1/campaigns/:id`
 
-`id` (int) Required. The id of the campaign node to retrieve data for.
+`id` _(int)_ Required. The id of the campaign node to retrieve data for.
 
 Example request:
 ```
-https://www.dosomething.org/api/v1/campaign/362.json
+https://www.dosomething.org/api/v1/campaign/1247.json
 ```
 
 Example response:
