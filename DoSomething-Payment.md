@@ -1,4 +1,4 @@
-The Payment module integrates with Stripe, and provides a custom Drupal block which displays a Stripe payment form.
+The DoSomething Payment module integrates with Stripe, and provides a custom Drupal block which displays a Stripe payment form.  This block is can then be embedded in a Static Content via the "Custom Blocks" Blockreference field.
 
 The Paraneue theme contains relevant Javascript used to generate a Token, which is passed to the Stripe API.
 
