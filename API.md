@@ -111,6 +111,139 @@ Example response:
 
 ## Retrieve a campaign
 
+**GET** `https://www.dosomething.org/api/v1/campaigns/:id`
+
+`id` (int) Required. The id of the campaign node to retrieve data for.
+
+Example request:
+```
+https://www.dosomething.org/api/v1/campaign/362.json
+```
+
+Example response:
+```
+{
+  "data": {
+    "id": "1247",
+    "title": "#ImABoss",
+    "tagline": "Create an empowering sign to boost a friend's self-esteem.",
+    "created_at": "1404247930",
+    "updated_at": "1405703247",
+    "active_hours": 0.5,
+    "status": "active",
+    "cover_image": {
+      "default": {
+        "uri": "http://dev.dosomething.org:8888/sites/default/files/styles/300x300/public/images/cover-image-square.jpg",
+        "sizes": {
+          "landscape": {
+            "uri": "http://dev.dosomething.org:8888/sites/default/files/styles/1440x810/public/images/cover-image-landscape.jpg"
+          },
+          "square": {
+            "uri": "http://dev.dosomething.org:8888/sites/default/files/styles/300x300/public/images/cover-image-square.jpg"
+          }
+        },
+        "type": "image",
+        "dark_background": false
+      },
+      "alternate": {
+        "uri": "http://dev.dosomething.org:8888/sites/default/files/styles/300x300/public/images/cover-image-alt-square.jpg",
+        "sizes": {
+          "landscape": {
+            "uri": "http://dev.dosomething.org:8888/sites/default/files/styles/1440x810/public/images/cover-image-alt-landscape.jpg"
+          },
+          "square": {
+            "uri": "http://dev.dosomething.org:8888/sites/default/files/styles/300x300/public/images/cover-image-alt-square.jpg"
+          }
+        },
+        "type": "image",
+        "dark_background": true
+      }
+    },
+    "facts": {
+      "problem": "7 in 10 girls believe they don\u2019t measure up in terms of looks, performance in school, or in relationships with friends and family.",
+      "sources": [
+        "<p>Dove Self Esteem Fund. Real Girls, Real Pressure: A National Report on the State of Self-Esteem. June 2008.</p>"
+      ]
+    },
+    "solutions": {
+      "copy": {
+        "raw": "You can raise your friends' self-esteem by complimenting them on their unique traits and skills. In other words, reminding them how awesome they are at the stuff they\u2019re awesome at.",
+        "formatted": "<p>You can raise your friends' self-esteem by complimenting them on their unique traits and skills. In other words, reminding them how awesome they are at the stuff they\u2019re awesome at.</p>"
+      },
+      "support_copy": {
+        "raw": "To celebrate the release of Fifth Harmony's <a href=\"http://smarturl.it/5HBOSS\">new single, \"BO$$,\"</a> join Normani, Dinah, Lauren, Camila & Ally, and tell a friend what they're the boss of to boost their confidence.",
+        "formatted": "<p>To celebrate the release of Fifth Harmony's <a href=\"http://smarturl.it/5HBOSS\">new single, \"BO$$,\"</a> join Normani, Dinah, Lauren, Camila &amp; Ally, and tell a friend what they're the boss of to boost their confidence.</p>"
+      }
+    },
+    "causes": {
+      "primary": {
+        "id": "14",
+        "name": "discrimination"
+      },
+      "secondary": [
+        {
+          "id": "14",
+          "name": "discrimination"
+        },
+        {
+          "id": "19",
+          "name": "mental health"
+        }
+      ]
+    },
+    "action_types": {
+      "primary": {
+        "id": "18",
+        "name": "share something"
+      },
+      "secondary": [
+        {
+          "id": "9",
+          "name": "make something"
+        },
+        {
+          "id": "18",
+          "name": "share something"
+        }
+      ]
+    },
+    "issue": {
+      "id": "481",
+      "name": "female empowerment"
+    },
+    "tags": [
+      {
+        "id": "482",
+        "name": "self esteem"
+      },
+      {
+        "id": "483",
+        "name": "girls"
+      },
+      {
+        "id": "484",
+        "name": "empowerment"
+      },
+      {
+        "id": "485",
+        "name": "self worth"
+      },
+      {
+        "id": "239",
+        "name": "discrimination"
+      },
+      {
+        "id": "34",
+        "name": "mental health"
+      }
+    ]
+  }
+}
+```
+
+
+## Retrieve a campaign (will be deprecated)
+
 **GET** `https://www.dosomething.org/api/v1/content/:nid`
 
 **nid** (int) Required. The Node nid to retrieve content for. 
