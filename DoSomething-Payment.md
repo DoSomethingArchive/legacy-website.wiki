@@ -1,0 +1,13 @@
+The Payment module integrates with Stripe, and provides a custom Drupal block which displays a Stripe payment form.
+
+The Paraneue theme contains relevant Javascript used to generate a Token, which is passed to the Stripe API.
+
+The Stripe API Keys are set from the DS Payment configuration form, found at `admin/config/dosomething/dosomething_payment`
+
+## Testing
+
+Stripe provides test API keys in order to use their test credit card numbers.
+
+In order to test, set up the test keys (https://github.com/DoSomething/ServerConfig/wiki/1.0-Dosomething) in the config settings.
+
+There is a shortcut to prepopulate the Donate Form with a test credit card number, visit the Donate page with a query string of `testing=1`. e.g. `example.dosomething.org/donate?testing=1`
