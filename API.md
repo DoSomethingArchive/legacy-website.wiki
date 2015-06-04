@@ -416,7 +416,7 @@ Example response:
     quantity: 12,
     why_participated: "Nulla vitae elit libero, a pharetra augue.",
     flagged: false,
-    items: {
+    reportback_items: {
       total: 2,
       data: [
         {
