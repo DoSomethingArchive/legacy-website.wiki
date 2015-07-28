@@ -2,7 +2,8 @@ https://www.dosomething.org/api/v1/
 
 * [Authentication](#authentication)
 * [Campaigns](#campaigns)
-* - [index](#retrieve-a-campaign-collection)
+  * [index](#retrieve-a-campaign-collection)
+  * [show/retrieve](#retrieve-a-single-campaign)
 * [Reportbacks](#reportbacks)
 * [Reportback Items](#reportback-items)
 * [Terms](#terms)
@@ -115,7 +116,7 @@ Example response:
 
 **GET** `https://www.dosomething.org/api/v1/campaigns.json`
 
-## Optional Query Parameters
+### Optional Query Parameters
 
 - **ids** (string; csv)
   - Specify the campaign(s) to return
@@ -140,7 +141,7 @@ Example response:
   - ex: `/campaigns.json?random=true`
 
 
-## Retrieve a campaign
+## Retrieve a single campaign
 
 **GET** `https://www.dosomething.org/api/v1/campaigns/:id`
 
