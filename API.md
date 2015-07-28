@@ -1,11 +1,20 @@
+<style>
+  .data-type {
+    color: #ccc;
+    font-size: smaller;
+  }
+</style>
+
 https://www.dosomething.org/api/v1/
 
 * [Authentication](#authentication)
 * [Campaigns](#campaigns)
   * [index](#retrieve-a-campaign-collection)
-  * [show/retrieve](#retrieve-a-single-campaign)
+  * [show/retrieve](#retrieve-a-specific-campaign)
 * [Reportbacks](#reportbacks)
+  * [show/retrieve](#retrieve-a-specific-reportback)
 * [Reportback Items](#reportback-items)
+  * [index](#retrieve-a-collection-of-reportback-items)
 * [Terms](#terms)
 * [System](#system)
 * [Users](#users)
@@ -118,10 +127,10 @@ Example response:
 
 ### Optional Query Parameters
 
-- **ids** (string; csv)
+- **ids** <small style="color: #ccc">(string; csv)</small>
   - Specify the campaign(s) to return
   - ex: `/campaigns.json?ids=123,456,789`
-- **count** (default is 25)
+- **count** <span class="data-type">(default is 25)</span>
   - Set the number of campaigns to return in a single response
   - ex: `/campaigns.json?count=25`
 - **page** (integer)
@@ -141,7 +150,7 @@ Example response:
   - ex: `/campaigns.json?random=true`
 
 
-## Retrieve a single campaign
+## Retrieve a specific campaign
 
 **GET** `https://www.dosomething.org/api/v1/campaigns/:id`
 
