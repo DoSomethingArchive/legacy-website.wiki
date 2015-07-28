@@ -8,6 +8,7 @@ https://www.dosomething.org/api/v1/
   * [show/retrieve](#retrieve-a-specific-reportback)
 * [Reportback Items](#reportback-items)
   * [index](#retrieve-a-collection-of-reportback-items)
+  * [show/retrieve](#retrieve-a-specific-reportback-item)
 * [Terms](#terms)
 * [System](#system)
 * [Users](#users)
@@ -120,7 +121,7 @@ Example response:
 
 ### Optional Query Parameters
 
-- **ids** _(string; csv)_
+- **ids** _(string|csv)_
   - Specify the campaign(s) to return
   - ex: `/campaigns.json?ids=123,456,789`
 - **count** _(default is 25)_
@@ -135,7 +136,7 @@ Example response:
 - **mobile_app** _(boolean)_
   - If set to `true`, will only return campaigns tagged for the mobile app
   - ex: `/campaigns.json?mobile_app=true`
-- **term_ids** _(string; csv)_
+- **term_ids** _(string|csv)_
   - Return only campaigns that are tagged with the term IDs specified
   - ex: `/campaigns.json?term_ids=123,456,789`
 - **random** _(boolean)_
@@ -420,7 +421,28 @@ http://www.dosomething.org/api/v1/campaigns/362/gallery.json?offset=5&count=2
 
 # Reportbacks
 
-## Retrieve a specific Reportback
+## Retrieve a reportback collection
+
+### Optional Query Parameters
+
+- **campaigns** _(string|csv)_
+  - The ids of specified campaigns to get reportbacks
+  - ex: `/reportbacks.json?campaigns=1080,362`
+- **status** _(string|csv)_
+  - Comma delimited list of reportback statuses to collect reportbacks for
+  - ex: `/reportbacks.json?status=promoted`
+- **count** _(integer)_
+  - The number of reportbacks to retrieve
+  - ex: `/reportbacks.json?count=5`
+- **random** _(boolean)_
+  - Boolean to indicate whether to retrieve reportbacks in random order
+  - ex: `/reportbacks.json?random=true`
+- **page** _(integer)_
+  -  For pagination, specify page of reportbacks to return in the response
+  - ex: `/reportbacks.json?page=3`
+
+
+## Retrieve a specific reportback
 
 **GET** `https://www.dosomething.org/api/v1/reportbacks/:id.json`
 
