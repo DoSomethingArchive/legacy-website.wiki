@@ -2,6 +2,7 @@ https://www.dosomething.org/api/v1/
 
 * [Authentication](#authentication)
 * [Campaigns](#campaigns)
+* - [index](#retrieve-a-campaign-collection)
 * [Reportbacks](#reportbacks)
 * [Reportback Items](#reportback-items)
 * [Terms](#terms)
@@ -107,7 +108,37 @@ Example response:
 {"token":"TX5fHzUYtOmQyAi9LZkt1hZZlpHiNj9RhmjNocKK-a4"}
 ````
 
+
 # Campaigns
+
+## Retrieve a campaign collection
+
+**GET** `https://www.dosomething.org/api/v1/campaigns.json`
+
+## Optional Query Parameters
+
+- **ids** (string; csv)
+  - Specify the campaign(s) to return
+  - ex: `/campaigns.json?ids=123,456,789`
+- **count** (default is 25)
+  - Set the number of campaigns to return in a single response
+  - ex: `/campaigns.json?count=25`
+- **page** (integer)
+  - For pagination, specify page of campaigns to return in the response
+  - ex: `/campaigns.json?page=2`
+- **staff_pick** (boolean)
+  - If set to `true`, will only return _staff pick_ campaigns
+  - ex: `/campaigns.json?staff_pick=true`
+- **mobile_app** (boolean)
+  - If set to `true`, will only return campaigns tagged for the mobile app
+  - ex: `/campaigns.json?mobile_app=true`
+- **term_ids** (string; csv)
+  - Return only campaigns that are tagged with the term IDs specified
+  - ex: `/campaigns.json?term_ids=123,456,789`
+- **random** (boolean)
+  - If set to `true`, will return campaigns in random order
+  - ex: `/campaigns.json?random=true`
+
 
 ## Retrieve a campaign
 
@@ -256,32 +287,6 @@ curl https://www.dosomething.org/api/v1/content/5140 \
 
 `@todo`: Make this live under `api/v1/campaigns/:nid` as well to keep consistent.
 
-## Retrieve all active campaigns
-
-**GET** `https://www.dosomething.org/api/v1/campaigns`
-
-Optional parameters:
-- ids (string; csv)
-  - Specify the campaign(s) to return
-  - ex: `/campaigns.json?ids=123,456,789`
-- count (default is 25)
-  - Set the number of campaigns to return in a single response
-  - ex: `/campaigns.json?count=25`
-- page (integer)
-  - For pagination, specify page of campaigns to return in the response
-  - ex: `/campaigns.json?page=2`
-- staff_pick (boolean)
-  - If set to `1` or `true`, will only return staff pick campaigns
-  - ex: `/campaigns.json?staff_pick=1`
-- mobile_app (boolean)
-  - If set to `1` or `true`, will only return campaigns tagged for the mobile app
-  - ex: `/campaigns.json?mobile_app=1`
-- term_ids (string; csv)
-  - Return only campaigns that are tagged with the term IDs specified
-  - ex: `/campaigns.json?term_ids=123,456,789`
-- random (boolean)
-  - If set to `1` or `true`, will return campaigns in random order
-  - ex: `/campaigns.json?random=1`
 
 ## Campaign signup
 
