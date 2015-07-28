@@ -1,10 +1,3 @@
-<style>
-  .data-type {
-    color: #ccc;
-    font-size: smaller;
-  }
-</style>
-
 https://www.dosomething.org/api/v1/
 
 * [Authentication](#authentication)
@@ -127,25 +120,25 @@ Example response:
 
 ### Optional Query Parameters
 
-- **ids** <small style="color: #ccc">(string; csv)</small>
+- **ids** _(string; csv)_
   - Specify the campaign(s) to return
   - ex: `/campaigns.json?ids=123,456,789`
-- **count** <span class="data-type">(default is 25)</span>
+- **count** _(default is 25)_
   - Set the number of campaigns to return in a single response
   - ex: `/campaigns.json?count=25`
-- **page** (integer)
+- **page** _(integer)_
   - For pagination, specify page of campaigns to return in the response
   - ex: `/campaigns.json?page=2`
-- **staff_pick** (boolean)
+- **staff_pick** _(boolean)_
   - If set to `true`, will only return _staff pick_ campaigns
   - ex: `/campaigns.json?staff_pick=true`
-- **mobile_app** (boolean)
+- **mobile_app** _(boolean)_
   - If set to `true`, will only return campaigns tagged for the mobile app
   - ex: `/campaigns.json?mobile_app=true`
-- **term_ids** (string; csv)
+- **term_ids** _(string; csv)_
   - Return only campaigns that are tagged with the term IDs specified
   - ex: `/campaigns.json?term_ids=123,456,789`
-- **random** (boolean)
+- **random** _(boolean)_
   - If set to `true`, will return campaigns in random order
   - ex: `/campaigns.json?random=true`
 
@@ -154,7 +147,8 @@ Example response:
 
 **GET** `https://www.dosomething.org/api/v1/campaigns/:id`
 
-`id` _(int)_ Required. The id of the campaign node to retrieve data for.
+- **id** _(int)_ [Required]
+ - The id of the campaign node to retrieve data for.
 
 Example request:
 ```
