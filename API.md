@@ -509,14 +509,24 @@ Example response:
 
 **GET** `https://www.dosomething.org/api/v1/reportback-items.json`
 
-## Query Parameters
-Parameter     | Default  | Description
-:------------ | :------- | :-----------------------------------------
-**campaigns** |          | Comma separated list of campaign ids.
-**status**    | approved | Comma separated list of statuses. These include _promoted_, _approved_, _excluded_, _flagged_.
-**count**     | 25       | Number of items to retrieve. If paginated, number to show per page.
-**random**    | false    | Boolean to indicate whether to retrieve items randomly.
-**page**      | 1        | If data is paginated, can specify a specific page of retrieved data.
+## Optional query Parameters
+
+- **campaigns** _(string|csv)_
+  - Comma separated list of campaign ids
+  - eg: `/reportback-items.json?campaigns=1080,362`
+- **status** _(string)_ default = `approved`
+  - Comma separated list of statuses
+   - These include _promoted_, _approved_, _excluded_, _flagged_
+   - eg: `/reportback-items.json?status=promoted`
+- **count** _(integer)_ default = `25`
+  - Number of items to retrieve
+  - If paginated, number to show per page
+  - eg: `/reportback-items.json?count=10`
+- **random** _(boolean)_ default = `false`
+  - Boolean to indicate whether to retrieve items randomly
+  - eg: `/reportback-items.json?random=true`
+- **page** _(integer)_ default = `1`
+  - If data is paginated, can specify a specific page of retrieved data
 
 Example request:
 
@@ -619,6 +629,7 @@ Example response:
   ]
 }
 ```
+
 
 ## Retrieve a specific Reportback Item
 
