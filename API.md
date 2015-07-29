@@ -4,7 +4,11 @@ https://www.dosomething.org/api/v1/
 * [Campaigns](#campaigns)
   * [index](#retrieve-a-campaign-collection)
   * [show/retrieve](#retrieve-a-specific-campaign)
+* [Kudos](#kudos)
+  * [index](#)
+  * [show/retrieve](#)
 * [Reportbacks](#reportbacks)
+  * [index](#retrieve-a-reportback-collection)
   * [show/retrieve](#retrieve-a-specific-reportback)
 * [Reportback Items](#reportback-items)
   * [index](#retrieve-a-collection-of-reportback-items)
@@ -18,7 +22,6 @@ https://www.dosomething.org/api/v1/
 ## User login
 
 **POST** `https://www.dosomething.org/api/v1/auth/login`
-
 
   - **username**: (string) required.
     The user username.
@@ -418,6 +421,38 @@ http://www.dosomething.org/api/v1/campaigns/362/gallery.json?offset=5&count=2
     }
 ]
 ````
+
+# Kudos
+
+## Retrieve a kudos collection
+
+**GET** `https://www.dosomething.org/api/v1/kudos.json`
+
+### Optional query parameters
+
+- **reportbackitems** _(string|csv)_
+ - Comma separated list of reportback ids to get kudos
+ - eg: `/kudos.json?reportbackitems=714,2381`
+- **count** _(integer)_ default = `25`
+ - Number of kudos to retrieve
+ - eg: `/kudos.json?count=3`
+
+
+## Retrieve a specific kudos
+
+**GET** `https://www.dosomething.org/api/v1/kudos/10.json`
+
+
+## Create a kudos record
+
+**POST** `https://www.dosomething.org/api/v1/kudos.json`
+
+### Required parameters
+
+- **reportback_item_id**
+- **user_id**
+- **term_ids**
+
 
 # Reportbacks
 
