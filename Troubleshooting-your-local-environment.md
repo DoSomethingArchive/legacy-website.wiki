@@ -110,3 +110,20 @@ Host key verification failed.
 Try the following steps:
 * On your local machine, edit your .ssh/known_hosts file
 * Remove the line for dev.dosomething.org
+
+#### Cannot pull stage because you get an error that looks like this:
+```
+Dropping local DB
+Do you really want to drop all tables in the database dosomething? (y/n): y
+Pulling down db from staging
+The external command could not be executed due to an application error.                                                                                            [error]
+Illegal string offset 'site' backend.inc:1030                                                                                                                      [warning]
+                                                                          [error]ickey).
+, code: 255)
+Error: no database record could be found for source @ds.staging                                                                                                    [error]
+Enabling Stage File Proxy...
+<h1>Additional uncaught exception thrown while handling exception.</h1><h2>Original</h2><p>PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table &amp;#039;dosomething.blocked_ips&amp;#039; doesn&amp;#039;t exist: SELECT 1 FROM {blocked_ips} WHERE ip = :ip; Array
+(
+```
+
+Run `ssh-add` on your host  
