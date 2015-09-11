@@ -635,8 +635,8 @@ Example response:
         id: "486418",
         first_name: "John",
         last_name: "Dow", 
-        'photo': "https://avatar.dosomething.org/uploads/avatars/55566327bffebc0b3e8b45a5.jpeg",
-        'country': "US"
+        photo: "https://avatar.dosomething.org/uploads/avatars/55566327bffebc0b3e8b45a5.jpeg",
+        country: "US"
       }
     },
     {
@@ -662,7 +662,11 @@ Example response:
         title: "Hunt Day 5: Band-Aid Brigade"
       },
       user: {
-        id: "4878995"
+        id: "4878998"
+        first_name: "John",
+        last_name: "Smith", 
+        photo: "https://avatar.dosomething.org/uploads/avatars/55566327bffebc0b3e8b45a7.jpeg",
+        country: "US"
       }
     }
   ]
@@ -708,6 +712,10 @@ Example response:
     },
     user: {
       id: "1892717"
+      first_name: "John",
+      last_name: "Dow", 
+      photo: "https://avatar.dosomething.org/uploads/avatars/55566327bffebc0b3e8b45a5.jpeg",
+      country: "US"
     }
   }
 }
