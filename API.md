@@ -636,7 +636,7 @@ Example response:
         first_name: "John",
         last_name: "Dow", 
         'photo': "https://avatar.dosomething.org/uploads/avatars/55566327bffebc0b3e8b45a5.jpeg",
-        'country': US
+        'country': "US"
       }
     },
     {
