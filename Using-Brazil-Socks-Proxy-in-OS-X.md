@@ -1,4 +1,4 @@
-### To Enable Socks Proxy
+## To Enable Socks Proxy
 * Go to Network option from the System Preferences.
 * Select the connection you'd like to configure (e.g. Wi-Fi or Ethernet).
 * Click on the "Advanced..." button.
@@ -9,7 +9,7 @@
 * Click on "Apply" once the "Advanced..." window closes.
 * You're all set!
 
-### To Disable Socks Proxy
+## To Disable Socks Proxy
 * Go to Network option from the System Preferences.
 * Select the connection you'd like to configure (e.g. Wi-Fi or Ethernet).
 * Click on the "Advanced..." button.
