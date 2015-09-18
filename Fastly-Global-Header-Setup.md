@@ -12,3 +12,6 @@
 ### Response Headers
     http.X-Fastly-Country-Code-Client - geoip.country_code
     
+
+For a guide on setting this up with ModHeaders or importing an existing profile checkout this page:
+https://github.com/DoSomething/phoenix/wiki/Testing-global-functionality-on-your-local-environment
