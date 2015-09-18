@@ -13,3 +13,5 @@ X-Fastly-Latitude: 40.739.
 X-Fastly-Longitude: -73.983.
 X-Fastly-Region: NY.
 ```
+
+I highly recommend for those using ModHeader to also take advantage of the profile feature for quickly switching between countries. 
