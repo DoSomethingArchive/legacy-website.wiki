@@ -15,3 +15,6 @@ X-Fastly-Region: NY.
 ```
 
 I highly recommend for those using ModHeader to also take advantage of the profile feature for quickly switching between countries. 
+
+For documentation on the headers themselves see:
+https://github.com/DoSomething/phoenix/wiki/Fastly-Global-Header-Setup
