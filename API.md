@@ -141,7 +141,7 @@ Example response:
   - ex: `/campaigns.json?mobile_app=true`
 - **mobile_app_date** _(date)_
   - Return mobile campaigns valid for a given date
-  - ex: '`/campaigns.json?mobile_app_date=2015-09-02`
+  - ex: `/campaigns.json?mobile_app_date=2015-09-02`
 - **term_ids** _(string|csv)_
   - Return only campaigns that are tagged with the term IDs specified
   - ex: `/campaigns.json?term_ids=123,456,789`
