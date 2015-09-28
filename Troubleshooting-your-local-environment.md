@@ -127,3 +127,9 @@ Enabling Stage File Proxy...
 ```
 
 Run `ssh-add` on your host  
+
+
+#### I'm getting `libsass bindings not found` when building CSS.
+This happens if you installed [libsass](http://sass-lang.com/libsass) from your virtual machine or host machine, but then try to run it from the other. Why? Libsass is written in C++, so it must be compiled for your machine. Since the virtual machine and your local are (likely!) different platforms, the compiled code isn't portable between them.
+
+To fix it, either run your build from the same "machine" that you installed your NPM dependencies from or `rm -rf node_modules` and re-install from the same box you're trying to build assets on.
