@@ -9,6 +9,7 @@
 ## Development
 * **Bender**
  * [Backend Development](https://github.com/DoSomething/phoenix/wiki/Backend-Development)
+ * [Conventions](https://github.com/DoSomething/phoenix/wiki/DoSomething-code)
  * **DoSomething Modules**
     * [Campaign](https://github.com/DoSomething/phoenix/wiki/DoSomething-Campaign)
     * [Campaign Group](https://github.com/DoSomething/phoenix/wiki/DoSomething-Campaign-Group)
@@ -19,4 +20,3 @@
     * [Zendesk](https://github.com/DoSomething/phoenix/wiki/DoSomething-Zendesk)
 * **Fender**
  * [Front End Development](https://github.com/DoSomething/dosomething/wiki/Front-End-Development)
- 
