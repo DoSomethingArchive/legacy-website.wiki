@@ -2,6 +2,8 @@
 Global has two specific roles that relate to it, regional roles (Brazil, Mexico) and Global admin. Regional roles are limited to editing content that is translatable in there language. Global admins are reserved for those overseeing global content. ```_dosomething_global_get_regional_roles``` and ```dosomething_global_is_regional_admin``` can provide information on whether the user is a regional role. 
 
 ## Supported languages & abbreviations
+_All of these can be found in the dosomething global strongarm._
+
 Language name  | Abbreviation 
 ------------- | -------------
 Portuguese, Brazil | pt-br
