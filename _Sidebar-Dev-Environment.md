@@ -20,3 +20,12 @@
     * [Zendesk](https://github.com/DoSomething/phoenix/wiki/DoSomething-Zendesk)
 * **Fender**
  * [Front End Development](https://github.com/DoSomething/dosomething/wiki/Front-End-Development)
+
+## Global
+ * **Faking your geo location**
+  * _For local dev_: [Fastly header information and configuration](https://github.com/DoSomething/phoenix/wiki/Fastly-Global-Header-Setup#fastly-headers-and-mappings)
+  * _For everywhere else_: [VPN Server for Testing International Sites](https://github.com/DoSomething/phoenix/wiki/VPN-Server-for-Testing-International-Sites)
+ * **Translations**
+  * [Localization Guidelines](https://github.com/DoSomething/phoenix/wiki/Localization-Guidelines)
+ * **Old International Setup Resources** _archive_
+  * [Setting up international](https://github.com/DoSomething/phoenix/wiki/Setting-up-international)
