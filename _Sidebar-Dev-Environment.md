@@ -21,6 +21,9 @@
     * [Zendesk](https://github.com/DoSomething/phoenix/wiki/DoSomething-Zendesk)
 * **Fender**
  * [Front End Development](https://github.com/DoSomething/dosomething/wiki/Front-End-Development)
+* **Testing**
+ * [General information](https://github.com/DoSomething/phoenix/wiki/Testing)
+ * [Xdebug Guide](https://github.com/DoSomething/phoenix/wiki/Debugging-with-Xdebug)
 
 ## Global
  * **Faking your geo location**
