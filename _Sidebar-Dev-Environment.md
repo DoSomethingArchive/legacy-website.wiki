@@ -29,3 +29,7 @@
   * [Localization Guidelines](https://github.com/DoSomething/phoenix/wiki/Localization-Guidelines)
  * **Old International Setup Resources** _archive_
   * [Setting up international](https://github.com/DoSomething/phoenix/wiki/Setting-up-international)
+
+## Deployments 
+ * [Releases](https://github.com/DoSomething/phoenix/wiki/Releases)
+ * [Deployments](https://github.com/DoSomething/phoenix/wiki/Deployments)
