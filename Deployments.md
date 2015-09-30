@@ -1,4 +1,18 @@
-## Deployments
+## Deploying via Hubot
+All deploys can be started by Hubot in the &#35global Slack channel. 
+
+#### Deploying to Thor
+```@george deploy thor <branch>```
+
+For example, `@george deploy thor global`
+
+#### Deploying to Staging
+* First grab the version of Phoenix `@george version phoenix`
+* Next, increment the version up and release it `@george release phoenix v<version number>`
+* Finally, deploy it! `@george deploy staging v<version>`
+
+#### Deploying to prod
+* Just deploy the current version on staging with ```@george deploy production v<version>```
 
 ## Environments 
 These are the environments used by the dev team
@@ -20,21 +34,6 @@ Or "production", "www", all of the magical things happen here.
 #### International Environments _Old_
 Documenting because they're still live. Affiliate sites each have there own site (eg: ca.dosomething.org) which require there own deployments. These are being phased out as we work on global 1.0 and beyond.  
 
-## Deploying via Hubot
-All deploys can be started by Hubot in the &#35global Slack channel. 
-
-#### Deploying to Thor
-```@george deploy thor <branch>```
-
-For example, `@george deploy thor global`
-
-#### Deploying to Staging
-* First grab the version of Phoenix `@george version phoenix`
-* Next, increment the version up and release it `@george release phoenix v<version number>`
-* Finally, deploy it! `@george deploy staging v<version>`
-
-#### Deploying to prod
-* Just deploy the current version on staging with ```@george deploy production v<version>```
 
 ***
 
