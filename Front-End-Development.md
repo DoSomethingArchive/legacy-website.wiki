@@ -3,7 +3,7 @@
 ## Components
 [Forge](http://www.github.com/dosomething/forge) is our pattern library. We use it as a foundation for building consistent interfaces amongst all of our products. The latest version of Forge is included in the DoSomething app using [NPM](http://npmjs.com/) whenever your local environment is built.
 
-You should be aware of the patterns available to you in Neue and reuse them whenever possible instead of re-inventing the wheel. You can browse the pattern library by going to [forge.dosomething.org](http://forge.dosomething.org).
+You should be aware of the patterns available to you in Forge and reuse them whenever possible instead of re-inventing the wheel. You can browse the pattern library by going to [forge.dosomething.org](http://forge.dosomething.org).
 
 **Paraneue** is our app-specific Drupal theme. It lives in `lib/themes/dosomething/paraneue_dosomething`. It contains all the styles, scripts, and templates that are specific to the main Drupal site.
 
