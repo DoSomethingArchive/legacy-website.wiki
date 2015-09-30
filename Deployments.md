@@ -1,5 +1,5 @@
 ## Deploying via Hubot
-All deploys can be started by Hubot in the &#35global Slack channel. 
+All deploys can be started by Hubot in the #deploy Slack channel. 
 
 #### Deploying to Thor
 ```@george deploy thor <branch>```
