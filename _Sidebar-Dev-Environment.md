@@ -32,6 +32,7 @@
 * [Memorable pull requests](https://github.com/DoSomething/phoenix/wiki/Memorable-Pull-Requests)
 
 ## Global
+ * [Product information](https://github.com/DoSomething/phoenix/wiki/DoSomething-Global)
  * **Faking your geo location**
   * _For local dev_: [Fastly header information and configuration](https://github.com/DoSomething/phoenix/wiki/Fastly-Global-Header-Setup#fastly-headers-and-mappings)
   * _For everywhere else_: [VPN Server for Testing International Sites](https://github.com/DoSomething/phoenix/wiki/VPN-Server-for-Testing-International-Sites)
