@@ -10,6 +10,7 @@
 * **Bender**
  * [Backend Development](https://github.com/DoSomething/phoenix/wiki/Backend-Development)
  * [Conventions](https://github.com/DoSomething/phoenix/wiki/DoSomething-code)
+ * [API](https://github.com/DoSomething/phoenix/wiki/API)
  * **DoSomething Modules**
     * [Campaign](https://github.com/DoSomething/phoenix/wiki/DoSomething-Campaign)
     * [Campaign Group](https://github.com/DoSomething/phoenix/wiki/DoSomething-Campaign-Group)
