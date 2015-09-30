@@ -29,7 +29,9 @@
 * **Vagrant**
  * [Disc performance benchmark](https://github.com/DoSomething/phoenix/wiki/Vagrant-Disc-Performance-Benchmark)
  * [Vagrant and file sharing(SSHFS)](https://github.com/DoSomething/phoenix/wiki/Vagrant-and-file-sharing:-SSHFS)
-* [Memorable pull requests](https://github.com/DoSomething/phoenix/wiki/Memorable-Pull-Requests)
+* **Documentation**
+ * [Memorable pull requests](https://github.com/DoSomething/phoenix/wiki/Memorable-Pull-Requests)
+ * [Documenting on this Wiki & in Code](https://github.com/DoSomething/phoenix/wiki/Code-Documentation)
 
 ## Global
  * [Product information](https://github.com/DoSomething/phoenix/wiki/DoSomething-Global)
