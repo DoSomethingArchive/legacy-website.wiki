@@ -55,3 +55,9 @@
 ## Usage Guides
  * [Site Admin](https://github.com/DoSomething/phoenix/wiki/Site-Guide)
  * [Campaigns Guide](https://github.com/DoSomething/phoenix/wiki/Campaigns-Guide)
+
+## External wiki's
+ * [Brand Center](https://sites.google.com/a/dosomething.org/brand-center/)
+ * [Global Messaging Wiki](https://sites.google.com/a/dosomething.org/global-messaging-wiki/home)
+ * [Product Wiki](https://sites.google.com/a/dosomething.org/dosomethinguxwiki/home)
+ * _old_ [Tech Wiki](https://sites.google.com/a/dosomething.org/tech/) 
