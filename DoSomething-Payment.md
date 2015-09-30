@@ -11,3 +11,8 @@ Stripe provides test API keys in order to use their test credit card numbers.
 In order to test, set up the test keys (https://github.com/DoSomething/ServerConfig/wiki/1.0-Dosomething) in the config settings.
 
 There is a shortcut to prepopulate the Donate Form with a test credit card number, visit the Donate page with a query string of `testing=1`. e.g. `example.dosomething.org/donate?testing=1`
+
+
+## Fraud battle of 2015
+
+Throughout the summer of 2015 we experienced people using our site donation as there carding test. Information, discussion and various defense strategies can be found in the #donate slack room and this Trello board: https://trello.com/b/F6UrBLr1/donate-fraud
