@@ -10,7 +10,6 @@
 * **Bender**
  * [Backend Development](https://github.com/DoSomething/phoenix/wiki/Backend-Development)
  * [Conventions](https://github.com/DoSomething/phoenix/wiki/DoSomething-code)
- * [API](https://github.com/DoSomething/phoenix/wiki/API)
  * [DoSomething Profile](https://github.com/DoSomething/phoenix/wiki/DoSomething-Profile)
  * **DoSomething Modules**
     * [Campaign](https://github.com/DoSomething/phoenix/wiki/DoSomething-Campaign)
@@ -32,6 +31,10 @@
  * **Old International Setup Resources** _archive_
   * [Setting up international](https://github.com/DoSomething/phoenix/wiki/Setting-up-international)
 
+## External Systems
+ * [API](https://github.com/DoSomething/phoenix/wiki/API)
+ * [Message Broker](https://github.com/DoSomething/message-broker/wiki)
+ 
 ## Deployments 
  * [Releases](https://github.com/DoSomething/phoenix/wiki/Releases)
  * [Deployments](https://github.com/DoSomething/phoenix/wiki/Deployments)
