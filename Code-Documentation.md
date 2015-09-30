@@ -7,3 +7,5 @@
 * Internal infrastructure, such as info about our QA or production environment, should be documented in the DoSomething Tech Wiki.
 
 * [Some pull requests are worth remembering](https://github.com/DoSomething/dosomething/wiki/Memorable-Pull-Requests).
+
+![](http://www.quickmeme.com/img/fc/fc987e2549a985112129f76108984dcaa0b73bd240c0b6e15b12e53ac19e4991.jpg)
