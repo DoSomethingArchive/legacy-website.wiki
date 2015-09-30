@@ -26,6 +26,9 @@
 * **Testing**
  * [General information](https://github.com/DoSomething/phoenix/wiki/Testing)
  * [Xdebug Guide](https://github.com/DoSomething/phoenix/wiki/Debugging-with-Xdebug)
+* **Vagrant**
+ * [Disc performance benchmark](https://github.com/DoSomething/phoenix/wiki/Vagrant-Disc-Performance-Benchmark)
+ * [Vagrant and file sharing(SSHFS)](https://github.com/DoSomething/phoenix/wiki/Vagrant-and-file-sharing:-SSHFS)
 
 ## Global
  * **Faking your geo location**
