@@ -10,6 +10,7 @@
 * **Bender**
  * [Backend Development](https://github.com/DoSomething/phoenix/wiki/Backend-Development)
  * [Conventions](https://github.com/DoSomething/phoenix/wiki/DoSomething-code)
+ * [Solr information](https://github.com/DoSomething/phoenix/wiki/Solr,-Finder,--campaigns,-Search-Development-and-Troubleshooting)
  * [DoSomething Profile](https://github.com/DoSomething/phoenix/wiki/DoSomething-Profile)
  * [Contrib Modules](https://github.com/DoSomething/phoenix/wiki/Contrib-modules)
  * **DoSomething Modules**
