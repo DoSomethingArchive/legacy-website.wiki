@@ -41,3 +41,7 @@
 ## Deployments 
  * [Releases](https://github.com/DoSomething/phoenix/wiki/Releases)
  * [Deployments](https://github.com/DoSomething/phoenix/wiki/Deployments)
+
+## Usage Guides
+ * [Site Admin](https://github.com/DoSomething/phoenix/wiki/Site-Guide)
+ * [Campaigns Guide](https://github.com/DoSomething/phoenix/wiki/Campaigns-Guide)
