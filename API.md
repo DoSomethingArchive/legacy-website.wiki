@@ -828,6 +828,31 @@ Currently only returns Cause terms. Available to public, but users with relevant
 
 **GET** `https://www.dosomething.org/api/v1/terms.json`
 
+## Retrieve Individual Term
+
+**GET** `https://www.dosomething.org/api/v1/taxonomy_term/[term_id].json`
+
+#### Example
+
+**Request:**
+
+https://www.dosomething.org/api/v1/taxonomy_term/123.json
+
+**Response:**
+
+```
+{
+  tid: "123",
+  vid: "5",
+  name: "Sports",
+  description: "",
+  format: "markdown",
+  weight: "0",
+  uuid: "9fb331e7-e09e-4a98-8cae-0234e3855305",
+  vocabulary_machine_name: "tags",
+  metatags: [ ]
+}
+```
 
 ## Get Term pending Reportback Files
 
