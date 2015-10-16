@@ -40,7 +40,7 @@ cd /var/www/dev.dosomething.org/html
 drush sql-cli
 ````
 
-Additionally, you can connect with sql pro or other sql tools with credentials:
+Additionally, you can connect with sql pro / Sequel Pro or other sql tools with credentials:
 
 * MySQL Host: dev.dosomething.org
 * Username: root
