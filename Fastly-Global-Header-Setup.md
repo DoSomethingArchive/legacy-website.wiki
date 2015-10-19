@@ -42,3 +42,12 @@ X-Fastly-Latitude: 15.794.
 X-Fastly-Longitude: 47.883.
 X-Fastly-Region: ??.
 ```
+#### Mexico City, Mexico (the capital)
+```
+X-Fastly-City: Mexico City.
+X-Fastly-Country-Code: MX.
+X-Fastly-Country-Name: Mexico.
+X-Fastly-Latitude: 19.433.
+X-Fastly-Longitude: 99.133.
+X-Fastly-Region: ??.
+```
