@@ -1,5 +1,7 @@
 We utilize [TorGuard](https://torguard.net/) as our VPN service (which has 42 different country exit nodes that we can test from).
 
+## OS X Instructions ##
+
 The setup steps are simple:
 
 1. Ask Gleb for access to LastPass.
@@ -14,3 +16,9 @@ The setup steps are simple:
 
 1. When you use the VPN server, ALL traffic gets routed over it. So existing connections will likely drop, then re-connect.
 2. We have a maximum of 5 simultaneous client connections, so make sure to disconnect when you're not using the client! It'll speed up the rest of your traffic too. ;)
+
+## iOS Instructions ##
+[Here](https://torguard.net/knowledgebase.php?action=displayarticle&id=59)
+
+## Android Instructions ##
+[Here](https://torguard.net/knowledgebase.php?action=displayarticle&id=34)
