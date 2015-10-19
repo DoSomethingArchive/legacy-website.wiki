@@ -31,3 +31,12 @@ X-Fastly-Region: NY.
 ```
 
 I highly recommend for those using ModHeader to also take advantage of the profile feature for quickly switching between countries. 
+
+### Other Country Fastly Headers
+#### Brasília, Brazil (the capital)
+X-Fastly-City: Brasília.
+X-Fastly-Country-Code: BR.
+X-Fastly-Country-Name: Brazil.
+X-Fastly-Latitude: 15.794.
+X-Fastly-Longitude: 47.883.
+X-Fastly-Region: ??.
