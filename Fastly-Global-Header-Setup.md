@@ -51,3 +51,12 @@ X-Fastly-Latitude: 19.433.
 X-Fastly-Longitude: 99.133.
 X-Fastly-Region: ??.
 ```
+#### Tokyo, Japan (the capital)
+```
+X-Fastly-City: Tokyo.
+X-Fastly-Country-Code: JP.
+X-Fastly-Country-Name: Japan.
+X-Fastly-Latitude: 35.683.
+X-Fastly-Longitude: 139.683.
+X-Fastly-Region: ??.
+```
