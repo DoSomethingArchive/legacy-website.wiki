@@ -18,7 +18,8 @@ The setup steps are simple:
 2. We have a maximum of 5 simultaneous client connections, so make sure to disconnect when you're not using the client! It'll speed up the rest of your traffic too. ;)
 
 ## iOS Instructions ##
-[Here](https://torguard.net/knowledgebase.php?action=displayarticle&id=59)
+[Here](https://torguard.net/knowledgebase.php?action=displayarticle&id=39)
+[Server-List](https://torguard.net/serverstatus.php)
 
 ## Android Instructions ##
 [Here](https://torguard.net/knowledgebase.php?action=displayarticle&id=34)
