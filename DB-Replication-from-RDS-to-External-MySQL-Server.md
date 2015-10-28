@@ -14,13 +14,14 @@ In order to replicate from an AWS RDS database to an external server, you need 3
 
 1. Create an RDS Read-Only instance `rds-slave` with RDS Master DB `rds-master` as the source.
 2. Wait for `rds-slave` and `rds-master` to both have the **Available** status.
-3. Open a MySQL connection to `rds-master` and run the following commands:
+3. Open a MySQL connection to `rds-master` and run the following command:
    * `call mysql.rds_set_configuration('binlog retention hours', 24);`
-   * `call mysql.rds_stop_replication;`
 4. On `rds-master` create replication user with the following commands (substitute in your own secure values):
    * `CREATE USER 'repl'@'external-db' IDENTIFIED BY 'pass';`
    * `GRANT REPLICATION SLAVE ON *.* TO 'repl'@'external-db';`
-5. Open a MySQL connection to `rds-slave` and run the command `SHOW SLAVE STATUS;`, and note down the values of `Exec_Master_Log_Pos` and `Relay_Master_Log_File`.
+5. Open a MySQL connection to `rds-slave` and run the commands:
+   * `call mysql.rds_stop_replication;`
+   * `SHOW SLAVE STATUS;`, and note down the values of `Exec_Master_Log_Pos` and `Relay_Master_Log_File`.
 6. Run a mysqldump from `rds-slave` with the following format:
    * `mysqldump -h rds-slave -u user -p password --single-transaction --routines --triggers --databases database1 database2 | gzip > rds-slave-dump.sql.gz`
 7. Import the DB dump to `external-db`:
