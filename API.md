@@ -478,6 +478,9 @@ http://www.dosomething.org/api/v1/campaigns/362/gallery.json?offset=5&count=2
 - **page** _(integer)_
   -  For pagination, specify page of reportbacks to return in the response
   - ex: `/reportbacks.json?page=3`
+- **load_user** -(boolean)_
+  - Flag to indicate whether to make call to northstar to retrieve full user data.
+  ex: `/reportbacks.json?load_user=true`
 
 
 ## Retrieve a specific reportback
@@ -565,6 +568,9 @@ Example response:
   - eg: `/reportback-items.json?random=true`
 - **page** _(integer)_ default = `1`
   - If data is paginated, can specify a specific page of retrieved data
+- **load_user** -(boolean)_
+  - Flag to indicate whether to make call to northstar to retrieve full user data.
+  ex: `/reportbacks.json?load_user=true`
 
 Example request:
 
