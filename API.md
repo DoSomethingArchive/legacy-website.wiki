@@ -480,7 +480,7 @@ http://www.dosomething.org/api/v1/campaigns/362/gallery.json?offset=5&count=2
   - ex: `/reportbacks.json?page=3`
 - **load_user** _(boolean)_
   - Flag to indicate whether to make call to northstar to retrieve full user data.
-  ex: `/reportbacks.json?load_user=true`
+  - ex: `/reportbacks.json?load_user=true`
 
 
 ## Retrieve a specific reportback
@@ -570,7 +570,7 @@ Example response:
   - If data is paginated, can specify a specific page of retrieved data
 - **load_user** _(boolean)_
   - Flag to indicate whether to make call to northstar to retrieve full user data.
-  ex: `/reportbacks.json?load_user=true`
+  - ex: `/reportbacks.json?load_user=true`
 
 Example request:
 
