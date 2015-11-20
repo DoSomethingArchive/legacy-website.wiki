@@ -148,6 +148,10 @@ Example response:
 - **random** _(boolean)_
   - If set to `true`, will return campaigns in random order
   - ex: `/campaigns.json?random=true`
+- **cache** _(boolean)_
+  - Defaults to `true`
+  - If set to `false` will not cache request and if already cached, it will be removed from cache
+  - ex: `/campaigns.json?cache=false`
 
 
 ## Retrieve a specific campaign
