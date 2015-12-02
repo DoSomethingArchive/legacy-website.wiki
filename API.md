@@ -120,38 +120,38 @@ Example response:
 
 ## Retrieve a campaign collection
 
-**GET** `https://www.dosomething.org/api/v1/campaigns.json`
+**GET** `https://www.dosomething.org/api/v1/campaigns`
 
 ### Optional Query Parameters
 
 - **ids** _(string|csv)_
   - Specify the campaign(s) to return
-  - ex: `/campaigns.json?ids=123,456,789`
+  - ex: `/campaigns?ids=123,456,789`
 - **count** _(default is 25)_
   - Set the number of campaigns to return in a single response
-  - ex: `/campaigns.json?count=25`
+  - ex: `/campaigns?count=25`
 - **page** _(integer)_
   - For pagination, specify page of campaigns to return in the response
-  - ex: `/campaigns.json?page=2`
+  - ex: `/campaigns?page=2`
 - **staff_pick** _(boolean)_
   - If set to `true`, will only return _staff pick_ campaigns
-  - ex: `/campaigns.json?staff_pick=true`
+  - ex: `/campaigns?staff_pick=true`
 - **mobile_app** _(boolean)_
   - If set to `true`, will only return campaigns tagged for the mobile app
-  - ex: `/campaigns.json?mobile_app=true`
+  - ex: `/campaigns?mobile_app=true`
 - **mobile_app_date** _(date)_
   - Return mobile campaigns valid for a given date
-  - ex: `/campaigns.json?mobile_app_date=2015-09-02`
+  - ex: `/campaigns?mobile_app_date=2015-09-02`
 - **term_ids** _(string|csv)_
   - Return only campaigns that are tagged with the term IDs specified
-  - ex: `/campaigns.json?term_ids=123,456,789`
+  - ex: `/campaigns?term_ids=123,456,789`
 - **random** _(boolean)_
   - If set to `true`, will return campaigns in random order
-  - ex: `/campaigns.json?random=true`
+  - ex: `/campaigns?random=true`
 - **cache** _(boolean)_
   - Defaults to `true`
   - If set to `false` will not cache request and if already cached, it will be removed from cache
-  - ex: `/campaigns.json?cache=false`
+  - ex: `/campaigns?cache=false`
 
 
 ## Retrieve a specific campaign
@@ -163,7 +163,7 @@ Example response:
 
 Example request:
 ```
-https://www.dosomething.org/api/v1/campaign/1247.json
+https://www.dosomething.org/api/v1/campaign/1247
 ```
 
 Example response:
@@ -396,7 +396,7 @@ Additional parameters:
 * **count** (int) The number of files to return.
 
 Example request:
-http://www.dosomething.org/api/v1/campaigns/362/gallery.json?offset=5&count=2
+http://www.dosomething.org/api/v1/campaigns/362/gallery?offset=5&count=2
 
 ````
 [
@@ -433,26 +433,26 @@ http://www.dosomething.org/api/v1/campaigns/362/gallery.json?offset=5&count=2
 
 ## Retrieve a kudos collection
 
-**GET** `https://www.dosomething.org/api/v1/kudos.json`
+**GET** `https://www.dosomething.org/api/v1/kudos`
 
 ### Optional query parameters
 
 - **reportbackitems** _(string|csv)_
  - Comma separated list of reportback ids to get kudos
- - eg: `/kudos.json?reportbackitems=714,2381`
+ - eg: `/kudos?reportbackitems=714,2381`
 - **count** _(integer)_ default = `25`
  - Number of kudos to retrieve
- - eg: `/kudos.json?count=3`
+ - eg: `/kudos?count=3`
 
 
 ## Retrieve a specific kudos
 
-**GET** `https://www.dosomething.org/api/v1/kudos/10.json`
+**GET** `https://www.dosomething.org/api/v1/kudos/10`
 
 
 ## Create a kudos record
 
-**POST** `https://www.dosomething.org/api/v1/kudos.json`
+**POST** `https://www.dosomething.org/api/v1/kudos`
 
 ### Required parameters
 
@@ -469,32 +469,32 @@ http://www.dosomething.org/api/v1/campaigns/362/gallery.json?offset=5&count=2
 
 - **campaigns** _(string|csv)_
   - The ids of specified campaigns to get reportbacks
-  - ex: `/reportbacks.json?campaigns=1080,362`
+  - ex: `/reportbacks?campaigns=1080,362`
 - **status** _(string|csv)_
   - Comma delimited list of reportback statuses to collect reportbacks for
-  - ex: `/reportbacks.json?status=promoted`
+  - ex: `/reportbacks?status=promoted`
 - **count** _(integer)_
   - The number of reportbacks to retrieve
-  - ex: `/reportbacks.json?count=5`
+  - ex: `/reportbacks?count=5`
 - **random** _(boolean)_
   - Boolean to indicate whether to retrieve reportbacks in random order
-  - ex: `/reportbacks.json?random=true`
+  - ex: `/reportbacks?random=true`
 - **page** _(integer)_
   -  For pagination, specify page of reportbacks to return in the response
-  - ex: `/reportbacks.json?page=3`
+  - ex: `/reportbacks?page=3`
 - **load_user** _(boolean)_
   - Flag to indicate whether to make call to northstar to retrieve full user data.
-  - ex: `/reportbacks.json?load_user=true`
+  - ex: `/reportbacks?load_user=true`
 
 
 ## Retrieve a specific reportback
 
-**GET** `https://www.dosomething.org/api/v1/reportbacks/:id.json`
+**GET** `https://www.dosomething.org/api/v1/reportbacks/:id
 
 Example request:
 
 ```
-https://www.dosomething.org/api/v1/reportbacks/1982.json
+https://www.dosomething.org/api/v1/reportbacks/1982
 ```
 
 Example response:
@@ -552,34 +552,34 @@ Example response:
 
 ## Retrieve a collection of Reportback Items
 
-**GET** `https://www.dosomething.org/api/v1/reportback-items.json`
+**GET** `https://www.dosomething.org/api/v1/reportback-items`
 
 ## Optional query Parameters
 
 - **campaigns** _(string|csv)_
   - Comma separated list of campaign ids
-  - eg: `/reportback-items.json?campaigns=1080,362`
+  - eg: `/reportback-items?campaigns=1080,362`
 - **status** _(string)_ default = `approved`
   - Comma separated list of statuses
    - These include _promoted_, _approved_, _excluded_, _flagged_
-   - eg: `/reportback-items.json?status=promoted`
+   - eg: `/reportback-items?status=promoted`
 - **count** _(integer)_ default = `25`
   - Number of items to retrieve
   - If paginated, number to show per page
-  - eg: `/reportback-items.json?count=10`
+  - eg: `/reportback-items?count=10`
 - **random** _(boolean)_ default = `false`
   - Boolean to indicate whether to retrieve items randomly
-  - eg: `/reportback-items.json?random=true`
+  - eg: `/reportback-items?random=true`
 - **page** _(integer)_ default = `1`
   - If data is paginated, can specify a specific page of retrieved data
 - **load_user** _(boolean)_
   - Flag to indicate whether to make call to northstar to retrieve full user data.
-  - ex: `/reportbacks.json?load_user=true`
+  - ex: `/reportbacks?load_user=true`
 
 Example request:
 
 ```
-https://www.dosomething.org/api/v1/reportback-items.json?campaigns=1321,362,1283&status=promoted,approved&count=3&random=true
+https://www.dosomething.org/api/v1/reportback-items?campaigns=1321,362,1283&status=promoted,approved&count=3&random=true
 ```
 
 Example response:
@@ -592,7 +592,7 @@ Example response:
     current_page: 1,
     total_pages: 56,
     prev_uri: null,
-    next_uri: "https://www.dosomething.org/api/v1/reportback-items.json?&campaigns=1321,362,1283&status=promoted,approved&count=3&page=2"
+    next_uri: "https://www.dosomething.org/api/v1/reportback-items?&campaigns=1321,362,1283&status=promoted,approved&count=3&page=2"
   },
   retrieved_count: 3,
   data: [
@@ -689,12 +689,12 @@ Example response:
 
 ## Retrieve a specific Reportback Item
 
-**GET** `http://dev.dosomething.org:8888/api/v1/reportback-items/:id.json`
+**GET** `http://dev.dosomething.org:8888/api/v1/reportback-items/:id`
 
 Example request:
 
 ```
-https://www.dosomething.org/api/v1/reportback-items/85071.json
+https://www.dosomething.org/api/v1/reportback-items/85071
 ```
 
 Example response:
@@ -836,17 +836,17 @@ curl http://dev.dosomething.org:8888/api/v1/system/set_variable -X POST --header
 
 Currently only returns Cause terms. Available to public, but users with relevant access will see a Inbox Count.
 
-**GET** `https://www.dosomething.org/api/v1/terms.json`
+**GET** `https://www.dosomething.org/api/v1/terms`
 
 ## Retrieve Individual Term
 
-**GET** `https://www.dosomething.org/api/v1/taxonomy_term/[term_id].json`
+**GET** `https://www.dosomething.org/api/v1/taxonomy_term/[term_id]`
 
 #### Example
 
 **Request:**
 
-https://www.dosomething.org/api/v1/taxonomy_term/123.json
+https://www.dosomething.org/api/v1/taxonomy_term/123
 
 **Response:**
 
@@ -868,7 +868,7 @@ https://www.dosomething.org/api/v1/taxonomy_term/123.json
 
 Must have access to review reportbacks.
 
-**GET** `https://www.dosomething.org/api/v1/terms/:tid/inbox.json?count=1`
+**GET** `https://www.dosomething.org/api/v1/terms/:tid/inbox?count=1`
 
 
 # Users
@@ -887,7 +887,7 @@ Response: An array of Users (with only uid exposed).  If no Users found, an empt
 
 Example URL:
 ````
-http://staging.beta.dosomething.org/api/v1/users.json?parameters[mobile]=2125550001
+http://staging.beta.dosomething.org/api/v1/users?parameters[mobile]=2125550001
 ````
 
 Example response:
