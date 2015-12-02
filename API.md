@@ -559,7 +559,7 @@ Example response:
 - **campaigns** _(string|csv)_
   - Comma separated list of campaign ids
   - eg: `/reportback-items?campaigns=1080,362`
-- **status** _(string)_ default = `approved`
+- **status** _(string)_ default = `promoted,approved`
   - Comma separated list of statuses
    - These include _promoted_, _approved_, _excluded_, _flagged_
    - eg: `/reportback-items?status=promoted`
