@@ -1,5 +1,5 @@
 ## Roles
-Global has two specific roles that relate to it, regional roles (Brazil, Mexico) and Global admin. Regional roles are limited to editing content that is translatable in there language. Global admins are reserved for those overseeing global content. ```_dosomething_global_get_regional_roles``` and ```dosomething_global_is_regional_admin``` can provide information on whether the user is a regional role. 
+Global has two specific roles that relate to it, regional roles (Brazil, Mexico) and Global admin. Regional roles are limited to editing content that is translatable in their language. Global admins are reserved for those overseeing global content. ```_dosomething_global_get_regional_roles``` and ```dosomething_global_is_regional_admin``` can provide information on whether the user is a regional role. 
 
 ## Supported languages & abbreviations
 _All of these can be found in the dosomething global strongarm._
@@ -19,6 +19,6 @@ English, Global | en-global
 - Request a bare URL (e.g., /campaigns/test) from an unsupported country (e.g., IN). You should not get redirected.
 
 #### Anonymous user, signing up
-- If user is in supported country (EG: BR, MX, US), set there country to that country and change there language to the matching language.
-- If user is in non supported country (EG: IN), set there country to that country and change there language to global-en
-- If user has no fastly headers, default there language to EN.
+- If user is in supported country (EG: BR, MX, US), set their country to that country and change their language to the matching language.
+- If user is in non supported country (EG: IN), set their country to that country and change their language to global-en
+- If user has no fastly headers, default their language to EN.
