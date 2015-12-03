@@ -1,4 +1,3 @@
-# DoSomething Global
 This module handles all request redirects, translations, global URL construction and language selection logic. 
 
 ### Redirect logic
