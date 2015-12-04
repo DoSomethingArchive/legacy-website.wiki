@@ -485,6 +485,9 @@ http://www.dosomething.org/api/v1/campaigns/362/gallery?offset=5&count=2
 - **load_user** _(boolean)_
   - Flag to indicate whether to make call to northstar to retrieve full user data.
   - ex: `/reportbacks?load_user=true`
+- **flagged** _(boolean)_
+  - Boolean to indicate whether to also retrieve flagged reportbacks.
+  - ex: `/reportbacks?flagged=true`
 
 
 ## Retrieve a specific reportback
@@ -562,6 +565,7 @@ Example response:
 - **status** _(string)_ default = `promoted,approved`
   - Comma separated list of statuses
    - These include _promoted_, _approved_, _excluded_, _flagged_
+   - Only _promoted_ and _approved_ are available to anonymous requests.
    - eg: `/reportback-items?status=promoted`
 - **count** _(integer)_ default = `25`
   - Number of items to retrieve
