@@ -77,7 +77,7 @@ $tiles['is_staff_pick'] = $node->field_staff_pick[LANGUAGE_NONE][0]['value'];
 Taxonomy Terms translation is already enabled for all vocabularies. You only can enable translation per specific fields attached to a vocabulary.
 
 #### Todo
-- Title module
+- Explain Title module
 - Content type translation settings, saving it to feature
 
 #### Useful links
