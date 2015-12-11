@@ -40,6 +40,7 @@
   * _For local dev_: [Fastly header information and configuration](https://github.com/DoSomething/phoenix/wiki/Fastly-Global-Header-Setup#fastly-headers-and-mappings)
   * _For everywhere else_: [VPN Server for Testing International Sites](https://github.com/DoSomething/phoenix/wiki/VPN-Server-for-Testing-International-Sites)
  * **Translations**
+  * [[Making content translatable]]
   * [Localization Guidelines](https://github.com/DoSomething/phoenix/wiki/Localization-Guidelines)
  * **Old International Setup Resources** _archive_
   * [Setting up international](https://github.com/DoSomething/phoenix/wiki/Setting-up-international)
