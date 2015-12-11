@@ -78,7 +78,7 @@ Taxonomy Terms translation is already enabled for all vocabularies. You only can
 
 #### Todo
 - Explain Title module
-- Content type translation settings, saving it to feature
+- Content type translation settings, saving it to features
 
 #### Useful links
 - [Multilingual site prototype ](https://github.com/DoSomething/phoenix/issues/3720)
