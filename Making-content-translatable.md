@@ -26,7 +26,6 @@ Let's say, you want to enable translation for [`Is Staff Pick`](http://dev.dosom
 1. Click "Enable translation" it will take you to the following dialog
 
   ![image](https://cloud.githubusercontent.com/assets/672669/11756728/caedd1e8-a064-11e5-9079-07dbb5ef203b.png)
-
 1. Uncheck "Copy translation". We'll do it later using drush.
 1. Confirm
 1. Find out to which feature the field is saved to:
@@ -46,7 +45,6 @@ Data successfully processed.
 ```
 
   You'll need to do it on production.
-
 1. If have multiple fields to enable translations for and you want to make sure you don't forget to run `drush ds-global-field-fix` for each one, use `ds-global` here, see example in [#5892](https://github.com/DoSomething/phoenix/pull/5892/files). You still are going to need to run `ds-global` on production.
 
 ##### Fixing field display
@@ -64,7 +62,6 @@ $wrapper->language($language_content->language);
    ```php
 $wrapper->language(dosomething_helpers_get_current_language_content_code());
 ```
-
 1. Search for the `field_staff_pick` in all project and make sure it is not accessed through `LANGUAGE_NONE` constant. Example:
 
    ```php
