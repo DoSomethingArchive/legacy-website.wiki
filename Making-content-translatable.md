@@ -29,7 +29,7 @@ Let's say, you want to enable translation for [`Is Staff Pick`](http://dev.dosom
 6. Confirm
 7. Find out to which feature the field is saved to:
 
-```
+  ```
 drush fc field_base | grep field_staff_pick
  field_base:field_staff_pick                Provided by: dosomething_campaign
 ```
