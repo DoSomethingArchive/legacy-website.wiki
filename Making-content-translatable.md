@@ -12,5 +12,15 @@ This is achieved through utilizing Drupal [Field Language API](https://api.drupa
 $entity->{$field_name}[$langcode][$delta][$column_name]
 ```
 
-##### Enabling Taxnomony
-Taxonomy Terms translation is already enabled for all vocabularies.
+##### Enabling Nodes
+Let's say, you want to enable translation for [`Is Staff Pick`](http://dev.dosomething.org:8888/admin/structure/types/manage/campaign/fields/field_staff_pick) field, attached to [Campaign](http://dev.dosomething.org:8888/admin/structure/types/manage/campaign) content type.
+
+1. [Make sure](http://dev.dosomething.org:8888/admin/structure/types/manage/campaign) field translation is enabled for Campaigns:
+
+![image](https://cloud.githubusercontent.com/assets/672669/11756288/9dd4cc64-a061-11e5-9745-a94f81d39b27.png)
+
+2. Go to Content -> [Manage Fields](http://dev.dosomething.org:8888/admin/structure/types/manage/campaign/fields)
+3. Click [Edit](http://dev.dosomething.org:8888/admin/structure/types/manage/campaign/fields/field_staff_pick) on "Is Staff Pick", scroll down to "IS STAFF PICK FIELD SETTINGS".
+
+##### Enabling Taxonomony
+Taxonomy Terms translation is already enabled for all vocabularies. You only can enable translation per specific fields attached to a vocabulary.
