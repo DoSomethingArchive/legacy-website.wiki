@@ -21,6 +21,19 @@ Let's say, you want to enable translation for [`Is Staff Pick`](http://dev.dosom
 
 2. Go to Content -> [Manage Fields](http://dev.dosomething.org:8888/admin/structure/types/manage/campaign/fields)
 3. Click [Edit](http://dev.dosomething.org:8888/admin/structure/types/manage/campaign/fields/field_staff_pick) on "Is Staff Pick", scroll down to "IS STAFF PICK FIELD SETTINGS".
+4. Click "Enable translation" it will take you to the following dialog
+
+![image](https://cloud.githubusercontent.com/assets/672669/11756728/caedd1e8-a064-11e5-9079-07dbb5ef203b.png)
+
+5. Uncheck "Copy translation". We'll do it later using drush.
+6. Confirm
+7. Find out to which feature the field is saved to:
+
+```
+drush fc field_base | grep field_staff_pick
+ field_base:field_staff_pick                Provided by: dosomething_campaign
+```
+8. Update `dosomething_campaign` feature: `drush fu dosomething_campaign`
 
 ##### Enabling Taxonomony
 Taxonomy Terms translation is already enabled for all vocabularies. You only can enable translation per specific fields attached to a vocabulary.
