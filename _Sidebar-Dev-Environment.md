@@ -16,6 +16,7 @@
  * **DoSomething Modules**
     * [Campaign](https://github.com/DoSomething/phoenix/wiki/DoSomething-Campaign)
     * [Campaign Group](https://github.com/DoSomething/phoenix/wiki/DoSomething-Campaign-Group)
+    * [Global](https://github.com/DoSomething/phoenix/wiki/DoSomething-Global)
     * [Payment](https://github.com/DoSomething/phoenix/wiki/DoSomething-Payment)
     * [Profile](https://github.com/DoSomething/phoenix/wiki/DoSomething-Profile)
     * [Signup](https://github.com/DoSomething/phoenix/wiki/DoSomething-Signup)
