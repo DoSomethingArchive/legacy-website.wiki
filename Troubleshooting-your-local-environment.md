@@ -110,6 +110,7 @@ Host key verification failed.
 Try the following steps:
 * On your local machine, edit your .ssh/known_hosts file
 * Remove the line for dev.dosomething.org
+* If the above doesn't work, remove the line that starts with `[127.0.0.1]`
 
 #### Cannot pull stage because you get an error that looks like this:
 ```
