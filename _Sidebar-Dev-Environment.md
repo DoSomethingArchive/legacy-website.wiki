@@ -34,6 +34,8 @@
 * **Documentation**
  * [Memorable pull requests](https://github.com/DoSomething/phoenix/wiki/Memorable-Pull-Requests)
  * [Documenting on this Wiki & in Code](https://github.com/DoSomething/phoenix/wiki/Code-Documentation)
+ * [2016 Product Wiki](https://github.com/DoSomething/product/wiki)
+ 
 
 ## Global
  * [Product information](https://github.com/DoSomething/phoenix/wiki/DoSomething-Global)
@@ -61,5 +63,5 @@
 ## External wiki's
  * [Brand Center](https://sites.google.com/a/dosomething.org/brand-center/)
  * [Global Messaging Wiki](https://sites.google.com/a/dosomething.org/global-messaging-wiki/home)
- * [Product Wiki](https://sites.google.com/a/dosomething.org/dosomethinguxwiki/home)
+ * [Archived Product Wiki](https://sites.google.com/a/dosomething.org/dosomethinguxwiki/home)
  * _old_ [Tech Wiki](https://sites.google.com/a/dosomething.org/tech/) 
