@@ -4,6 +4,9 @@ https://www.dosomething.org/api/v1/
 * [Campaigns](#campaigns)
   * [index](#retrieve-a-campaign-collection)
   * [show/retrieve](#retrieve-a-specific-campaign)
+* [Signups](#signups)
+  * [index](#retrieve-a-signup-collection)
+  * [show/retrieve](#retrieve-a-specific-signup)
 * [Kudos](#kudos)
   * [index](#)
   * [show/retrieve](#)
@@ -503,7 +506,125 @@ http://www.dosomething.org/api/v1/campaigns/362/gallery?offset=5&count=2
     }
 ]
 ````
+# Signups
 
+## Retrieve a signup collection
+
+**GET** `https://www.dosomething.org/api/v1/signups`
+
+### Optional query parameters
+
+- **user** _(string|csv)_
+ - User id to get a specific user's signups 
+ - eg: `/signups?user=98`
+- **campaigns** _(string|csv)_ 
+ - Comma separated list of campaign ids to get signups
+ - eg: `/signups?campaigns=362,1172`
+
+Example request:
+
+```
+http://dev.dosomething.org:8888/api/v1/signups?user=98&campaigns=1227,1173
+```
+
+Example response: 
+```
+{
+  data: [
+    {
+      id: "243",
+      created_at: "1400103603",
+      uri: "http://dev.dosomething.org:8888/api/v1/signups/243",
+      campaign: {
+        id: "1173",
+        title: "Thumb Wars",
+        campaign_runs: {
+          current: {
+            en: {
+              id: "1816"
+            },
+            en-global: {
+              id: "1816"
+            }
+          },
+          past: [ ]
+        },
+        language: {
+          language_code: "en",
+          prefix: "us"
+        },
+        translations: {
+          original: "en",
+          en: {
+            language_code: "en",
+            prefix: "us"
+          },
+          en-global: {
+            language_code: "en-global",
+            prefix: null
+          }
+        },
+        reportback_info: {
+          copy: "Send us a shot of your friend rockin' their Socks!",
+          confirmation_message: "Thumbs up, Thumb Warrior! Thanks for keeping your friends -- and the streets -- safe.",
+          noun: "Thumb Socks",
+          verb: "shared"
+        }
+      }
+    },
+    {
+      id: "44",
+      created_at: "1394567469",
+      uri: "http://dev.dosomething.org:8888/api/v1/signups/44",
+      campaign: {
+        id: "1227",
+        title: null,
+        campaign_runs: null,
+        language: null,
+        translations: null,
+        reportback_info: null
+      }
+    }
+  ]
+}
+```
+## Retrieve a specific campaign
+
+**GET** `https://www.dosomething.org/api/v1/signups/:sid`
+
+Example request: 
+```
+http://dev.dosomething.org:8888/api/v1/signups/42
+```
+
+Example response: 
+```
+{
+  data: {
+    id: "42",
+    created_at: "1394567434",
+    uri: "http://dev.dosomething.org:8888/api/v1/signups/42",
+    campaign: {
+      id: "1227",
+      title: null,
+      campaign_runs: null,
+      language: null,
+      translations: null,
+      reportback_info: null
+    }
+  }
+}
+```
+
+## Create a kudos record
+
+**POST** `https://www.dosomething.org/api/v1/kudos`
+
+### Required parameters
+
+- **reportback_item_id**
+- **user_id**
+- **term_ids**
 # Kudos
 
 ## Retrieve a kudos collection
