@@ -588,7 +588,7 @@ Example response:
   ]
 }
 ```
-## Retrieve a specific campaign
+## Retrieve a specific signup
 
 **GET** `https://www.dosomething.org/api/v1/signups/:sid`
 
