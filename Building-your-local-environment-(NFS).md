@@ -34,7 +34,7 @@ Set the following environment variable to tell Vagrant to use NFS
    
   * `cd /var/www/dev.dosomething.org`
   * `ds build --install`
-  * `ds pull stage`
+  * `ds pull stage --db`
 
 3. :coffee: time. The previous step takes 10–30 mins to complete, depending on your machine's happiness.
 
