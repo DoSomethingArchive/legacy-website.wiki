@@ -482,7 +482,7 @@ Example response:
 Example request:
 
 ```
-http://dev.dosomething.org:8888/api/v1/signups?user=98&campaigns=1227,1173
+http://dev.dosomething.org:8888/api/v1/signups?user=98&campaigns=1173
 ```
 
 Example response: 
@@ -492,6 +492,10 @@ Example response:
     {
       id: "243",
       created_at: "1400103603",
+      campaign_run: {
+        id: "1816",
+        current: true
+      },
       uri: "http://dev.dosomething.org:8888/api/v1/signups/243",
       campaign: {
         id: "1173",
@@ -522,25 +526,57 @@ Example response:
             prefix: null
           }
         },
+        tagline: "Send friends Thumb Socks to remind them not to text and drive.",
+        status: "active",
+        type: "campaign",
         reportback_info: {
           copy: "Send us a shot of your friend rockin' their Socks!",
           confirmation_message: "Thumbs up, Thumb Warrior! Thanks for keeping your friends -- and the streets -- safe.",
           noun: "Thumb Socks",
           verb: "shared"
         }
-      }
-    },
-    {
-      id: "44",
-      created_at: "1394567469",
-      uri: "http://dev.dosomething.org:8888/api/v1/signups/44",
-      campaign: {
-        id: "1227",
-        title: null,
-        campaign_runs: null,
-        language: null,
-        translations: null,
-        reportback_info: null
+      },
+      reportback: {
+        id: "75",
+        created_at: "1400106458",
+        updated_at: "1435775063",
+        quantity: 12,
+        uri: "http://dev.dosomething.org:8888/api/v1/reportbacks/75",
+        why_participated: "This is just a test",
+        flagged: false,
+        reportback_items: {
+          total: 5,
+          data: [
+            {
+              id: "498",
+              status: "approved",
+              caption: "DoSomething? Just did!",
+              uri: "http://dev.dosomething.org:8888/api/v1/reportback-items/498",
+              media: {
+                uri: "http://dev.dosomething.org:8888/sites/default/files/styles/480x480/public/reportbacks/1173/uid_98-nid_1173-0.jpg?itok=4fGl_sNv",
+                type: "image"
+              },
+              created_at: "1402439166",
+              kudos: {
+                data: [ ]
+              }
+            },
+            {
+              id: "499",
+              status: "approved",
+              caption: "DoSomething? Just did!",
+              uri: "http://dev.dosomething.org:8888/api/v1/reportback-items/499",
+              media: {
+                uri: "http://dev.dosomething.org:8888/sites/default/files/styles/480x480/public/reportbacks/1173/uid_98-nid_1173-1.jpg?itok=KMfogXPn",
+type: "image"
+              },
+              created_at: "1402439166",
+              kudos: {
+                data: [ ]
+              }
+            }
+          ]
+        }
       }
     }
   ]
@@ -561,16 +597,80 @@ Example response:
   data: {
     id: "42",
     created_at: "1394567434",
+    campaign_run: {
+      id: "0",
+      current: false
+    },
     uri: "http://dev.dosomething.org:8888/api/v1/signups/42",
     campaign: {
-      id: "1227",
-      title: null,
-      campaign_runs: null,
-      language: null,
-      translations: null,
-      reportback_info: null
+      id: "1173",
+      title: "Thumb Wars",
+      campaign_runs: {
+        current: {
+          en: {
+            id: "1816"
+          },
+          en-global: {
+            id: "1816"
+          }
+        },
+          past: [ ]
+        },
+        language: {
+          language_code: "en",
+          prefix: "us"
+        },
+        translations: {
+          original: "en",
+          en: {
+            language_code: "en",
+            prefix: "us"
+          },
+          en-global: {
+            language_code: "en-global",
+            prefix: null 
+          }
+        },
+        tagline: "Send friends Thumb Socks to remind them not to text and drive.",
+        status: "active",
+        type: "campaign",
+        reportback_info: {
+          copy: "Send us a shot of your friend rockin' their Socks!",
+          confirmation_message: "Thumbs up, Thumb Warrior! Thanks for keeping your friends -- and the streets -- safe.",
+          noun: "Thumb Socks",
+          verb: "shared"
+        }
+      },
+      reportback: {
+        id: "75",
+        created_at: "1400106458",
+        updated_at: "1435775063",
+        quantity: 12,
+        uri: "http://dev.dosomething.org:8888/api/v1/reportbacks/75",
+        why_participated: "This is just a test",
+        flagged: false,
+        reportback_items: {
+          total: 5,
+          data: [
+            {
+              id: "498",
+              status: "approved",
+              caption: "DoSomething? Just did!",
+              uri: "http://dev.dosomething.org:8888/api/v1/reportback-items/498",
+              media: {
+                uri: "http://dev.dosomething.org:8888/sites/default/files/styles/480x480/public/reportbacks/1173/uid_98-nid_1173-0.jpg?itok=4fGl_sNv",
+                type: "image"
+              },
+              created_at: "1402439166",
+              kudos: {
+                data: [ ]
+              }
+            },
+          ]
+        }
+      }
     }
-  }
+  ]
 }
 ```
 
