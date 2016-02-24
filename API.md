@@ -220,6 +220,7 @@ Example response:
       alternate: null
     },
     staff_pick: true,
+    competition: true,
     facts: {
       problem: "11.1 million tons of fabric that could be recycled ends up in landfills every year. That's the equivalent of over 70 billion t-shirts.",
       solution: null,
