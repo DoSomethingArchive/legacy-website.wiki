@@ -846,15 +846,18 @@ Example response:
 
 ```
   {
-  pagination: {
-    total: 166,
-    per_page: 3,
-    current_page: 1,
-    total_pages: 56,
-    prev_uri: null,
-    next_uri: "https://www.dosomething.org/api/v1/reportback-items?&campaigns=1321,362,1283&status=promoted,approved&count=3&page=2"
+    meta : {
+      pagination: {
+        total: 166,
+        per_page: 3,
+        current_page: 1,
+        total_pages: 56,
+        links: {
+          prev_uri: null,
+          next_uri: "https://www.dosomething.org/api/v1/reportback-items?&campaigns=1321,362,1283&status=promoted,approved&count=3&page=2"
+        }
+    } 
   },
-  retrieved_count: 3,
   data: [
     {
       id: "572",
