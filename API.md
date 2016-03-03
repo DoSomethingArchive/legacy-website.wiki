@@ -472,6 +472,8 @@ Example response:
 
 **GET** `https://www.dosomething.org/api/v1/signups`
 
+Returns campaign and reportback information along with signup info. 
+
 ### Optional query parameters
 
 - **user** _(string|csv)_
@@ -587,6 +589,8 @@ type: "image"
 ## Retrieve a specific signup
 
 **GET** `https://www.dosomething.org/api/v1/signups/:sid`
+
+Returns campaign and reportback information along with signup info. 
 
 Example request: 
 ```
