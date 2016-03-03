@@ -140,12 +140,6 @@ Note: Only campaigns with a campaign type of `campaign` are returned (e.g. `sms_
 - **staff_pick** _(boolean)_
   - If set to `true`, will only return _staff pick_ campaigns
   - ex: `/campaigns?staff_pick=true`
-- **mobile_app** _(boolean)_
-  - If set to `true`, will only return campaigns tagged for the mobile app
-  - ex: `/campaigns?mobile_app=true`
-- **mobile_app_date** _(date)_
-  - Return mobile campaigns valid for a given date
-  - ex: `/campaigns?mobile_app_date=2015-09-02`
 - **term_ids** _(string|csv)_
   - Return only campaigns that are tagged with the term IDs specified
   - ex: `/campaigns?term_ids=123,456,789`
@@ -348,12 +342,6 @@ Example response:
       mailchimp: {
         grouping_id: null,
         group_name: null
-      }
-    },
-    mobile_app: {
-      dates: {
-        start: "2015-11-01T00:00:00+0000",
-        end: "2016-02-01T00:00:00+0000"
       }
     },
     reportback_info: {
