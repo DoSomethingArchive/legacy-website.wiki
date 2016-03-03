@@ -472,7 +472,7 @@ Example response:
 
 **GET** `https://www.dosomething.org/api/v1/signups`
 
-Returns campaign and reportback information along with signup info. 
+Returns campaign activity, including signups and reportbacks.
 
 ### Optional query parameters
 
@@ -590,7 +590,7 @@ type: "image"
 
 **GET** `https://www.dosomething.org/api/v1/signups/:sid`
 
-Returns campaign and reportback information along with signup info. 
+Returns campaign activity, including signups and reportbacks.
 
 Example request: 
 ```
