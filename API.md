@@ -488,13 +488,13 @@ Example response:
 {
   meta: {
     pagination: {
-      total: 3299,
+      total: 1,
       per_page: 25,
       current_page: 1,
-      total_pages: 132,
+      total_pages: 1,
       links: {
         prev_uri: null,
-        next_uri: "http://dev.dosomething.org:8888/api/v1/signups?count=25&page=2"
+        next_uri: null
       }
     }
   },
