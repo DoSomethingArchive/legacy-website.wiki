@@ -470,6 +470,12 @@ Returns campaign activity, including signups and reportbacks.
 - **campaigns** _(string|csv)_ 
  - Comma separated list of campaign ids to get signups
  - eg: `/signups?campaigns=362,1172`
+- **count** _(integer)_
+ - The number of reportbacks to retrieve
+ - eg: `/signups?count=5`
+- **page** _(integer)_
+ - For pagination, specify page of signups to return in the response
+ - eg: `/signups?page=3`
 
 Example request:
 
@@ -480,6 +486,18 @@ http://dev.dosomething.org:8888/api/v1/signups?user=98&campaigns=1173
 Example response: 
 ```
 {
+  meta: {
+    pagination: {
+      total: 3299,
+      per_page: 25,
+      current_page: 1,
+      total_pages: 132,
+      links: {
+        prev_uri: null,
+        next_uri: "http://dev.dosomething.org:8888/api/v1/signups?count=25&page=2"
+      }
+    }
+  },
   data: [
     {
       id: "243",
