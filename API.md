@@ -476,6 +476,9 @@ Returns campaign activity, including signups and reportbacks.
 - **page** _(integer)_
  - For pagination, specify page of signups to return in the response
  - eg: `/signups?page=3`
+- **competition** _(bool)_
+ - Only return competition signups & order by reportback quantity.
+ - eg: `/signups?competition=true`
 
 Example request:
 
