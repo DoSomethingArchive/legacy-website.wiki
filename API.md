@@ -464,7 +464,7 @@ Returns campaign activity, including signups and reportbacks.
 
 ### Optional query parameters
 
-- **user** _(string|csv)_
+- **user** _(integer)_
  - User id to get a specific user's signups 
  - eg: `/signups?user=98`
 - **campaigns** _(string|csv)_ 
