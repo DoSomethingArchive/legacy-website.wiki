@@ -471,7 +471,7 @@ Returns campaign activity, including signups and reportbacks.
  - Comma separated list of campaign ids to get signups
  - eg: `/signups?campaigns=362,1172`
 - **count** _(integer)_
- - The number of reportbacks to retrieve
+ - The number of signups to retrieve
  - eg: `/signups?count=5`
 - **page** _(integer)_
  - For pagination, specify page of signups to return in the response
