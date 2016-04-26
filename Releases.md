@@ -22,6 +22,9 @@ Just like deployments, release creation has been abstracted to jenkins via a Hub
 **Example**
 `@george release dosomething v.0.28`
 
+**[Semver](https://github.com/rochejul/npmversion#possible-outputs) example**
+`@george release dosomething patch`
+
 Thats it. Seriously.  Hubot then makes the request to the Jenkins job which pulls the dev branch down and creates a new tag.  The tag is then pushed to Github, which in turn creates a "Release".  You can now run a deployment with that tag number.  See [Deployments](https://github.com/DoSomething/dosomething/wiki/Deployments) for more info
 
 
