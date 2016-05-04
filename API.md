@@ -761,7 +761,9 @@ Example response:
 - **flagged** _(boolean)_
   - Boolean to indicate whether to also retrieve flagged reportbacks.
   - ex: `/reportbacks?flagged=true`
-
+- **runs** _(string|csv)_
+ - Comma separated list of campaign run ids to get reportbacks
+ - eg: `/reportbacks?runs=6737`
 
 ## Retrieve a specific reportback
 
