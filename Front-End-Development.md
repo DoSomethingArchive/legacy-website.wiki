@@ -8,7 +8,9 @@ You should be aware of the patterns available to you in Forge and reuse them whe
 **Paraneue** is our app-specific Drupal theme. It lives in `lib/themes/dosomething/paraneue_dosomething`. It contains all the styles, scripts, and templates that are specific to the main Drupal site.
 
 # Workflow
-Running `ds assets --watch` from within your Vagrant box will install dependencies, compile stylesheets and scripts, and watch for changes.
+Running `ds assets --watch` from within your Vagrant box will install dependencies, compile stylesheets and scripts, and watch for changes to re-build on demand.
+
+If you want to make a production build (with minified code), run `ds assets`.
 
 ### SCSS Development
 Forge's helper mix-ins and variables are available for your use when theming. We also use [Suzy](http://susy.oddbird.net) to make building layouts on a fluid grid easy.
