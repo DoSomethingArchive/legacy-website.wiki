@@ -693,6 +693,8 @@ Example response:
 }
 ```
 
+# Kudos
+
 ## Create a kudos record
 
 **POST** `https://www.dosomething.org/api/v1/kudos`
