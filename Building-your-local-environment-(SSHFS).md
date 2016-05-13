@@ -1,3 +1,47 @@
+⚠️ This installation method is deprecated ⚠️
+---
+
+Instead, use the [[Building-your-local-environment-(NFS)]]. 
+
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+.  
+
+
+***
+
+
 _For troubleshooting tips, [see the FAQ](https://github.com/DoSomething/dosomething/wiki/Building-your-local-environment#troubleshooting) at the bottom of this page._
 
 ### Sanity check
