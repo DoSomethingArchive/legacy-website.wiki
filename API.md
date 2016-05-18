@@ -1190,13 +1190,12 @@ Currently available to anonymous users.
 **POST** `https://www.dosomething.org/api/v1/users`
 
   - **email**: (string) required.
-  - **password**: (string)
-    This is the raw password that the user will use to login.
-  - **birthdate**: (int) string.
-    Expected format YYYY-MM-DD
+  - **mobile**: (string)
+  - **password**: (string) This is the raw password that the user will use to login.
+  - **birthdate**: (string) Expected format YYYY-MM-DD
   - **first_name**: (string)
   - **last_name**: (string)
-  - **mobile**: (string)
+  - **country**: (string) Two-letter country code
   - **user_registration_source** (string)
     Used to indicate if an import or external app has created the User.
 
