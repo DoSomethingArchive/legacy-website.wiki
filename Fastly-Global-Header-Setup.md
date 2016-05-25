@@ -63,5 +63,5 @@ X-Fastly-Country-Code: US
 
 ## Other Country Codes
 
-You can refer to this [list of official country codes] to try spoofing other countries. Keep in mind we specifically use the _alpha-2_ codes.
+You can refer to this [list of official country codes](https://www.wikiwand.com/en/ISO_3166-1#/Officially_assigned_code_elements) to try spoofing other countries. Keep in mind we specifically use the _alpha-2_ codes.
 
