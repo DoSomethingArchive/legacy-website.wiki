@@ -54,7 +54,7 @@
  
 ## Deployments 
  * [Releases](https://github.com/DoSomething/phoenix/wiki/Releases)
- * [Deployments](https://github.com/DoSomething/phoenix/wiki/Deployments)
+ * [Deployments Tech](https://github.com/DoSomething/phoenix/wiki/Deployments)
  * [Deployment Process] (https://github.com/DoSomething/phoenix/wiki/Deployment-Process)
 
 ## Usage Guides
