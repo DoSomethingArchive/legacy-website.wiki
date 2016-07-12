@@ -11,7 +11,7 @@ If PRs affect the campaign template, the following testing-worthy campaigns exis
 
 If a PR affects the global experience, the code can be tested on Staging or Thor, faking a non-US experience. To use our VPN service, follow [these directions](https://github.com/DoSomething/phoenix/wiki/VPN-Server-for-Testing-International-Sites).
 
-Staging can be used to test most all PRs. However, PRs that need to be tested for performance (ex. queries or code that works across reportbacks) should be tested on Thor since there is a more content. Additionally, PRs that require testing on more realistic/newer content (ex. current sponsor logos) should be tested on Thor.
+Staging can be used to test most all PRs. However, PRs that need to be tested for performance (ex. code that works across reportbacks or queries) should be tested on Thor since there is a significantly more content. Additionally, PRs that require testing on more realistic/newer content (ex. current sponsor logos) should be tested on Thor.
 
 ### Daily Deploy Process
 - Deploy process begins at 9:30 AM M - Th, with Fridays optional
@@ -27,5 +27,5 @@ If a Thor deploy results in the following, you are good to deploy!
 ### Additional Deploy Process
 It’s sometimes helpful to deploy more than once per day. If this is the case, the person who is promoting the second (or third) deploy will spearhead the process by:
 - Deploying the latest version of staging to Thor
-- Confirming all items in _DEPLOY CHECKLIST_
-- Deploying to production
+- Confirming all items in the Deploy Checklist
+- Deploying to Production
