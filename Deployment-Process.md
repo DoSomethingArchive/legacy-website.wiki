@@ -14,15 +14,15 @@ If a PR affects the global experience, the code can be tested on Staging or Thor
 Staging can be used to test most all PRs. However, PRs that need to be tested for performance (ex. queries or code that works across reportbacks) should be tested on Thor since there is a more content. Additionally, PRs that require testing on more realistic/newer content (ex. current sponsor logos) should be tested on Thor.
 
 ### Daily Deploy Process
-- deploy process begins at 9:30 AM M - Th, with Fridays optional
-- :nami: deploys the latest version of Staging to Thor first thing in the morning
-- :nami: deploys production upon confirming all items in _DEPLOY CHECKLIST_
+- Deploy process begins at 9:30 AM M - Th, with Fridays optional
+- Jen deploys the latest version of Staging to Thor first thing in the morning
+- Jen deploys production upon confirming all items in the Deploy Checklist (below)
 
 ### Deploy Checklist
 If a Thor deploy results in the following, you are good to deploy!
 - “Thor Suite - Start” AND “Execute All Tests Suite” Ghost Inspector notifications appear in #deploys with _passed_ test status
 - 4 transactional emails (user registration, campaign sign up, reportback confirmation, and forgot password) and one ZenDesk ticket post to #ghost-inspector
-- :fantini: AND/OR :nami: AND/OR :andrea: AND/OR :jen: receives a text
+- Fantini AND/OR Nami AND/OR Andrea AND/OR Jen receives a text
 
 ### Additional Deploy Process
 It’s sometimes helpful to deploy more than once per day. If this is the case, the person who is promoting the second (or third) deploy will spearhead the process by:
