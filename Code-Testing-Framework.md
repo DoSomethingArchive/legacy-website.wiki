@@ -4,7 +4,8 @@ A few helpful questions to ask yourself when testing new (or revised!) code:
 * Is the behavior correct if the action is taken once?
 * Is the behavior correct if the action is taken twice?
 * Can the action be undone? Is the behavior correct?
-* Does the behavior get logged correctly from a data perspective?
+* Does the action get stored correctly from a data perspective?
+* Does this action trigger any transactional messages, email or SMS?
 
 ### Perspective
 * Is the behavior correct if you are coming from outside the US? Check using [TorGuard, our VPN service](https://github.com/DoSomething/phoenix/wiki/VPN-Server-for-Testing-International-Sites).
