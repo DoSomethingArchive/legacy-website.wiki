@@ -56,6 +56,7 @@
  * [Releases](https://github.com/DoSomething/phoenix/wiki/Releases)
  * [Deployments Tech](https://github.com/DoSomething/phoenix/wiki/Deployments)
  * [Deployment Process] (https://github.com/DoSomething/phoenix/wiki/Deployment-Process)
+ * [Code Testing Framework](https://github.com/DoSomething/phoenix/wiki/Code-Testing-Framework)
 
 ## Usage Guides
  * [Site Admin](https://github.com/DoSomething/phoenix/wiki/Site-Guide)
