@@ -14,6 +14,10 @@ A few helpful questions to ask yourself when testing new (or updated!) code:
 * Is the behavior correct for members who are logged in and logged out?
 * Is the behavior correct for existing users?
 * Is the behavior correct for new users?
+* Is the behavior correct on the pitch page?
+* Is the behavior correct on the action page?
+* Is the behavior correct if the campaign is open?
+* Is the behavior correct if the campaign is closed?
 
 ### Dependencies
 * Is the behavior correct everywhere the code is referenced? (e.g. Kudos appear on the action page, in onboarding, on the permalink, on the user profile)
