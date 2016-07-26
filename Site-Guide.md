@@ -10,6 +10,15 @@ To upload a file directly to the site, go to `admin/content/files` and upload th
 
 ![Files](https://s3.amazonaws.com/uploads.hipchat.com/34218/298747/ZbldzlPf6UsIVXU/permanent.png)
 
+## Editing Quantity on Reportbacks
+
+As a site admin, you can edit the quantity on a reportback. 
+
+1. Go to the backend, and look at the reportbacks (RB), for example https://www.dosomething.org/node/2805/rb
+2. Click on the RB item # above the image to get to the alpha permalink view
+3. Click “edit” at the top of the alpha permalink view 
+4. Scroll down to update quantity!
+
 ## Redirects
 
 _Access: site admin_
