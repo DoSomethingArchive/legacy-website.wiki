@@ -41,6 +41,7 @@ There are a set of tests that test behavior on production, found [here](https://
 * Because we wanted to be able to see the result of the test suite in the #deploys Slack channel (vs. the results of each individual test), we set up a [meta-suite](https://app.ghostinspector.com/suites/5584c7fc2c278a092f494a3e) that would both trigger the entire suite of tests and then report into the #deploys channel that the suite had kicked off, and if the tests have passed or failed. The method for doing setting that up (and fixing it) is detailed in two email exchanges now pinned to the #ghost-inspector channel in Slack. Even if one test in the suite fails, the notification that reports into Slack will appear as having failed.
 
 ![](https://cloud.githubusercontent.com/assets/12396076/17178814/e77d627c-53e4-11e6-9b38-31af388a6d30.png)
+![](https://cloud.githubusercontent.com/assets/12396076/17179214/5ff53558-53e6-11e6-93f6-c073e56e51f5.png)
 
 * To make the transactional emails report into the #ghost-inspector channel in Slack, we set up the Email Integration for Slack. Emails sent to `t0l5c3c2e0a0x9e9@dosomething.slack.com` will appear in the #ghost-inspector channel.
 * In order to run certain tests, you need to create a new user each time. To do so, a dummy email address was created testrecipient@dosomething.org. To generate a new user each time, we added a timestamp token to the email. The email that is input into the test is: testrecipient+{{TIMESTAMP}}@dosomething.org.
