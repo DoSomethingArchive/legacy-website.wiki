@@ -30,3 +30,5 @@ It’s sometimes helpful to deploy more than once per day. If this is the case, 
 - Deploying the latest version of staging to Thor
 - Confirming all items in the Deploy Checklist
 - Deploying to Production
+
+_Special_ surprise for the first person who posts "READ IT" in #code-lounge 😋 
