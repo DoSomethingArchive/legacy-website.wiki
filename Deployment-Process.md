@@ -8,6 +8,7 @@ If PRs affect the campaign template, the following testing-worthy campaigns exis
 - TEST OPEN CAMPAIGN (BONUS!): https://staging.dosomething.org/us/campaigns/patient-playbooks
 - TEST CLOSED CAMPAIGN: https://staging.dosomething.org/us/campaigns/closed-campaign
 - TEST SMS CAMPAIGN: https://thor.dosomething.org/us/campaigns/dont-drive-intexticated
+- TEST GLOBAL CAMPAIGN: https://staging.dosomething.org/us/campaigns/us-en (dummy content input to illustrate the surfacing of different content across translations)
 
 If a PR affects the global experience, the code can be tested on Staging or Thor, faking a non-US experience. To use our VPN service, follow [these directions](https://github.com/DoSomething/phoenix/wiki/VPN-Server-for-Testing-International-Sites).
 
