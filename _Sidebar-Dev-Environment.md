@@ -57,6 +57,7 @@
  * [Deployments Tech](https://github.com/DoSomething/phoenix/wiki/Deployments)
  * [Deployment Process] (https://github.com/DoSomething/phoenix/wiki/Deployment-Process)
  * [Code Testing Framework](https://github.com/DoSomething/phoenix/wiki/Code-Testing-Framework)
+ * [Automated Testing](https://github.com/DoSomething/phoenix/wiki/Automated-Testing-(Ghost-Inspector))
 
 ## Usage Guides
  * [Site Admin](https://github.com/DoSomething/phoenix/wiki/Site-Guide)
