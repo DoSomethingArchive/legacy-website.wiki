@@ -19,7 +19,7 @@ Before using this tool, this set of tests was performed manually by a member of 
 * Signing up for a campaign via an alpha permalink
 * Signing up for an SMS campaign
 * Signing up for a "regular" campaign
-* Kudos ❤️  Functionality
+* Kudos Functionality ❤️ 
 * Header Navigation
 * Forgot Password Flow
 * Internal Search
