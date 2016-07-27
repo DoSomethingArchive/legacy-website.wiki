@@ -38,10 +38,12 @@ There are a set of tests that test behavior on production, found [here](https://
 
 # Quirks + Not Quirky Facts
 
-* Because we wanted to be able to see the results 
-* Thor refresh -- optimizely, chansgesi n the Drupal config, campaigns close, SMS campaign, transactionals
-* 👻 Inspector has the ability to compare how the screenshot of the test compares to how the screen looks when the test is being run now. Most tests in the Thor suite do not compare screenshots, simply because they increase the likelihood that something will error without adding value.
-* To make the 
+* Because we wanted to be able to see the result of the test suite in the #deploys Slack channel (vs. the results of each individual test), we set up a [meta-suite](https://app.ghostinspector.com/suites/5584c7fc2c278a092f494a3e) that would both trigger the entire suite of tests and then report into the #deploys channel that the suite had kicked off, and passed/failed. The method for doing setting that up (and fixing it) is detailed in two email exchanges now pinned to the #ghost-inspector channel in Slack.
+* To make the transactional emails report into the #ghost-inspector channel in Slack, we set up the Email integration for Slack. Emails sent to `t0l5c3c2e0a0x9e9@dosomething.slack.com` will appear in the #ghost-inspector channel.
 * In order to run certain tests, you need to create a new user each time. To do so, a dummy email address was created testrecipient@dosomething.org. To generate a new user each time, we added a timestamp token to the email. The email that is input into the test is: testrecipient+{{TIMESTAMP}}@dosomething.org.
 * To test the account of an existing user, we use testrecipient@dosomething.org. The password for this email can be found in [step 10](https://app.ghostinspector.com/tests/56b0d628ccad33947d24cfd7/steps#10).
-* ZenDesk (our member support software), 
+
+
+* When Thor gets refreshed with production content, several tests on Thor might fail, and transactional emails might stop sending on Thor. Ask the messaging team to update the Message Broker settings on Thor so they continue sending. You may also need to [turn off Optimizely](https://thor.dosomething.org/admin/config/system/optimizely) on Thor after a content refresh, because any experiments running will not be expected behavior for the automated tests. Any changes made in the Drupal configuration on production will also appear after this content refresh. Lastly, the campaign that the SMS campaign sign up test runs on will eventually close, and will need to be re-set up on a different SMS campaign.
+* 👻 Inspector has the ability to compare how the screenshot of the test compares to how the screen looks when the test is being run now. Most tests in the Thor suite do not compare screenshots, simply because they increase the likelihood that something will error without adding value.
+* ZenDesk (our member support software), is set up to tag and route tickets to campaign leads based on the campaign the ticket came in through. Because we test the submission of ZenDesk tickets through the site and to ZenDesk, we didn't want to inundate one campaign lead with ZenDesk tickets, or have it appear as though one campaign is getting an inordinate number of questions. Therefore, we created a tag titled `test` that gets added to all ZenDesk tickets that come in with the phrase `causeyhippo` :)
