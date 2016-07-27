@@ -21,7 +21,7 @@ Staging can be used to test most all PRs. However, PRs that need to be tested fo
 
 ### Deploy Checklist
 If a Thor deploy results in the following, you are good to deploy!
-- “Thor Suite - Start” AND “Execute All Tests Suite” Ghost Inspector notifications appear in #deploys with _passed_ test status
+- “Thor Suite - Start” AND “Execute All Tests Suite” [Ghost Inspector](https://github.com/DoSomething/phoenix/wiki/Automated-Testing-(Ghost-Inspector)) notifications appear in #deploys with _passed_ test status
 - 4 transactional emails (user registration, campaign sign up, reportback confirmation, and forgot password) and one ZenDesk ticket post to #ghost-inspector
 - Fantini AND/OR Nami AND/OR Andrea AND/OR Jen receives a text
 
