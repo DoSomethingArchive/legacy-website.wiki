@@ -21,7 +21,7 @@ A few helpful questions to ask yourself when testing new (or updated!) code:
 
 ### Dependencies
 * Is the behavior correct everywhere the code is referenced? (e.g. Kudos appear on the action page, in onboarding, on the permalink, on the user profile)
-* Is the behavior correct everywhere the content is refernced? (e.g. email digests pull DO IT tips from Phoenix, the mobile app pulls in the campaign header photo)
+* Is the behavior correct everywhere the content is referenced? (e.g. email digests pull DO IT tips from Phoenix, the mobile app pulls in the campaign header photo)
 
 ### Aesthetic
 * Does this adapt to be responsive on mobile (Android and iOS) vs. desktop?
