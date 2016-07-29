@@ -17,8 +17,8 @@ To find out if a campaign is translated, please refer to [this list](https://doc
 This is especially important for links distributed externally, but a good best practice for sharing a link with anyone. Another best practice: copy and paste the link you are going to share in an incognito window to test that it works as you expect it to. (However, do not then copy and paste the link populating the URL bar for sharing if the campaign is on the list of translated campaigns -- it will have redirected you based on your location in the world!)
 
 # Homepage URLs
-### Should I share dosomething.org, dosomething.org/us, dosomething.org/mx, or dosomething.org/br?
+#### Should I share dosomething.org, dosomething.org/us, dosomething.org/mx, or dosomething.org/br?
 Always share "dosomething.org" -- the redirect logic on the homepage will correctly direct a user. :)
 
-### If a campaign has a vanity URL (like dosomething.org/stress) and is a US-only campaign, do I share dosomething.org/us/stress?
+#### If a campaign has a vanity URL (like dosomething.org/stress) and is a US-only campaign, do I share dosomething.org/us/stress?
 Nope! If a campaign has a vanity URL, you can simply share dosomething.org/stress, regardless of translated status. The vanity URL will direct a user appropriately.
