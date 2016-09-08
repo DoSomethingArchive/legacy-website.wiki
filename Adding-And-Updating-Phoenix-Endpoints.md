@@ -1,8 +1,3 @@
-# Adding And Updating Phoenix Endpoints
-
-***
-
-
 1) Create a new resource file in `/lib/modules/dosomething_api/resources` as **example_resource.inc** where "example" is the singular name of the resource.
 
 2) In the **example_resource.inc** file, create the function to define the resource and return the array definition:
