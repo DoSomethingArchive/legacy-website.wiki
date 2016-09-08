@@ -50,6 +50,7 @@
 
 ## External Systems
  * [API](https://github.com/DoSomething/phoenix/wiki/API)
+   * [Adding & Updating Phoenix Endpoints](https://github.com/DoSomething/phoenix/wiki/Adding-And-Updating-Phoenix-Endpoints)
  * [Message Broker](https://github.com/DoSomething/message-broker/wiki)
  
 ## Deployments 
