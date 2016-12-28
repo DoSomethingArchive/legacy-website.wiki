@@ -26,7 +26,9 @@ In order to replicate from an AWS RDS database to an external server, you need 3
    * `mysqldump -h rds-slave -u user -p password --single-transaction --routines --triggers --databases database1 database2 | gzip > rds-slave-dump.sql.gz`
 7. Import the DB dump to `external-db`:
    * `zcat rds-slave-dump.sql.gz | mysql -h external-db -u user -p password`
-8. Open a MySQL connection to `external-db` and set the source as `rds-master` using the following command (note the Exec_Master_Log_Pos arg does not have single quotes around it. The REPLICATE_WILD_IGNORE_TABLE will ignore tables created by AWS only on RDS and will break the replication):
-   * `CHANGE MASTER TO MASTER_HOST='rds-master', MASTER_USER='repl', MASTER_PASSWORD='pass', MASTER_LOG_FILE='Relay_Master_Log_File', MASTER_LOG_POS=Exec_Master_Log_Pos, REPLICATE_WILD_IGNORE_TABLE = ('mysql.rds\_%');`
-9. Start replication by running `START SLAVE;` on `external-db`, and monitoring progress using `SHOW SLAVE STATUS;`.
-10. If you have no further use for `rds-slave`, you can safetly delete it.
+8. Open a MySQL connection to `external-db` and set the source as `rds-master` using the following command (note the Exec_Master_Log_Pos arg does not have single quotes around it):
+   * `CHANGE MASTER TO MASTER_HOST='rds-master', MASTER_USER='repl', MASTER_PASSWORD='pass', MASTER_LOG_FILE='Relay_Master_Log_File', MASTER_LOG_POS=Exec_Master_Log_Pos;`
+9. Create a replication filter to ignore tables created by AWS only on RDS and will break the replication (you can add additional filters if needed):
+    * `CHANGE REPLICATION FILTER REPLICATE_WILD_IGNORE_TABLE = ('mysql.rds\_%')` 
+10. Start replication by running `START SLAVE;` on `external-db`, and monitoring progress using `SHOW SLAVE STATUS;`.
+11. If you have no further use for `rds-slave`, you can safetly delete it.
