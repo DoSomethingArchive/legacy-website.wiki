@@ -7,12 +7,6 @@
 #### Vagrant
 Once you've [installed Vagrant](http://www.vagrantup.com/), you should have the `vagrant` command in your CLI.
 
-#### Set NFS as mount option
-Set the following environment variable to tell Vagrant to use NFS
-(in `.bash_profile` or something of the likes)
-
-`export DS_VAGRANT_MOUNT_NFS="true"` 
-
 ### Vagrant Setup
 1. Clone the phoenix repo.  The phoenix repo's main branch is dev.
 
