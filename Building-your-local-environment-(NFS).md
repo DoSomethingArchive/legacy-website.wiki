@@ -23,7 +23,7 @@ Once you've [installed Vagrant](http://www.vagrantup.com/), you should have the 
 ### Application setup
 
 1. From the original repo directory, run `vagrant ssh`.  This will open a terminal into the vagrant vm.
-  * If this is the first time you ran vagrant up, make sure to run the setup script: `setup-www`. This will deploy your local DoSomething distribution to the base directory /var/www/dev.dosomething.org in the vm.
+  * If this is the first time you ran vagrant up, make sure to run the setup script: `setup-www` which is located in /home/dosomething/bin. This will deploy your local DoSomething distribution to the base directory /var/www/dev.dosomething.org in the vm.
 2. After ssh'ed in do the following steps: 
    
   * `cd /var/www/dev.dosomething.org`
