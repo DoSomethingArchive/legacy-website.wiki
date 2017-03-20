@@ -135,4 +135,13 @@ This happens if you installed [libsass](http://sass-lang.com/libsass) from your 
 
 To fix it, either run your build from the same "machine" that you installed your NPM dependencies from or `rm -rf node_modules` and re-install from the same box you're trying to build assets on.
 
+#### Running `vagrant up` shows a lot of `Warning: Authentication failure. Retrying...` messages
+
+The cause if this is still more or less unknown (though [this issue](https://github.com/mitchellh/vagrant/issues/5186) may have some clues), but there is a workaround.
+
+1. Comment out the 3 lines of `Vagrantfile` that start with `config.ssh`.
+2. Confirm that the permissions of your ~/.ssh directory are OK (see [here](https://superuser.com/a/215506)).
+3. Run `vagrant up` and it should succeed this time
+4. After running `vagrant ssh`, note that you'll have to run `sudo su dosomething` to switch to the `dosomething` user, so things like the `ds` command and `drush` all work.
+
 #### Search is temporarily unavailable. If the problem persists, please contact the site administrator.
