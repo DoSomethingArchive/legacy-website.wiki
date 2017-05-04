@@ -144,4 +144,26 @@ The cause if this is still more or less unknown (though [this issue](https://git
 3. Run `vagrant up` and it should succeed this time
 4. After running `vagrant ssh`, note that you'll have to run `sudo su dosomething` to switch to the `dosomething` user, so things like the `ds` command and `drush` all work.
 
+**Note! If you are starting to setup this environment after May 14, 2016, you will get this error AND the above lines listed are not the solution to your woes!**
+
+**_Ok, how do I solve this?_**
+1. Checkout the [tower](https://github.com/DoSomething/tower) repository: `git clone git@github.com:DoSomething/tower.git`
+2. In `/files/app_user/ssh` in the `tower` repo, there is an `authorized_keys` file.
+3. Add your public key to this file and create a PR with your changes so that one of our devops team can merge it in and deploy the change.
+4. Once your public key gets deployed, follow the steps 1 - 3 above to temporarily comment out the config.ssh lines (we will undo this step later).
+5. `vagrant up`
+6. `sudo su dosomething`
+7. `vi ~/.ssh/authorized_keys`
+8. Add your public key to the bottom of this file and save it
+9. Uncommenting the lines in the Vagrant file (the `config.ssh` lines)
+10. `vagrant up --provision`
+11. You should be all set now! There should be no need to switch to the `dosomething` user in order to access `ds` and you should have no problem pulling the stage db and files! 👍 
+
+**_Why do I have to do this?_**
+See our versions for the vagrant boxes @ https://atlas.hashicorp.com/dosomething/boxes/phoenix. Our current version is [2.0.0.beta1](https://atlas.hashicorp.com/dosomething/boxes/phoenix/versions/2.0.0.beta1). It's a _bit_ out of date. This means that the `~/.ssh/authorized_keys` on the vagrant box is not updated with your public key!
+
+Yes, it would be great to update the box with an up to date config; unfortunately it's an arduous process and we're in the process of coming up with a better way of dealing with this.
+
 #### Search is temporarily unavailable. If the problem persists, please contact the site administrator.
+
+Pending documentation
