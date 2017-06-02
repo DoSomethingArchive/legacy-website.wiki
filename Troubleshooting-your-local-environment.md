@@ -156,8 +156,9 @@ The cause if this is still more or less unknown (though [this issue](https://git
 7. `vi ~/.ssh/authorized_keys`
 8. Add your public key to the bottom of this file and save it
 9. Uncommenting the lines in the Vagrant file (the `config.ssh` lines)
-10. `vagrant up --provision`
-11. You should be all set now! There should be no need to switch to the `dosomething` user in order to access `ds` and you should have no problem pulling the stage db and files! 👍 
+10. Your private key must be available to the local ssh-agent. You can check with `ssh-add -L`, and if it's not listed add it with `ssh-add ~/.ssh/id_rsa`.
+11. Run `vagrant up --provision`
+12. You should be all set now! There should be no need to switch to the `dosomething` user in order to access `ds` and you should have no problem pulling the stage db and files! 👍 
 
 **_Why do I have to do this?_**
 See our versions for the vagrant boxes @ https://atlas.hashicorp.com/dosomething/boxes/phoenix. Our current version is [2.0.0.beta1](https://atlas.hashicorp.com/dosomething/boxes/phoenix/versions/2.0.0.beta1). It's a _bit_ out of date. This means that the `~/.ssh/authorized_keys` on the vagrant box is not updated with your public key!
