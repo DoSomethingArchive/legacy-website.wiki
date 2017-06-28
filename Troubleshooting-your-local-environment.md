@@ -151,7 +151,7 @@ The cause if this is still more or less unknown (though [this issue](https://git
 2. In `/files/app_user/ssh` in the `tower` repo, there is an `authorized_keys` file.
 3. Add your public key to this file and create a PR with your changes so that one of our devops team can merge it in and deploy the change.
 4. Once your public key gets deployed, follow the steps 1 - 3 above to temporarily comment out the config.ssh lines (we will undo this step later).
-5. `vagrant up`
+5. `vagrant up` and `vagrant ssh`
 6. `sudo su dosomething`
 7. `vi ~/.ssh/authorized_keys`
 8. Add your public key to the bottom of this file and save it
