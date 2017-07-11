@@ -60,6 +60,7 @@ rm: cannot remove `/var/www/dev.dosomething.org/html/sites/default/default.setti
 
 This happens because Drupal automatically secures setting files by forcing read-only mode, even for its rightful owner.  
 You can fix it by running: `sudo chmod -R u+rw /var/www/dev.dosomething.org/html/sites/default`.
+You might need delete it from your OS X host `rm -rf html/sites/default` outside of vagrant
 
 #### I got `mount@/dev/osxfuse0: Socket is not connected` error during `vagrant up` or `vagrant ssh`
 This error is just a terrible way of saying that Vagrant can't reach SSH server on its virtual machine.
