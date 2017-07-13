@@ -21,9 +21,9 @@ Staging can be used to test most all PRs. However, PRs that need to be tested fo
 
 ### Deploy Checklist
 If a Thor deploy results in the following, you are good to deploy!
-- “Thor Suite - Start” AND “Execute All Tests Suite” [Ghost Inspector](https://github.com/DoSomething/phoenix/wiki/Automated-Testing-(Ghost-Inspector)) notifications appear in #deploys with _passed_ test status
-- 4 transactional emails (user registration, campaign sign up, reportback confirmation, and forgot password) and one ZenDesk ticket post to #ghost-inspector
-- Fantini AND/OR Nami AND/OR Andrea AND/OR Jen receives a text
+- “Thor Suite - Start” AND “Execute All Tests Suite” [Ghost Inspector](https://github.com/DoSomething/phoenix/wiki/Automated-Testing-(Ghost-Inspector)) notifications appear in #deploys with _passed_ test status. You can see which tests failed by going here https://app.ghostinspector.com.
+- 4 transactional emails (user registration, campaign sign up, reportback confirmation, and forgot password) and one ZenDesk ticket post to #ghost-inspector (if these don't show up in the #ghost-inspector channel it could just be an issue with it being routed into Slack, you can always try to trigger these things manually on Thor to test and unblock deployment!)
+- Fantini AND/OR Nami AND/OR Dave AND/OR Jen receives a text
 
 ### Additional Deploy Process
 It’s sometimes helpful to deploy more than once per day. If this is the case, the person who is promoting the second (or third) deploy will spearhead the process by:
@@ -31,4 +31,5 @@ It’s sometimes helpful to deploy more than once per day. If this is the case, 
 - Confirming all items in the Deploy Checklist
 - Deploying to Production
 
-_Special_ surprise for the first person who posts "READ IT" in #code-lounge 😋 
+### Non-Phoenix-Next Deployment 
+These are handled by the devs!
