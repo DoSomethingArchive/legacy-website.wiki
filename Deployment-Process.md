@@ -22,7 +22,8 @@ Staging can be used to test most all PRs. However, PRs that need to be tested fo
 ### Deploy Checklist
 If a Thor deploy results in the following, you are good to deploy!
 - “Thor Suite - Start” AND “Execute All Tests Suite” [Ghost Inspector](https://github.com/DoSomething/phoenix/wiki/Automated-Testing-(Ghost-Inspector)) notifications appear in #deploys with _passed_ test status. You can see which tests failed by going here https://app.ghostinspector.com.
-- 4 transactional emails (user registration, campaign sign up, reportback confirmation, and forgot password) and one ZenDesk ticket post to #ghost-inspector (if these don't show up in the #ghost-inspector channel it could just be an issue with it being routed into Slack, you can always try to trigger these things manually on Thor to test and unblock deployment!)
+- 3 transactional emails (campaign sign up, reportback confirmation, and forgot password) and one ZenDesk ticket post to #ghost-inspector (if these don't show up in the #ghost-inspector channel it could just be an issue with it being routed into Slack, you can always try to trigger these things manually on Thor to test and unblock deployment!)
+- 1 transactional email, the user registration one, needs to be checked in Customer.io Staging. Login information is in LastPass! Once logged in, click 'People' in the left sidebar. You should see the Ghost Inspector email account. Click the email address. You should see under 'Segments' a 'Signed Up' tag. Under 'Recent Activity' you should see Drafted Email, 'Welcome'
 - Fantini AND/OR Nami AND/OR Dave AND/OR Jen receives a text
 
 ### Additional Deploy Process
