@@ -113,6 +113,15 @@ Try the following steps:
 * Remove the line for dev.dosomething.org
 * If the above doesn't work, remove the line that starts with `[127.0.0.1]`
 
+If those steps don't work and you get a "The SSH Tunnel could not authenticate with the remote host. Please check your password and ensure you still have access." error message:  
+* On your local machine, run `ssh-add -L`  
+* Run `vagrant halt`and then `vagrant up` and make note of the port. We've seen issues where the port was 2200 instead of 2222  
+* In Sequel Pro the settings should be as follows:  
+  SSH Host: dev.dosomething.org  
+  SSH User: dosomething  
+  SSH Key: ~/.ssh/id_rsa  
+  SSH Port: 2222 (or possibly 2200) - Check to make sure you've got the right port 
+
 #### Cannot pull stage because you get an error that looks like this:
 ```
 Dropping local DB
