@@ -2,8 +2,8 @@
 
 The view  for the "Reviewed" tab for Reportbacks has a customization for the "**Total reportback quantity**" number.
 
-View url: `/admin/structure/views/view/reportback_files/edit/page_1`
-Page url: `Path:/node/%/rb/reviewed`, where % is the nid of the campaign
+* View url: `/admin/structure/views/view/reportback_files/edit/page_1`
+* Page url: `Path:/node/%/rb/reviewed`, where % is the nid of the campaign
 
 The view page has additional markup added via `dosomething_reportback_views_pre_render()` in `dosomething_reportback.module`. This hook adds the markup for total reportback quantity number to the $view->attachment_before property like this:
 
