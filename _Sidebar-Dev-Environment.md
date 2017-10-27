@@ -22,7 +22,7 @@
     * [Signup](https://github.com/DoSomething/phoenix/wiki/DoSomething-Signup)
     * [Taxonomy](https://github.com/DoSomething/phoenix/wiki/DoSomething-Taxonomy)
     * [Zendesk](https://github.com/DoSomething/phoenix/wiki/DoSomething-Zendesk)
-    * [Customizations to be aware of](https://github.com/DoSomething/phoenix/wiki/Custom-work-done-for-Reportback-functionality)
+    * [Customizations to be aware of](https://github.com/DoSomething/phoenix/wiki/Notable-Customizations)
 * **Fender**
  * [Front End Development](https://github.com/DoSomething/dosomething/wiki/Front-End-Development)
  * [Forge Pattern Library](http://forge.dosomething.org/)
