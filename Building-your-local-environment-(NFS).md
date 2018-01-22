@@ -19,6 +19,20 @@ Once you've [installed Vagrant](http://www.vagrantup.com/), you should have the 
 3. To start up your environment, run `vagrant up` from the local directory of the clone of the dosomething repo fork.
  * During this process you will be asked for a password, it's asking for the password on your computer
 
+4. One last step! The staging site is hosted at a different domain, so make the following change to your `~/.drush/ds.aliases.drushrc.php` file, on line 35:
+
+```diff
+ $aliases['staging'] = array(
+  'uri' => 'staging.beta.dosomething.org',
+  'root' => '/var/www/staging.beta.dosomething.org/current/html',
+- 'remote-host' => 'staging.beta.dosomething.org',
++ 'remote-host' => 'staging-beta.dosomething.org',
+  'remote-user' => 'dosomething',
+  'path-aliases' => array(
+    '%files' => '/var/www/staging.beta.dosomething.org/shared/files',
+  ),
+);
+```
 
 ### Application setup
 
@@ -43,4 +57,3 @@ Once you've [installed Vagrant](http://www.vagrantup.com/), you should have the 
 
    * Your environment will be available at [http://localhost:8888/](http://localhost:8888/) and http://dev.dosomething.org:8888/.
    * The webroot in Vagrant is the `/var/www/dev.dosomething.org/html` directory.
-
