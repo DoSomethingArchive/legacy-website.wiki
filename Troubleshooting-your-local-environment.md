@@ -58,8 +58,13 @@ rm: cannot remove `/var/www/dev.dosomething.org/html/sites/default/settings.stag
 rm: cannot remove `/var/www/dev.dosomething.org/html/sites/default/default.settings.php': Permission denied
 ```
 
-This happens because Drupal automatically secures setting files by forcing read-only mode, even for its rightful owner.  
-You can fix it by running: `sudo chmod -R u+rw /var/www/dev.dosomething.org/html/sites/default`.
+This happens because Drupal automatically secures setting files by forcing read-only mode, even for its rightful owner.
+
+You can fix it by running:
+```bash
+sudo chmod -R u+rw /var/www/dev.dosomething.org/html/sites/default
+```
+
 You might need delete it from your OS X host `rm -rf html/sites/default` outside of vagrant
 
 #### I got `mount@/dev/osxfuse0: Socket is not connected` error during `vagrant up` or `vagrant ssh`
