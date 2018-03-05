@@ -8,7 +8,7 @@
 Once you've [installed Vagrant](http://www.vagrantup.com/), you should have the `vagrant` command in your CLI.
 
 ### Vagrant Setup
-1. Clone the phoenix repo.  The phoenix repo's main branch is dev.
+1. Clone the phoenix repo.  The phoenix repo's main branch is `dev`.
 
 2. Because Vagrant uses [SSH agent forwarding](http://stackoverflow.com/questions/11955525/how-to-use-ssh-agent-forwarding-with-vagrant-ssh), make sure your local SSH key -- the one you use with GitHub -- is ready to be used. 
 
