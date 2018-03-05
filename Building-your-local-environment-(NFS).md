@@ -37,7 +37,7 @@ Once you've [installed Vagrant](http://www.vagrantup.com/), you should have the 
   ),
 );
 ```
-  * Next, make sure to run the setup script: `setup-www` which is located in /home/dosomething/bin. This will deploy your local DoSomething distribution to the base directory `/var/www/dev.dosomething.org` in the vm.
+  * Next, make sure to run the setup script: `setup-www` which is located in `/home/dosomething/bin`. This will deploy your local DoSomething distribution to the base directory `/var/www/dev.dosomething.org` in the vm.
 
 3. After ssh'ed in do the following steps: 
    
