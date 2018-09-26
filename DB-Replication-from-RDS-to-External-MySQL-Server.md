@@ -31,4 +31,4 @@ In order to replicate from an AWS RDS database to an external server, you need 3
 9. Create a replication filter to ignore tables created by AWS only on RDS and will break the replication (you can add additional filters if needed):
     * `CHANGE REPLICATION FILTER REPLICATE_WILD_IGNORE_TABLE = ('mysql.rds\_%')` 
 10. Start replication by running `START SLAVE;` on `external-db`, and monitoring progress using `SHOW SLAVE STATUS;`.
-11. If you have no further use for `rds-slave`, you can safetly delete it.
+11. If you have no further use for `rds-slave`, you can safely delete it.
